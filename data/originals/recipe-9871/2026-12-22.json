@@ -1,0 +1,43 @@
+{
+  "item": "recipe-9871",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=9871",
+  "collected_at": "2026-12-22T21:20:13.408Z",
+  "kind": "dish",
+  "name": "Chimichurri Shrimp",
+  "badges": [
+    "Contains Crustacean-Shellfish"
+  ],
+  "published": {
+    "serving_size": "2.5oz",
+    "calories": 152,
+    "protein_g": 7.82,
+    "carbs_g": 1.01,
+    "fat_g": 12.33,
+    "allergens": [
+      "Crustacean-Shellfish"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "12.33g",
+    "Saturated Fat": "0.99g",
+    "Trans Fat": "0.01g",
+    "Cholesterol": "71.29mg",
+    "Sodium": "409.19mg",
+    "Total Carbohydrate": "1.01g",
+    "Dietary Fiber": "0.12g",
+    "Sugars": "0.04g",
+    "Includes Added Sugars": "0g",
+    "Protein": "7.82g",
+    "Calcium": "35.65mg",
+    "Iron": "0.25mg",
+    "Potassium": "78.06mg",
+    "Vitamin A": "38.15µg",
+    "Vitamin B6": "0.11mg",
+    "Vitamin B12": "0.63µg",
+    "Vitamin C": "2.24mg",
+    "Vitamin D": "0.06µg",
+    "Calories": "152",
+    "Serving Size": "2.5oz",
+    "Allergens": "Crustacean-Shellfish"
+  }
+}

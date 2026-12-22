@@ -1,0 +1,48 @@
+{
+  "item": "recipe-176",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=176",
+  "collected_at": "2026-12-22T21:39:11.627Z",
+  "kind": "dish",
+  "name": "Whole Wheat Sourdough Bread",
+  "badges": [
+    "Vegetarian",
+    "Low-Carbon-Footprint",
+    "Halal",
+    "Contains Gluten",
+    "Contains Wheat"
+  ],
+  "published": {
+    "serving_size": "2.49oz",
+    "calories": 151,
+    "protein_g": 5.45,
+    "carbs_g": 30.09,
+    "fat_g": 0.23,
+    "allergens": [
+      "Gluten",
+      "Wheat"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "0.23g",
+    "Saturated Fat": "0g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "445.37mg",
+    "Total Carbohydrate": "30.09g",
+    "Dietary Fiber": "2.26g",
+    "Sugars": "0.81g",
+    "Includes Added Sugars": "0g",
+    "Protein": "5.45g",
+    "Calcium": "0.85mg",
+    "Iron": "1.63mg",
+    "Potassium": "48.67mg",
+    "Vitamin A": "0µg",
+    "Vitamin B6": "0.06mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0µg",
+    "Calories": "151",
+    "Serving Size": "2.49oz",
+    "Allergens": "Gluten, Wheat"
+  }
+}

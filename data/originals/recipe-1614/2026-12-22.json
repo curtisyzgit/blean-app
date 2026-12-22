@@ -1,0 +1,49 @@
+{
+  "item": "recipe-1614",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=1614",
+  "collected_at": "2026-12-22T22:14:02.532Z",
+  "kind": "dish",
+  "name": "Chicken Pibil Nachos w/ Jalapeno Cheese Sauce",
+  "badges": [
+    "Contains Soy",
+    "Contains Gluten",
+    "Contains Wheat",
+    "Contains Dairy"
+  ],
+  "published": {
+    "serving_size": "8.19oz",
+    "calories": 570,
+    "protein_g": 27.6,
+    "carbs_g": 58.88,
+    "fat_g": 24.63,
+    "allergens": [
+      "Soy",
+      "Gluten",
+      "Wheat",
+      "Dairy"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "24.63g",
+    "Saturated Fat": "4.55g",
+    "Trans Fat": "1.02g",
+    "Cholesterol": "71.28mg",
+    "Sodium": "1208.17mg",
+    "Total Carbohydrate": "58.88g",
+    "Dietary Fiber": "12.79g",
+    "Sugars": "0.56g",
+    "Includes Added Sugars": "0g",
+    "Protein": "27.6g",
+    "Calcium": "274.99mg",
+    "Iron": "4.53mg",
+    "Potassium": "778.93mg",
+    "Vitamin A": "15.62µg",
+    "Vitamin B6": "0.35mg",
+    "Vitamin B12": "0.44µg",
+    "Vitamin C": "3.53mg",
+    "Vitamin D": "0µg",
+    "Calories": "570",
+    "Serving Size": "8.19oz",
+    "Allergens": "Soy, Gluten, Wheat, Dairy"
+  }
+}

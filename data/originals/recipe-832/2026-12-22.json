@@ -1,0 +1,48 @@
+{
+  "item": "recipe-832",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=832",
+  "collected_at": "2026-12-22T21:39:01.313Z",
+  "kind": "dish",
+  "name": "Ciabatta Roll",
+  "badges": [
+    "Vegan",
+    "Low-Carbon-Footprint",
+    "Halal",
+    "Contains Gluten",
+    "Contains Wheat"
+  ],
+  "published": {
+    "serving_size": "4oz",
+    "calories": 258,
+    "protein_g": 8.07,
+    "carbs_g": 44.11,
+    "fat_g": 4.71,
+    "allergens": [
+      "Gluten",
+      "Wheat"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "4.71g",
+    "Saturated Fat": "0.68g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "651.87mg",
+    "Total Carbohydrate": "44.11g",
+    "Dietary Fiber": "2.04g",
+    "Sugars": "0g",
+    "Includes Added Sugars": "0g",
+    "Protein": "8.07g",
+    "Calcium": "1.42mg",
+    "Iron": "3mg",
+    "Potassium": "0mg",
+    "Vitamin A": "0µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0µg",
+    "Calories": "258",
+    "Serving Size": "4oz",
+    "Allergens": "Gluten, Wheat"
+  }
+}

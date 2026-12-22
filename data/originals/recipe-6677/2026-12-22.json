@@ -1,0 +1,49 @@
+{
+  "item": "recipe-6677",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=6677",
+  "collected_at": "2026-12-22T21:41:20.630Z",
+  "kind": "dish",
+  "name": "Plain Bagel",
+  "badges": [
+    "Vegan",
+    "Low-Carbon-Footprint",
+    "Contains Soy",
+    "Contains Gluten",
+    "Contains Wheat"
+  ],
+  "published": {
+    "serving_size": "1.33oz",
+    "calories": 103,
+    "protein_g": 3.98,
+    "carbs_g": 21.23,
+    "fat_g": 0.44,
+    "allergens": [
+      "Soy",
+      "Gluten",
+      "Wheat"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "0.44g",
+    "Saturated Fat": "0g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "150.4mg",
+    "Total Carbohydrate": "21.23g",
+    "Dietary Fiber": "0.88g",
+    "Sugars": "1.77g",
+    "Includes Added Sugars": "1.77g",
+    "Protein": "3.98g",
+    "Calcium": "26.54mg",
+    "Iron": "1.2mg",
+    "Potassium": "30.96mg",
+    "Vitamin A": "0µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0µg",
+    "Calories": "103",
+    "Serving Size": "1.33oz",
+    "Allergens": "Soy, Gluten, Wheat"
+  }
+}

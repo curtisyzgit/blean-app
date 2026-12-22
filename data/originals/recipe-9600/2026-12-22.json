@@ -1,0 +1,57 @@
+{
+  "item": "recipe-9600",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=9600",
+  "collected_at": "2026-12-22T21:22:06.864Z",
+  "kind": "build-your-own",
+  "name": "Ice Cream & Frozen Yogurt Bar",
+  "badges": [],
+  "options": [
+    {
+      "name": "Vanilla Soft Serve Ice Cream",
+      "item": "recipe-6838",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6838"
+    },
+    {
+      "name": "Chocolate Soft Serve Ice Cream",
+      "item": "recipe-6834",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6834"
+    },
+    {
+      "name": "Non-fat Vanilla Frozen Yogurt",
+      "item": "recipe-6511",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6511"
+    },
+    {
+      "name": "Non-fat Chocolate Frozen Yogurt",
+      "item": "recipe-6503",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6503"
+    },
+    {
+      "name": "Oreo Cookie Pieces",
+      "item": "recipe-7220",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7220"
+    },
+    {
+      "name": "Rainbow Sprinkles",
+      "item": "recipe-7224",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7224"
+    },
+    {
+      "name": "Reese's Pieces",
+      "item": "recipe-9601",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=9601"
+    },
+    {
+      "name": "Chocolate Sprinkles",
+      "item": "recipe-9602",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=9602"
+    },
+    {
+      "name": "Marshmallow",
+      "item": "recipe-9603",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=9603"
+    }
+  ],
+  "published": null,
+  "as_printed": null
+}

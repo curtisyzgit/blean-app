@@ -1,0 +1,358 @@
+{
+  "location": "Café 1919",
+  "menu_date": "2026-12-23",
+  "source_url": "https://dining.ucla.edu/cafe-1919/?date=2026-12-23",
+  "collected_at": "2026-12-22T22:02:55.468Z",
+  "hours": {
+    "Breakfast": "Closed",
+    "Lunch": "11:00 a.m. - 2:00 p.m.",
+    "Dinner": "5:00 p.m. - 7:00 p.m.",
+    "Extended Dinner": "Closed"
+  },
+  "shown_date": "December 23, 2026",
+  "items": [
+    {
+      "meal": "All Day",
+      "station": "Breakfast Specials",
+      "name": "The Griddler",
+      "item": "recipe-3600",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=3600"
+    },
+    {
+      "meal": "All Day",
+      "station": "TOASTED SANDWICHES",
+      "name": "Ham & Swiss Sandwich",
+      "item": "recipe-404",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=404"
+    },
+    {
+      "meal": "All Day",
+      "station": "TOASTED SANDWICHES",
+      "name": "Roasted Turkey & Provolone Sandwich",
+      "item": "recipe-628",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=628"
+    },
+    {
+      "meal": "All Day",
+      "station": "TOASTED SANDWICHES",
+      "name": "Chicken Pesto Sandwich",
+      "item": "recipe-400",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=400"
+    },
+    {
+      "meal": "All Day",
+      "station": "GRAB & GO",
+      "name": "Parfait Fresh Berry",
+      "item": "recipe-6938",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6938"
+    },
+    {
+      "meal": "All Day",
+      "station": "GRAB & GO",
+      "name": "Overnight Oats",
+      "item": "recipe-5061",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=5061"
+    },
+    {
+      "meal": "All Day",
+      "station": "GRAB & GO",
+      "name": "Peanut Butter and Egg Protein Box",
+      "item": "recipe-7006",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7006"
+    },
+    {
+      "meal": "All Day",
+      "station": "GRAB & GO",
+      "name": "Crudite Box",
+      "item": "recipe-7095",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7095"
+    },
+    {
+      "meal": "All Day",
+      "station": "GRAB & GO SANDWICHES",
+      "name": "Italian Sandwich",
+      "item": "recipe-6937",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6937"
+    },
+    {
+      "meal": "All Day",
+      "station": "GRAB & GO SANDWICHES",
+      "name": "Avocado BLT Sandwich",
+      "item": "recipe-798",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=798"
+    },
+    {
+      "meal": "All Day",
+      "station": "INSALATE",
+      "name": "Caesar",
+      "item": "recipe-6540",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6540"
+    },
+    {
+      "meal": "All Day",
+      "station": "INSALATE",
+      "name": "Chicken Caesar",
+      "item": "recipe-634",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=634"
+    },
+    {
+      "meal": "All Day",
+      "station": "INSALATE",
+      "name": "Gamberetti",
+      "item": "recipe-633",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=633"
+    },
+    {
+      "meal": "All Day",
+      "station": "INSALATE",
+      "name": "Mediterranean Salad",
+      "item": "recipe-636",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=636"
+    },
+    {
+      "meal": "All Day",
+      "station": "INSALATE",
+      "name": "Insalata Di Salmone",
+      "item": "recipe-7890",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7890"
+    },
+    {
+      "meal": "All Day",
+      "station": "INSALATE",
+      "name": "Pollo Verdura",
+      "item": "recipe-646",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=646"
+    },
+    {
+      "meal": "All Day",
+      "station": "INSALATE",
+      "name": "Asian Chicken Salad",
+      "item": "recipe-439",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=439"
+    },
+    {
+      "meal": "All Day",
+      "station": "INSALATE",
+      "name": "BBQ Chicken Salad",
+      "item": "recipe-3716",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=3716"
+    },
+    {
+      "meal": "All Day",
+      "station": "PANINI",
+      "name": "Pollo Parma",
+      "item": "recipe-664",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=664"
+    },
+    {
+      "meal": "All Day",
+      "station": "PANINI",
+      "name": "Florentino",
+      "item": "recipe-666",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=666"
+    },
+    {
+      "meal": "All Day",
+      "station": "PANINI",
+      "name": "Tacchino",
+      "item": "recipe-5276",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=5276"
+    },
+    {
+      "meal": "All Day",
+      "station": "PANINI",
+      "name": "Campania",
+      "item": "recipe-5913",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=5913"
+    },
+    {
+      "meal": "All Day",
+      "station": "PANINI",
+      "name": "Heirloom Tomato Caprese",
+      "item": "recipe-6537",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6537"
+    },
+    {
+      "meal": "All Day",
+      "station": "PIZZETTE",
+      "name": "Pepperoni",
+      "item": "recipe-5907",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=5907"
+    },
+    {
+      "meal": "All Day",
+      "station": "PIZZETTE",
+      "name": "Formaggi",
+      "item": "recipe-5896",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=5896"
+    },
+    {
+      "meal": "All Day",
+      "station": "PIZZETTE",
+      "name": "Genova",
+      "item": "recipe-5897",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=5897"
+    },
+    {
+      "meal": "All Day",
+      "station": "PIZZETTE",
+      "name": "Margherita",
+      "item": "recipe-5906",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=5906"
+    },
+    {
+      "meal": "All Day",
+      "station": "PIZZETTE",
+      "name": "Carnivora",
+      "item": "recipe-5905",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=5905"
+    },
+    {
+      "meal": "All Day",
+      "station": "DOLCI",
+      "name": "Breyers® Chocolate Ice Cream",
+      "item": "recipe-734",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=734"
+    },
+    {
+      "meal": "All Day",
+      "station": "DOLCI",
+      "name": "Breyers® Cookies N Cream Ice Cream",
+      "item": "recipe-735",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=735"
+    },
+    {
+      "meal": "All Day",
+      "station": "DOLCI",
+      "name": "ICE CREAM BREYERS REESES PINT",
+      "item": "recipe-736",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=736"
+    },
+    {
+      "meal": "All Day",
+      "station": "DOLCI",
+      "name": "Breyers® Snickers Ice Cream",
+      "item": "recipe-737",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=737"
+    },
+    {
+      "meal": "All Day",
+      "station": "DOLCI",
+      "name": "Breyers® TWIX Ice Cream",
+      "item": "recipe-738",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=738"
+    },
+    {
+      "meal": "All Day",
+      "station": "DOLCI",
+      "name": "Breyers® Vanilla Ice Cream",
+      "item": "recipe-739",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=739"
+    },
+    {
+      "meal": "All Day",
+      "station": "SALAD DRESSINGS",
+      "name": "Ranch Dressing",
+      "item": "recipe-113",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=113"
+    },
+    {
+      "meal": "All Day",
+      "station": "SALAD DRESSINGS",
+      "name": "Vegan Caesar Dressing",
+      "item": "recipe-207",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=207"
+    },
+    {
+      "meal": "All Day",
+      "station": "SALAD DRESSINGS",
+      "name": "Balsamic Vinaigrette",
+      "item": "recipe-119",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=119"
+    },
+    {
+      "meal": "All Day",
+      "station": "SALAD DRESSINGS",
+      "name": "Red Wine Vinaigrette",
+      "item": "recipe-2215",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=2215"
+    },
+    {
+      "meal": "All Day",
+      "station": "SIDES",
+      "name": "Chocolate Chip Cookie",
+      "item": "recipe-5428",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=5428"
+    },
+    {
+      "meal": "All Day",
+      "station": "SIDES",
+      "name": "Oatmeal Raisin Cookie",
+      "item": "recipe-5429",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=5429"
+    },
+    {
+      "meal": "All Day",
+      "station": "SIDES",
+      "name": "Sea Salt Kettle Chips",
+      "item": "recipe-6557",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6557"
+    },
+    {
+      "meal": "All Day",
+      "station": "SIDES",
+      "name": "BBQ Kettle Chips",
+      "item": "recipe-6558",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6558"
+    },
+    {
+      "meal": "All Day",
+      "station": "SIDES",
+      "name": "Smartfood White Cheddar Popcorn",
+      "item": "recipe-6563",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6563"
+    },
+    {
+      "meal": "All Day",
+      "station": "SIDES",
+      "name": "Baked Lays Potato Chips",
+      "item": "recipe-457",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=457"
+    },
+    {
+      "meal": "All Day",
+      "station": "SIDES",
+      "name": "Jalapeno Kettle Chips",
+      "item": "recipe-6560",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6560"
+    },
+    {
+      "meal": "All Day",
+      "station": "SIDES",
+      "name": "Banana",
+      "item": "recipe-6437",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6437"
+    },
+    {
+      "meal": "All Day",
+      "station": "SIDES",
+      "name": "Oranges",
+      "item": "recipe-6438",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6438"
+    },
+    {
+      "meal": "All Day",
+      "station": "SIDES",
+      "name": "Fuji Apple",
+      "item": "recipe-451",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=451"
+    },
+    {
+      "meal": "All Day",
+      "station": "SIDES",
+      "name": "Granny Smith Apple",
+      "item": "recipe-452",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=452"
+    }
+  ]
+}

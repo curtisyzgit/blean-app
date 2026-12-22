@@ -1,0 +1,48 @@
+{
+  "item": "recipe-251",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=251",
+  "collected_at": "2026-12-22T21:38:56.154Z",
+  "kind": "dish",
+  "name": "White Hoagie Torpedo Roll",
+  "badges": [
+    "Vegan",
+    "Low-Carbon-Footprint",
+    "Halal",
+    "Contains Gluten",
+    "Contains Wheat"
+  ],
+  "published": {
+    "serving_size": "5.98oz",
+    "calories": 543,
+    "protein_g": 17.96,
+    "carbs_g": 98.35,
+    "fat_g": 7.44,
+    "allergens": [
+      "Gluten",
+      "Wheat"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "7.44g",
+    "Saturated Fat": "0.95g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "1900.43mg",
+    "Total Carbohydrate": "98.35g",
+    "Dietary Fiber": "4.61g",
+    "Sugars": "3.98g",
+    "Includes Added Sugars": "3.98g",
+    "Protein": "17.96g",
+    "Calcium": "0.83mg",
+    "Iron": "5.56mg",
+    "Potassium": "13.33mg",
+    "Vitamin A": "0µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0µg",
+    "Calories": "543",
+    "Serving Size": "5.98oz",
+    "Allergens": "Gluten, Wheat"
+  }
+}

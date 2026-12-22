@@ -1,0 +1,44 @@
+{
+  "item": "recipe-9876",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=9876",
+  "collected_at": "2026-12-22T22:12:45.113Z",
+  "kind": "dish",
+  "name": "BBQ Beef Chili",
+  "badges": [
+    "High-Carbon-Footprint",
+    "Contains Gluten"
+  ],
+  "published": {
+    "serving_size": "2.32oz",
+    "calories": 1590,
+    "protein_g": 89.97,
+    "carbs_g": 91.11,
+    "fat_g": 93.53,
+    "allergens": [
+      "Gluten"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "93.53g",
+    "Saturated Fat": "34.64g",
+    "Trans Fat": "5.35g",
+    "Cholesterol": "322.27mg",
+    "Sodium": "4991.96mg",
+    "Total Carbohydrate": "91.11g",
+    "Dietary Fiber": "13.38g",
+    "Sugars": "20.73g",
+    "Includes Added Sugars": "13.63g",
+    "Protein": "89.97g",
+    "Calcium": "129.67mg",
+    "Iron": "9.39mg",
+    "Potassium": "2065.51mg",
+    "Vitamin A": "26.04µg",
+    "Vitamin B6": "1.6mg",
+    "Vitamin B12": "9.71µg",
+    "Vitamin C": "3.82mg",
+    "Vitamin D": "0.45µg",
+    "Calories": "1590",
+    "Serving Size": "2.32oz",
+    "Allergens": "Gluten"
+  }
+}

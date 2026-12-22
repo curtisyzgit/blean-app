@@ -1,0 +1,45 @@
+{
+  "item": "recipe-6334",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=6334",
+  "collected_at": "2026-12-22T22:11:02.056Z",
+  "kind": "dish",
+  "name": "Spicy Shrimp and Okra Stew",
+  "badges": [
+    "Contains Crustacean-Shellfish",
+    "Contains Dairy"
+  ],
+  "published": {
+    "serving_size": "3.88oz",
+    "calories": 227,
+    "protein_g": 5.32,
+    "carbs_g": 4.31,
+    "fat_g": 20.64,
+    "allergens": [
+      "Crustacean-Shellfish",
+      "Dairy"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "20.64g",
+    "Saturated Fat": "10.43g",
+    "Trans Fat": "0.02g",
+    "Cholesterol": "91.68mg",
+    "Sodium": "350.13mg",
+    "Total Carbohydrate": "4.31g",
+    "Dietary Fiber": "0.78g",
+    "Sugars": "1.6g",
+    "Includes Added Sugars": "0.35g",
+    "Protein": "5.32g",
+    "Calcium": "38.38mg",
+    "Iron": "0.33mg",
+    "Potassium": "145.01mg",
+    "Vitamin A": "121.86µg",
+    "Vitamin B6": "0.16mg",
+    "Vitamin B12": "0.38µg",
+    "Vitamin C": "18.39mg",
+    "Vitamin D": "0.03µg",
+    "Calories": "227",
+    "Serving Size": "3.88oz",
+    "Allergens": "Crustacean-Shellfish, Dairy"
+  }
+}

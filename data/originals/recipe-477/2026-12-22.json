@@ -1,0 +1,44 @@
+{
+  "item": "recipe-477",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=477",
+  "collected_at": "2026-12-22T21:27:47.442Z",
+  "kind": "dish",
+  "name": "Chai Tea Latte",
+  "badges": [
+    "Vegetarian",
+    "Contains Dairy"
+  ],
+  "published": {
+    "serving_size": "15.24oz",
+    "calories": 306,
+    "protein_g": 0.95,
+    "carbs_g": 60.77,
+    "fat_g": 0.04,
+    "allergens": [
+      "Dairy"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "0.04g",
+    "Saturated Fat": "0g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0.56mg",
+    "Sodium": "25.09mg",
+    "Total Carbohydrate": "60.77g",
+    "Dietary Fiber": "0g",
+    "Sugars": "60.81g",
+    "Includes Added Sugars": "59.39g",
+    "Protein": "0.95g",
+    "Calcium": "45.05mg",
+    "Iron": "0.22mg",
+    "Potassium": "45.39mg",
+    "Vitamin A": "0.56µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0.13µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0µg",
+    "Calories": "306",
+    "Serving Size": "15.24oz",
+    "Allergens": "Dairy"
+  }
+}

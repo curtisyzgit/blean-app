@@ -1,0 +1,54 @@
+{
+  "item": "recipe-284",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=284",
+  "collected_at": "2026-12-22T21:21:56.527Z",
+  "kind": "dish",
+  "name": "Tres Leches Cake",
+  "badges": [
+    "Vegetarian",
+    "Contains Dairy",
+    "Contains Gluten",
+    "Contains Eggs",
+    "Contains Wheat",
+    "Contains Soy",
+    "Contains Alcohol"
+  ],
+  "published": {
+    "serving_size": "5.16oz",
+    "calories": 444,
+    "protein_g": 7.87,
+    "carbs_g": 45.67,
+    "fat_g": 25.7,
+    "allergens": [
+      "Dairy",
+      "Gluten",
+      "Eggs",
+      "Wheat",
+      "Soy",
+      "Alcohol"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "25.7g",
+    "Saturated Fat": "12.76g",
+    "Trans Fat": "0.03g",
+    "Cholesterol": "110.86mg",
+    "Sodium": "207.11mg",
+    "Total Carbohydrate": "45.67g",
+    "Dietary Fiber": "0.19g",
+    "Sugars": "35.61g",
+    "Includes Added Sugars": "8.79g",
+    "Protein": "7.87g",
+    "Calcium": "174.21mg",
+    "Iron": "0.73mg",
+    "Potassium": "222.3mg",
+    "Vitamin A": "3.7µg",
+    "Vitamin B6": "0.01mg",
+    "Vitamin B12": "0.12µg",
+    "Vitamin C": "0.06mg",
+    "Vitamin D": "1.29µg",
+    "Calories": "444",
+    "Serving Size": "5.16oz",
+    "Allergens": "Dairy, Gluten, Eggs, Wheat, Soy, Alcohol"
+  }
+}

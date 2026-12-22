@@ -1,0 +1,25 @@
+{
+  "item": "recipe-1475",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=1475",
+  "collected_at": "2026-12-22T22:10:05.365Z",
+  "name": "French Toast",
+  "ingredients": [
+    "Bread Texas Toast (UNBLEACHED ENRICHED FLOUR (WHEAT FLOUR, MALTED BARLEY FLOUR, NIACIN, REDUCED IRON, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID), WATER, HIGH FRUCTOSE CORN SYRUP, WHEAT GLUTEN, CONTAINS 2% OR LESS OF EACH OF THE FOLLOWING: YEAST, SALT, DOUGH CONDITIONERS (CONTAINS ONE OR MORE OF THE FOLLOWING: SODIUM STEAROYL LACTYLATE, CALCIUM STEAROYL LACTYLATE, MONOGLYCERIDES, MONO- AND DIGLYCERIDES, DISTILLED MONOGLYCERIDES, CALCIUM PEROXIDE, CALCIUM IODATE, DATEM, ETHOXYLATED MONOAND DIGLYCERIDES, ENZYMES, ASCORBIC ACID), SOYBEAN OIL, CANOLA OIL, WHEAT STARCH, SOY LECITHIN, CALCIUM PROPIONATE (TO RETARD SPOILAGE). 548-021022 CONTAINS: WHEAT AND SOY. PRODUCED IN A FACILITY THAT ALSO PROCESSES SESAME.) (Soy,Gluten,Wheat,Sesame)",
+    "Egg Liquid (Eggs)",
+    "Melted Butter: [ Unsalted Butter 36/1# (Dairy) ]",
+    "Half & Half Milk Creamer (Dairy)",
+    "SP Kosher Salt",
+    "SP Granulated Sugar (Sugar)",
+    "Ground Cinnamon",
+    "Vanilla Extract Imitation (Water, Caramel Color, Artificial Flavor, Citric Acid, Sodium Benzoate (as preservative).)",
+    "SP Nutmeg Ground"
+  ],
+  "tagged_allergens": [
+    "Dairy",
+    "Eggs",
+    "Gluten",
+    "Sesame",
+    "Soy",
+    "Wheat"
+  ]
+}

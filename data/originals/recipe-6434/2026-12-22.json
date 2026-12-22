@@ -1,0 +1,44 @@
+{
+  "item": "recipe-6434",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=6434",
+  "collected_at": "2026-12-22T21:34:14.605Z",
+  "kind": "dish",
+  "name": "Apple",
+  "badges": [
+    "Vegan",
+    "Low-Carbon-Footprint"
+  ],
+  "published": {
+    "serving_size": "5oz",
+    "calories": 74,
+    "protein_g": 0.37,
+    "carbs_g": 19.55,
+    "fat_g": 0.24,
+    "allergens": [
+      "None"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "0.24g",
+    "Saturated Fat": "0.04g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "1.42mg",
+    "Total Carbohydrate": "19.55g",
+    "Dietary Fiber": "3.4g",
+    "Sugars": "14.71g",
+    "Includes Added Sugars": "0g",
+    "Protein": "0.37g",
+    "Calcium": "8.5mg",
+    "Iron": "0.17mg",
+    "Potassium": "151.51mg",
+    "Vitamin A": "4.25µg",
+    "Vitamin B6": "0.06mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "6.51mg",
+    "Vitamin D": "0µg",
+    "Calories": "74",
+    "Serving Size": "5oz",
+    "Allergens": "None"
+  }
+}

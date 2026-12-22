@@ -1,0 +1,48 @@
+{
+  "item": "recipe-1256",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=1256",
+  "collected_at": "2026-12-22T22:10:41.421Z",
+  "kind": "dish",
+  "name": "Mushroom Pizza",
+  "badges": [
+    "Vegetarian",
+    "Contains Gluten",
+    "Contains Wheat",
+    "Contains Dairy"
+  ],
+  "published": {
+    "serving_size": "3.47oz",
+    "calories": 277,
+    "protein_g": 7.71,
+    "carbs_g": 23.63,
+    "fat_g": 16.88,
+    "allergens": [
+      "Gluten",
+      "Wheat",
+      "Dairy"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "16.88g",
+    "Saturated Fat": "3.71g",
+    "Trans Fat": "0.05g",
+    "Cholesterol": "12.21mg",
+    "Sodium": "406.46mg",
+    "Total Carbohydrate": "23.63g",
+    "Dietary Fiber": "0.96g",
+    "Sugars": "0.58g",
+    "Includes Added Sugars": "0g",
+    "Protein": "7.71g",
+    "Calcium": "127.6mg",
+    "Iron": "0.47mg",
+    "Potassium": "77.05mg",
+    "Vitamin A": "6.41µg",
+    "Vitamin B6": "0.03mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "1.84mg",
+    "Vitamin D": "0.02µg",
+    "Calories": "277",
+    "Serving Size": "3.47oz",
+    "Allergens": "Gluten, Wheat, Dairy"
+  }
+}

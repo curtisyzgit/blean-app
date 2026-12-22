@@ -1,0 +1,45 @@
+{
+  "item": "recipe-119",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=119",
+  "collected_at": "2026-12-22T21:25:17.821Z",
+  "kind": "dish",
+  "name": "Balsamic Vinaigrette",
+  "badges": [
+    "Vegan",
+    "Low-Carbon-Footprint",
+    "Contains Alcohol"
+  ],
+  "published": {
+    "serving_size": "2.05oz",
+    "calories": 344,
+    "protein_g": 0.05,
+    "carbs_g": 1.23,
+    "fat_g": 39.36,
+    "allergens": [
+      "Alcohol"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "39.36g",
+    "Saturated Fat": "2.81g",
+    "Trans Fat": "0.17g",
+    "Cholesterol": "0mg",
+    "Sodium": "393.26mg",
+    "Total Carbohydrate": "1.23g",
+    "Dietary Fiber": "0.12g",
+    "Sugars": "0.93g",
+    "Includes Added Sugars": "0.93g",
+    "Protein": "0.05g",
+    "Calcium": "2.29mg",
+    "Iron": "0.05mg",
+    "Potassium": "6.25mg",
+    "Vitamin A": "0.13µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0µg",
+    "Calories": "344",
+    "Serving Size": "2.05oz",
+    "Allergens": "Alcohol"
+  }
+}

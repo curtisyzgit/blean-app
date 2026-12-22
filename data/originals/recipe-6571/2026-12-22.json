@@ -1,0 +1,44 @@
+{
+  "item": "recipe-6571",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=6571",
+  "collected_at": "2026-12-22T21:34:35.197Z",
+  "kind": "dish",
+  "name": "Chocolate Milk",
+  "badges": [
+    "Vegetarian",
+    "Contains Dairy"
+  ],
+  "published": {
+    "serving_size": "8oz",
+    "calories": 171,
+    "protein_g": 10.38,
+    "carbs_g": 27.43,
+    "fat_g": 2.36,
+    "allergens": [
+      "Dairy"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "2.36g",
+    "Saturated Fat": "1.41g",
+    "Trans Fat": "0g",
+    "Cholesterol": "13.6mg",
+    "Sodium": "226.7mg",
+    "Total Carbohydrate": "27.43g",
+    "Dietary Fiber": "0g",
+    "Sugars": "26.52g",
+    "Includes Added Sugars": "0g",
+    "Protein": "10.38g",
+    "Calcium": "378.59mg",
+    "Iron": "0.68mg",
+    "Potassium": "0mg",
+    "Vitamin A": "141.46µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "1.13mg",
+    "Vitamin D": "2.38µg",
+    "Calories": "171",
+    "Serving Size": "8oz",
+    "Allergens": "Dairy"
+  }
+}

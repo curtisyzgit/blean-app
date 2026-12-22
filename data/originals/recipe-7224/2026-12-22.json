@@ -1,0 +1,44 @@
+{
+  "item": "recipe-7224",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=7224",
+  "collected_at": "2026-12-22T21:38:34.830Z",
+  "kind": "dish",
+  "name": "Rainbow Sprinkles",
+  "badges": [
+    "Vegetarian",
+    "Contains Soy"
+  ],
+  "published": {
+    "serving_size": "2oz",
+    "calories": 284,
+    "protein_g": 0,
+    "carbs_g": 42.45,
+    "fat_g": 14.15,
+    "allergens": [
+      "Soy"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "14.15g",
+    "Saturated Fat": "7.08g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "0mg",
+    "Total Carbohydrate": "42.45g",
+    "Dietary Fiber": "0g",
+    "Sugars": "28.3g",
+    "Includes Added Sugars": "28.3g",
+    "Protein": "0g",
+    "Calcium": "0mg",
+    "Iron": "0mg",
+    "Potassium": "0mg",
+    "Vitamin A": "0µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0µg",
+    "Calories": "284",
+    "Serving Size": "2oz",
+    "Allergens": "Soy"
+  }
+}

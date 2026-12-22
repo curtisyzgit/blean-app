@@ -1,0 +1,48 @@
+{
+  "item": "recipe-7605",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=7605",
+  "collected_at": "2026-12-22T21:28:59.682Z",
+  "kind": "dish",
+  "name": "Croissant",
+  "badges": [
+    "Halal",
+    "Contains Gluten",
+    "Contains Wheat",
+    "Contains Dairy"
+  ],
+  "published": {
+    "serving_size": "2.99oz",
+    "calories": 240,
+    "protein_g": 7.6,
+    "carbs_g": 43.9,
+    "fat_g": 4.65,
+    "allergens": [
+      "Gluten",
+      "Wheat",
+      "Dairy"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "4.65g",
+    "Saturated Fat": "3.46g",
+    "Trans Fat": "0g",
+    "Cholesterol": "15.36mg",
+    "Sodium": "506.37mg",
+    "Total Carbohydrate": "43.9g",
+    "Dietary Fiber": "1.76g",
+    "Sugars": "8.3g",
+    "Includes Added Sugars": "6.85g",
+    "Protein": "7.6g",
+    "Calcium": "33.07mg",
+    "Iron": "2.44mg",
+    "Potassium": "43.78mg",
+    "Vitamin A": "29.94µg",
+    "Vitamin B6": "0.02mg",
+    "Vitamin B12": "0.14µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0.37µg",
+    "Calories": "240",
+    "Serving Size": "2.99oz",
+    "Allergens": "Gluten, Wheat, Dairy"
+  }
+}

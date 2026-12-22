@@ -1,0 +1,45 @@
+{
+  "item": "recipe-1403",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=1403",
+  "collected_at": "2026-12-22T21:40:18.767Z",
+  "kind": "dish",
+  "name": "Skillet Potato Hash",
+  "badges": [
+    "Vegan",
+    "Low-Carbon-Footprint",
+    "Contains Soy"
+  ],
+  "published": {
+    "serving_size": "4.17oz",
+    "calories": 92,
+    "protein_g": 1.91,
+    "carbs_g": 17.6,
+    "fat_g": 1.72,
+    "allergens": [
+      "Soy"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "1.72g",
+    "Saturated Fat": "0.61g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "114.6mg",
+    "Total Carbohydrate": "17.6g",
+    "Dietary Fiber": "2.78g",
+    "Sugars": "1.57g",
+    "Includes Added Sugars": "0g",
+    "Protein": "1.91g",
+    "Calcium": "12.59mg",
+    "Iron": "0.6mg",
+    "Potassium": "456.28mg",
+    "Vitamin A": "8.52µg",
+    "Vitamin B6": "0.24mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "16.9mg",
+    "Vitamin D": "0µg",
+    "Calories": "92",
+    "Serving Size": "4.17oz",
+    "Allergens": "Soy"
+  }
+}

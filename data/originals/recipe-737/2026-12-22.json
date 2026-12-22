@@ -1,0 +1,51 @@
+{
+  "item": "recipe-737",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=737",
+  "collected_at": "2026-12-22T21:24:52.031Z",
+  "kind": "dish",
+  "name": "Breyers® Snickers Ice Cream",
+  "badges": [
+    "Contains Soy",
+    "Contains Peanut",
+    "Contains Tree-Nuts",
+    "Contains Dairy",
+    "Contains Eggs"
+  ],
+  "published": {
+    "serving_size": "5.12oz",
+    "calories": 349,
+    "protein_g": 5.8,
+    "carbs_g": 49.3,
+    "fat_g": 14.5,
+    "allergens": [
+      "Soy",
+      "Peanut",
+      "Tree-Nuts",
+      "Dairy",
+      "Eggs"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "14.5g",
+    "Saturated Fat": "8.7g",
+    "Trans Fat": "0g",
+    "Cholesterol": "36.25mg",
+    "Sodium": "174mg",
+    "Total Carbohydrate": "49.3g",
+    "Dietary Fiber": "0g",
+    "Sugars": "43.5g",
+    "Includes Added Sugars": "33.35g",
+    "Protein": "5.8g",
+    "Calcium": "174mg",
+    "Iron": "0mg",
+    "Potassium": "275.5mg",
+    "Vitamin A": "174µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0µg",
+    "Calories": "349",
+    "Serving Size": "5.12oz",
+    "Allergens": "Soy, Peanut, Tree-Nuts, Dairy, Eggs"
+  }
+}

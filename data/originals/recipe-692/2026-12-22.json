@@ -1,0 +1,49 @@
+{
+  "item": "recipe-692",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=692",
+  "collected_at": "2026-12-22T21:33:48.789Z",
+  "kind": "dish",
+  "name": "Tuna Salad",
+  "badges": [
+    "Contains Fish",
+    "Contains Soy",
+    "Contains Eggs",
+    "Contains Alcohol"
+  ],
+  "published": {
+    "serving_size": "8.21oz",
+    "calories": 409,
+    "protein_g": 39.52,
+    "carbs_g": 7.26,
+    "fat_g": 24.91,
+    "allergens": [
+      "Fish",
+      "Soy",
+      "Eggs",
+      "Alcohol"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "24.91g",
+    "Saturated Fat": "4.21g",
+    "Trans Fat": "0g",
+    "Cholesterol": "98.2mg",
+    "Sodium": "1770.41mg",
+    "Total Carbohydrate": "7.26g",
+    "Dietary Fiber": "1.21g",
+    "Sugars": "0.49g",
+    "Includes Added Sugars": "0g",
+    "Protein": "39.52g",
+    "Calcium": "95.25mg",
+    "Iron": "3.93mg",
+    "Potassium": "709.13mg",
+    "Vitamin A": "31.15µg",
+    "Vitamin B6": "0.19mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "14mg",
+    "Vitamin D": "3.74µg",
+    "Calories": "409",
+    "Serving Size": "8.21oz",
+    "Allergens": "Fish, Soy, Eggs, Alcohol"
+  }
+}

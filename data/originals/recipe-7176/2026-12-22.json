@@ -1,0 +1,47 @@
+{
+  "item": "recipe-7176",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=7176",
+  "collected_at": "2026-12-22T21:39:32.265Z",
+  "kind": "dish",
+  "name": "Honey Mustard Dressing",
+  "badges": [
+    "Vegetarian",
+    "Low-Carbon-Footprint",
+    "Contains Soy",
+    "Contains Eggs"
+  ],
+  "published": {
+    "serving_size": "2.01oz",
+    "calories": 311,
+    "protein_g": 0.02,
+    "carbs_g": 5.31,
+    "fat_g": 34.98,
+    "allergens": [
+      "Soy",
+      "Eggs"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "34.98g",
+    "Saturated Fat": "5.83g",
+    "Trans Fat": "0g",
+    "Cholesterol": "29.14mg",
+    "Sodium": "324.27mg",
+    "Total Carbohydrate": "5.31g",
+    "Dietary Fiber": "0.04g",
+    "Sugars": "5.13g",
+    "Includes Added Sugars": "0g",
+    "Protein": "0.02g",
+    "Calcium": "0.62mg",
+    "Iron": "0.01mg",
+    "Potassium": "16.97mg",
+    "Vitamin A": "0.08µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0.54mg",
+    "Vitamin D": "0µg",
+    "Calories": "311",
+    "Serving Size": "2.01oz",
+    "Allergens": "Soy, Eggs"
+  }
+}

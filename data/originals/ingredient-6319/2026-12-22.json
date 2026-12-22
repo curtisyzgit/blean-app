@@ -1,0 +1,39 @@
+{
+  "item": "ingredient-6319",
+  "source_url": "https://dining.ucla.edu/menu-item/?ingredient=6319",
+  "collected_at": "2026-12-22T21:40:13.625Z",
+  "kind": "dish",
+  "name": "Mozzarella Cheese",
+  "badges": [
+    "Contains Dairy"
+  ],
+  "published": {
+    "serving_size": "1",
+    "calories": 286,
+    "protein_g": 28.6,
+    "carbs_g": 4.8,
+    "fat_g": 16.7,
+    "allergens": [
+      "Dairy"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "16.7g",
+    "Saturated Fat": "11.9g",
+    "Trans Fat": "0g",
+    "Cholesterol": "47.6mg",
+    "Sodium": "595.2mg",
+    "Total Carbohydrate": "4.8g",
+    "Dietary Fiber": "0g",
+    "Sugars": "0g",
+    "Includes Added Sugars": "0g",
+    "Protein": "28.6g",
+    "Calcium": "714.3mg",
+    "Iron": "0mg",
+    "Potassium": "95.2mg",
+    "Vitamin D": "0µg",
+    "Calories": "286",
+    "Serving Size": "1",
+    "Allergens": "Dairy"
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "item": "recipe-3825",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=3825",
+  "collected_at": "2026-12-22T21:30:53.372Z",
+  "kind": "build-your-own",
+  "name": "Craft Your Own Pizza",
+  "badges": [],
+  "options": [
+    {
+      "name": "Pizza Dough",
+      "item": "recipe-825",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=825"
+    },
+    {
+      "name": "Spicy Marinara Sauce",
+      "item": "recipe-1430",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=1430"
+    },
+    {
+      "name": "Smoked Tomato Sauce",
+      "item": "recipe-1420",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=1420"
+    },
+    {
+      "name": "Bbq Sauce",
+      "item": "recipe-114",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=114"
+    },
+    {
+      "name": "Herb Cream Cheese",
+      "item": "recipe-3829",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=3829"
+    },
+    {
+      "name": "Alfredo Sauce",
+      "item": "recipe-1343",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=1343"
+    },
+    {
+      "name": "Buffalo Sauce",
+      "item": "recipe-2818",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=2818"
+    },
+    {
+      "name": "Pesto Sauce",
+      "item": "recipe-894",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=894"
+    },
+    {
+      "name": "Shredded Mozzarella Cheese",
+      "item": "recipe-6983",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6983"
+    },
+    {
+      "name": "Four Cheese Blend",
+      "item": "recipe-8106",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=8106"
+    },
+    {
+      "name": "Grilled Rosemary Chicken Breast",
+      "item": "recipe-142",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=142"
+    },
+    {
+      "name": "Smoked Steelhead Salmon Trout",
+      "item": "recipe-7380",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7380"
+    },
+    {
+      "name": "Bacon",
+      "item": "recipe-509",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=509"
+    },
+    {
+      "name": "Pepperoni Slices",
+      "item": "recipe-7648",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7648"
+    },
+    {
+      "name": "Diced Black Forest Ham",
+      "item": "recipe-7649",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7649"
+    },
+    {
+      "name": "Pork Sausage Pizza",
+      "item": "recipe-7650",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7650"
+    },
+    {
+      "name": "Apple Sage Links",
+      "item": "recipe-7651",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7651"
+    },
+    {
+      "name": "Melted Mozzarella Shreds",
+      "item": "recipe-7647",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7647"
+    },
+    {
+      "name": "Herbed Artichokes",
+      "item": "recipe-1358",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=1358"
+    },
+    {
+      "name": "Roasted Mushrooms",
+      "item": "recipe-517",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=517"
+    },
+    {
+      "name": "Sliced Red Onion",
+      "item": "recipe-2558",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=2558"
+    },
+    {
+      "name": "Tri-color Bell Pepper Sliced",
+      "item": "recipe-5617",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=5617"
+    },
+    {
+      "name": "Iqf Diced Pineapple",
+      "item": "recipe-7652",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7652"
+    },
+    {
+      "name": "Sliced Black Olives",
+      "item": "recipe-1670",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=1670"
+    },
+    {
+      "name": "Jalapenos",
+      "item": "recipe-8049",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=8049"
+    },
+    {
+      "name": "Basil",
+      "item": "recipe-7653",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7653"
+    },
+    {
+      "name": "Ranch Dressing",
+      "item": "recipe-113",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=113"
+    }
+  ],
+  "published": null,
+  "as_printed": null
+}

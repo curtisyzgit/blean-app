@@ -1,0 +1,22 @@
+{
+  "item": "panda-express-chow-fun",
+  "kind": "dish",
+  "name": "Chow Fun",
+  "source_url": "https://www.pandaexpress.com/nutritioninformation",
+  "collected_on": "2026-12-22",
+  "published": {
+    "serving_size": "12 oz",
+    "calories": 580,
+    "calories_from_fat": 120,
+    "fat_g": 13,
+    "saturated_fat_g": 1,
+    "trans_fat_g": 0,
+    "cholesterol_mg": 0,
+    "sodium_mg": 1570,
+    "carbs_g": 103,
+    "fiber_g": 1,
+    "sugars_g": 8,
+    "protein_g": 13,
+    "allergens": null
+  }
+}

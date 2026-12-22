@@ -1,0 +1,51 @@
+{
+  "item": "recipe-2667",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=2667",
+  "collected_at": "2026-12-22T21:28:49.358Z",
+  "kind": "dish",
+  "name": "Red Velvet Cake",
+  "badges": [
+    "Contains Gluten",
+    "Contains Wheat",
+    "Contains Dairy",
+    "Contains Eggs",
+    "Contains Alcohol"
+  ],
+  "published": {
+    "serving_size": "6.06oz",
+    "calories": 869,
+    "protein_g": 8.84,
+    "carbs_g": 87.1,
+    "fat_g": 55.18,
+    "allergens": [
+      "Gluten",
+      "Wheat",
+      "Dairy",
+      "Eggs",
+      "Alcohol"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "55.18g",
+    "Saturated Fat": "14.34g",
+    "Trans Fat": "0.15g",
+    "Cholesterol": "109.99mg",
+    "Sodium": "756.85mg",
+    "Total Carbohydrate": "87.1g",
+    "Dietary Fiber": "1.84g",
+    "Sugars": "54.91g",
+    "Includes Added Sugars": "53.36g",
+    "Protein": "8.84g",
+    "Calcium": "63.56mg",
+    "Iron": "2.44mg",
+    "Potassium": "165.85mg",
+    "Vitamin A": "4.55µg",
+    "Vitamin B6": "0.05mg",
+    "Vitamin B12": "0.34µg",
+    "Vitamin C": "0.31mg",
+    "Vitamin D": "0.33µg",
+    "Calories": "869",
+    "Serving Size": "6.06oz",
+    "Allergens": "Gluten, Wheat, Dairy, Eggs, Alcohol"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "item": "recipe-5428",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=5428",
+  "collected_at": "2026-12-22T21:25:28.166Z",
+  "kind": "dish",
+  "name": "Chocolate Chip Cookie",
+  "badges": [
+    "Vegetarian",
+    "Contains Soy",
+    "Contains Gluten",
+    "Contains Wheat",
+    "Contains Dairy",
+    "Contains Eggs",
+    "Contains Alcohol"
+  ],
+  "published": {
+    "serving_size": "4oz",
+    "calories": 482,
+    "protein_g": 5.35,
+    "carbs_g": 66.67,
+    "fat_g": 23.06,
+    "allergens": [
+      "Soy",
+      "Gluten",
+      "Wheat",
+      "Dairy",
+      "Eggs",
+      "Alcohol"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "23.06g",
+    "Saturated Fat": "13.98g",
+    "Trans Fat": "0g",
+    "Cholesterol": "88.34mg",
+    "Sodium": "266.49mg",
+    "Total Carbohydrate": "66.67g",
+    "Dietary Fiber": "2.84g",
+    "Sugars": "44.14g",
+    "Includes Added Sugars": "44.01g",
+    "Protein": "5.35g",
+    "Calcium": "12.89mg",
+    "Iron": "3.75mg",
+    "Potassium": "99mg",
+    "Vitamin A": "118.57µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0.03µg",
+    "Vitamin C": "0.01mg",
+    "Vitamin D": "0.26µg",
+    "Calories": "482",
+    "Serving Size": "4oz",
+    "Allergens": "Soy, Gluten, Wheat, Dairy, Eggs, Alcohol"
+  }
+}

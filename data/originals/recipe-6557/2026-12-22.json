@@ -1,0 +1,44 @@
+{
+  "item": "recipe-6557",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=6557",
+  "collected_at": "2026-12-22T21:25:38.484Z",
+  "kind": "dish",
+  "name": "Sea Salt Kettle Chips",
+  "badges": [
+    "Vegan",
+    "Low-Carbon-Footprint"
+  ],
+  "published": {
+    "serving_size": "1.52oz",
+    "calories": 216,
+    "protein_g": 3.07,
+    "carbs_g": 24.57,
+    "fat_g": 12.29,
+    "allergens": [
+      "None"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "12.29g",
+    "Saturated Fat": "1.54g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "353.21mg",
+    "Total Carbohydrate": "24.57g",
+    "Dietary Fiber": "1.54g",
+    "Sugars": "0g",
+    "Includes Added Sugars": "0g",
+    "Protein": "3.07g",
+    "Calcium": "12.29mg",
+    "Iron": "0mg",
+    "Potassium": "660.35mg",
+    "Vitamin A": "0µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0µg",
+    "Calories": "216",
+    "Serving Size": "1.52oz",
+    "Allergens": "None"
+  }
+}

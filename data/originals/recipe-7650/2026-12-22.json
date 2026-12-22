@@ -1,0 +1,41 @@
+{
+  "item": "recipe-7650",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=7650",
+  "collected_at": "2026-12-22T21:47:45.910Z",
+  "kind": "dish",
+  "name": "Pork Sausage Pizza",
+  "badges": [],
+  "published": {
+    "serving_size": "3oz",
+    "calories": 304,
+    "protein_g": 12.13,
+    "carbs_g": 1.52,
+    "fat_g": 27.29,
+    "allergens": [
+      "None"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "27.29g",
+    "Saturated Fat": "9.09g",
+    "Trans Fat": "0g",
+    "Cholesterol": "60.64mg",
+    "Sodium": "727.71mg",
+    "Total Carbohydrate": "1.52g",
+    "Dietary Fiber": "0g",
+    "Sugars": "0g",
+    "Includes Added Sugars": "0g",
+    "Protein": "12.13g",
+    "Calcium": "45.48mg",
+    "Iron": "0.76mg",
+    "Potassium": "212.25mg",
+    "Vitamin A": "0µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0µg",
+    "Calories": "304",
+    "Serving Size": "3oz",
+    "Allergens": "None"
+  }
+}

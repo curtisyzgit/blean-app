@@ -1,0 +1,52 @@
+{
+  "item": "recipe-773",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=773",
+  "collected_at": "2026-12-22T21:26:50.704Z",
+  "kind": "dish",
+  "name": "Whipped Cream & Seasonal Fresh Fruit Belgian Waffle",
+  "badges": [
+    "Vegetarian",
+    "Contains Gluten",
+    "Contains Wheat",
+    "Contains Dairy",
+    "Contains Eggs",
+    "Contains Alcohol"
+  ],
+  "published": {
+    "serving_size": "7.24oz",
+    "calories": 781,
+    "protein_g": 15.43,
+    "carbs_g": 98.6,
+    "fat_g": 38.99,
+    "allergens": [
+      "Gluten",
+      "Wheat",
+      "Dairy",
+      "Eggs",
+      "Alcohol"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "38.99g",
+    "Saturated Fat": "26.37g",
+    "Trans Fat": "0.02g",
+    "Cholesterol": "260.93mg",
+    "Sodium": "317.73mg",
+    "Total Carbohydrate": "98.6g",
+    "Dietary Fiber": "4.7g",
+    "Sugars": "38.54g",
+    "Includes Added Sugars": "22.7g",
+    "Protein": "15.43g",
+    "Calcium": "94.74mg",
+    "Iron": "4.37mg",
+    "Potassium": "241.48mg",
+    "Vitamin A": "174.28µg",
+    "Vitamin B6": "0.18mg",
+    "Vitamin B12": "0.7µg",
+    "Vitamin C": "17.01mg",
+    "Vitamin D": "1.33µg",
+    "Calories": "781",
+    "Serving Size": "7.24oz",
+    "Allergens": "Gluten, Wheat, Dairy, Eggs, Alcohol"
+  }
+}

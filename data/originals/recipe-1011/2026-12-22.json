@@ -1,0 +1,51 @@
+{
+  "item": "recipe-1011",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=1011",
+  "collected_at": "2026-12-22T21:33:12.694Z",
+  "kind": "dish",
+  "name": "Ham & Swiss Croissant Sandwich",
+  "badges": [
+    "Contains Soy",
+    "Contains Gluten",
+    "Contains Wheat",
+    "Contains Dairy",
+    "Contains Eggs"
+  ],
+  "published": {
+    "serving_size": "8.91oz",
+    "calories": 643,
+    "protein_g": 25.76,
+    "carbs_g": 48,
+    "fat_g": 42.19,
+    "allergens": [
+      "Soy",
+      "Gluten",
+      "Wheat",
+      "Dairy",
+      "Eggs"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "42.19g",
+    "Saturated Fat": "14.29g",
+    "Trans Fat": "0g",
+    "Cholesterol": "94.31mg",
+    "Sodium": "1357.69mg",
+    "Total Carbohydrate": "48g",
+    "Dietary Fiber": "3.21g",
+    "Sugars": "9.22g",
+    "Includes Added Sugars": "6.87g",
+    "Protein": "25.76g",
+    "Calcium": "305.9mg",
+    "Iron": "3.36mg",
+    "Potassium": "356.18mg",
+    "Vitamin A": "142.06µg",
+    "Vitamin B6": "0.25mg",
+    "Vitamin B12": "0.38µg",
+    "Vitamin C": "8.59mg",
+    "Vitamin D": "0.78µg",
+    "Calories": "643",
+    "Serving Size": "8.91oz",
+    "Allergens": "Soy, Gluten, Wheat, Dairy, Eggs"
+  }
+}

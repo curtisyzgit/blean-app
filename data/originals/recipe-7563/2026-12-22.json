@@ -1,0 +1,44 @@
+{
+  "item": "recipe-7563",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=7563",
+  "collected_at": "2026-12-22T21:36:08.037Z",
+  "kind": "dish",
+  "name": "Cherry Tomatoes",
+  "badges": [
+    "Vegan",
+    "Low-Carbon-Footprint"
+  ],
+  "published": {
+    "serving_size": "1oz",
+    "calories": 6,
+    "protein_g": 0.25,
+    "carbs_g": 1.1,
+    "fat_g": 0.06,
+    "allergens": [
+      "None"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "0.06g",
+    "Saturated Fat": "0.01g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "1.41mg",
+    "Total Carbohydrate": "1.1g",
+    "Dietary Fiber": "0.34g",
+    "Sugars": "0.74g",
+    "Includes Added Sugars": "0g",
+    "Protein": "0.25g",
+    "Calcium": "2.82mg",
+    "Iron": "0.08mg",
+    "Potassium": "66.83mg",
+    "Vitamin A": "11.84µg",
+    "Vitamin B6": "0.02mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "3.86mg",
+    "Vitamin D": "0µg",
+    "Calories": "6",
+    "Serving Size": "1oz",
+    "Allergens": "None"
+  }
+}

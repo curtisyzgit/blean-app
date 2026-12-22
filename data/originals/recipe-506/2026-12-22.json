@@ -1,0 +1,46 @@
+{
+  "item": "recipe-506",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=506",
+  "collected_at": "2026-12-22T21:40:39.410Z",
+  "kind": "dish",
+  "name": "Scrambled Eggs",
+  "badges": [
+    "Vegetarian",
+    "Low-Carbon-Footprint",
+    "Halal",
+    "Contains Eggs"
+  ],
+  "published": {
+    "serving_size": "3.29oz",
+    "calories": 157,
+    "protein_g": 11.58,
+    "carbs_g": 1.93,
+    "fat_g": 11.14,
+    "allergens": [
+      "Eggs"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "11.14g",
+    "Saturated Fat": "3.23g",
+    "Trans Fat": "0g",
+    "Cholesterol": "337.9mg",
+    "Sodium": "125.5mg",
+    "Total Carbohydrate": "1.93g",
+    "Dietary Fiber": "0g",
+    "Sugars": "0g",
+    "Includes Added Sugars": "0g",
+    "Protein": "11.58g",
+    "Calcium": "57.95mg",
+    "Iron": "1.56mg",
+    "Potassium": "125.5mg",
+    "Vitamin A": "0µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "2.31µg",
+    "Calories": "157",
+    "Serving Size": "3.29oz",
+    "Allergens": "Eggs"
+  }
+}

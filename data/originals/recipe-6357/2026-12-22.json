@@ -1,0 +1,48 @@
+{
+  "item": "recipe-6357",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=6357",
+  "collected_at": "2026-12-22T22:10:20.824Z",
+  "kind": "dish",
+  "name": "Mushroom & Spinach Penne Pasta",
+  "badges": [
+    "Vegan",
+    "Low-Carbon-Footprint",
+    "Halal",
+    "Contains Gluten",
+    "Contains Wheat"
+  ],
+  "published": {
+    "serving_size": "6.01oz",
+    "calories": 445,
+    "protein_g": 15.89,
+    "carbs_g": 87.93,
+    "fat_g": 4.75,
+    "allergens": [
+      "Gluten",
+      "Wheat"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "4.75g",
+    "Saturated Fat": "0.22g",
+    "Trans Fat": "0.02g",
+    "Cholesterol": "0mg",
+    "Sodium": "67.9mg",
+    "Total Carbohydrate": "87.93g",
+    "Dietary Fiber": "4.77g",
+    "Sugars": "4.96g",
+    "Includes Added Sugars": "0g",
+    "Protein": "15.89g",
+    "Calcium": "14.49mg",
+    "Iron": "4.21mg",
+    "Potassium": "191.45mg",
+    "Vitamin A": "55.36µg",
+    "Vitamin B6": "0.07mg",
+    "Vitamin B12": "0.02µg",
+    "Vitamin C": "4.41mg",
+    "Vitamin D": "0.07µg",
+    "Calories": "445",
+    "Serving Size": "6.01oz",
+    "Allergens": "Gluten, Wheat"
+  }
+}

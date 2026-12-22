@@ -1,0 +1,44 @@
+{
+  "item": "recipe-719",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=719",
+  "collected_at": "2026-12-22T21:31:44.969Z",
+  "kind": "dish",
+  "name": "Fresh Fruit Cup",
+  "badges": [
+    "Vegan",
+    "Low-Carbon-Footprint"
+  ],
+  "published": {
+    "serving_size": "11oz",
+    "calories": 139,
+    "protein_g": 2.18,
+    "carbs_g": 34.88,
+    "fat_g": 0.62,
+    "allergens": [
+      "None"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "0.62g",
+    "Saturated Fat": "0.09g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "12.47mg",
+    "Total Carbohydrate": "34.88g",
+    "Dietary Fiber": "3.43g",
+    "Sugars": "28.49g",
+    "Includes Added Sugars": "0g",
+    "Protein": "2.18g",
+    "Calcium": "30.33mg",
+    "Iron": "0.94mg",
+    "Potassium": "517.42mg",
+    "Vitamin A": "123.56µg",
+    "Vitamin B6": "0.19mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "66.49mg",
+    "Vitamin D": "0µg",
+    "Calories": "139",
+    "Serving Size": "11oz",
+    "Allergens": "None"
+  }
+}

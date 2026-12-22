@@ -1,0 +1,47 @@
+{
+  "item": "recipe-7530",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=7530",
+  "collected_at": "2026-12-22T21:34:50.660Z",
+  "kind": "dish",
+  "name": "Assorted Cereal Cups",
+  "badges": [
+    "Vegan",
+    "Low-Carbon-Footprint",
+    "Contains Wheat",
+    "Contains Dairy"
+  ],
+  "published": {
+    "serving_size": "1.94oz",
+    "calories": 193,
+    "protein_g": 3.43,
+    "carbs_g": 46.67,
+    "fat_g": 1.03,
+    "allergens": [
+      "Wheat",
+      "Dairy"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "1.03g",
+    "Saturated Fat": "0g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "199.01mg",
+    "Total Carbohydrate": "46.67g",
+    "Dietary Fiber": "4.8g",
+    "Sugars": "19.22g",
+    "Includes Added Sugars": "0g",
+    "Protein": "3.43g",
+    "Calcium": "0mg",
+    "Iron": "0mg",
+    "Potassium": "281.36mg",
+    "Vitamin A": "0µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0µg",
+    "Calories": "193",
+    "Serving Size": "1.94oz",
+    "Allergens": "Wheat, Dairy"
+  }
+}

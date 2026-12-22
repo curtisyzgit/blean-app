@@ -1,0 +1,58 @@
+{
+  "item": "recipe-4825",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=4825",
+  "collected_at": "2026-12-22T22:11:32.919Z",
+  "kind": "dish",
+  "name": "Coconut Cream Pie",
+  "badges": [
+    "Vegetarian",
+    "Contains Soy",
+    "Contains Gluten",
+    "Contains Peanut",
+    "Contains Tree-Nuts",
+    "Contains Wheat",
+    "Contains Dairy",
+    "Contains Eggs",
+    "Contains Alcohol"
+  ],
+  "published": {
+    "serving_size": "4.51oz",
+    "calories": 394,
+    "protein_g": 2.75,
+    "carbs_g": 46.03,
+    "fat_g": 21.78,
+    "allergens": [
+      "Soy",
+      "Gluten",
+      "Peanut",
+      "Tree-Nuts",
+      "Wheat",
+      "Dairy",
+      "Eggs",
+      "Alcohol"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "21.78g",
+    "Saturated Fat": "15.9g",
+    "Trans Fat": "0g",
+    "Cholesterol": "33.7mg",
+    "Sodium": "165.56mg",
+    "Total Carbohydrate": "46.03g",
+    "Dietary Fiber": "6.07g",
+    "Sugars": "26.79g",
+    "Includes Added Sugars": "8.29g",
+    "Protein": "2.75g",
+    "Calcium": "43.82mg",
+    "Iron": "0.13mg",
+    "Potassium": "55.43mg",
+    "Vitamin A": "42.63µg",
+    "Vitamin B6": "0.03mg",
+    "Vitamin B12": "0.23µg",
+    "Vitamin C": "0.01mg",
+    "Vitamin D": "0.63µg",
+    "Calories": "394",
+    "Serving Size": "4.51oz",
+    "Allergens": "Soy, Gluten, Peanut, Tree-Nuts, Wheat, Dairy, Eggs, Alcohol"
+  }
+}

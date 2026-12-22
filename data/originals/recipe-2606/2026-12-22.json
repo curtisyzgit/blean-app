@@ -1,0 +1,54 @@
+{
+  "item": "recipe-2606",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=2606",
+  "collected_at": "2026-12-22T22:08:42.950Z",
+  "kind": "dish",
+  "name": "SoCal Burger",
+  "badges": [
+    "High-Carbon-Footprint",
+    "Contains Soy",
+    "Contains Gluten",
+    "Contains Wheat",
+    "Contains Sesame",
+    "Contains Dairy",
+    "Contains Eggs"
+  ],
+  "published": {
+    "serving_size": "9.63oz",
+    "calories": 646,
+    "protein_g": 39.13,
+    "carbs_g": 37.22,
+    "fat_g": 39.08,
+    "allergens": [
+      "Soy",
+      "Gluten",
+      "Wheat",
+      "Sesame",
+      "Dairy",
+      "Eggs"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "39.08g",
+    "Saturated Fat": "9.42g",
+    "Trans Fat": "0g",
+    "Cholesterol": "95.02mg",
+    "Sodium": "992.97mg",
+    "Total Carbohydrate": "37.22g",
+    "Dietary Fiber": "3.93g",
+    "Sugars": "5.73g",
+    "Includes Added Sugars": "4.61g",
+    "Protein": "39.13g",
+    "Calcium": "186.96mg",
+    "Iron": "5.59mg",
+    "Potassium": "728.37mg",
+    "Vitamin A": "11.63µg",
+    "Vitamin B6": "0.44mg",
+    "Vitamin B12": "2.54µg",
+    "Vitamin C": "4.45mg",
+    "Vitamin D": "0.57µg",
+    "Calories": "646",
+    "Serving Size": "9.63oz",
+    "Allergens": "Soy, Gluten, Wheat, Sesame, Dairy, Eggs"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "item": "recipe-2335",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=2335",
+  "collected_at": "2026-12-22T22:14:43.965Z",
+  "kind": "dish",
+  "name": "Boston Baked Lentils",
+  "badges": [],
+  "published": {
+    "serving_size": "5.99oz",
+    "calories": 163,
+    "protein_g": 10.62,
+    "carbs_g": 28.27,
+    "fat_g": 1.19,
+    "allergens": [
+      "None"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "1.19g",
+    "Saturated Fat": "0.07g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "268.26mg",
+    "Total Carbohydrate": "28.27g",
+    "Dietary Fiber": "4.58g",
+    "Sugars": "2.16g",
+    "Includes Added Sugars": "0.98g",
+    "Protein": "10.62g",
+    "Calcium": "19.45mg",
+    "Iron": "2.78mg",
+    "Potassium": "312.96mg",
+    "Vitamin A": "2.1µg",
+    "Vitamin B6": "0.24mg",
+    "Vitamin B12": "0.02µg",
+    "Vitamin C": "2.43mg",
+    "Vitamin D": "0µg",
+    "Calories": "163",
+    "Serving Size": "5.99oz",
+    "Allergens": "None"
+  }
+}

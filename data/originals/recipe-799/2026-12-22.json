@@ -1,0 +1,44 @@
+{
+  "item": "recipe-799",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=799",
+  "collected_at": "2026-12-22T21:32:15.905Z",
+  "kind": "dish",
+  "name": "Apple & Peanut Butter Box",
+  "badges": [
+    "Vegan",
+    "Low-Carbon-Footprint"
+  ],
+  "published": {
+    "serving_size": "9.66oz",
+    "calories": 780,
+    "protein_g": 25.49,
+    "carbs_g": 49.72,
+    "fat_g": 58.51,
+    "allergens": [
+      "None"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "58.51g",
+    "Saturated Fat": "11.72g",
+    "Trans Fat": "0.08g",
+    "Cholesterol": "0mg",
+    "Sodium": "484.57mg",
+    "Total Carbohydrate": "49.72g",
+    "Dietary Fiber": "9.04g",
+    "Sugars": "30.64g",
+    "Includes Added Sugars": "0g",
+    "Protein": "25.49g",
+    "Calcium": "66.78mg",
+    "Iron": "2.14mg",
+    "Potassium": "807.49mg",
+    "Vitamin A": "3.2µg",
+    "Vitamin B6": "0.57mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0µg",
+    "Calories": "780",
+    "Serving Size": "9.66oz",
+    "Allergens": "None"
+  }
+}

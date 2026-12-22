@@ -1,0 +1,54 @@
+{
+  "item": "recipe-297",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=297",
+  "collected_at": "2026-12-22T22:18:10.238Z",
+  "kind": "dish",
+  "name": "Red Velvet Brownie",
+  "badges": [
+    "Vegetarian",
+    "Contains Dairy",
+    "Contains Gluten",
+    "Contains Eggs",
+    "Contains Wheat",
+    "Contains Soy",
+    "Contains Alcohol"
+  ],
+  "published": {
+    "serving_size": "2.49oz",
+    "calories": 239,
+    "protein_g": 6.55,
+    "carbs_g": 36.42,
+    "fat_g": 10.71,
+    "allergens": [
+      "Dairy",
+      "Gluten",
+      "Eggs",
+      "Wheat",
+      "Soy",
+      "Alcohol"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "10.71g",
+    "Saturated Fat": "8.04g",
+    "Trans Fat": "0g",
+    "Cholesterol": "53.4mg",
+    "Sodium": "108.41mg",
+    "Total Carbohydrate": "36.42g",
+    "Dietary Fiber": "5.06g",
+    "Sugars": "21.1g",
+    "Includes Added Sugars": "17.67g",
+    "Protein": "6.55g",
+    "Calcium": "37.49mg",
+    "Iron": "5.1mg",
+    "Potassium": "669.93mg",
+    "Vitamin A": "2.73µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0.03µg",
+    "Vitamin C": "0.01mg",
+    "Vitamin D": "0.24µg",
+    "Calories": "239",
+    "Serving Size": "2.49oz",
+    "Allergens": "Dairy, Gluten, Eggs, Wheat, Soy, Alcohol"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "item": "recipe-1156",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=1156",
+  "collected_at": "2026-12-22T22:14:38.808Z",
+  "kind": "dish",
+  "name": "Mexican Rice",
+  "badges": [
+    "Vegan",
+    "Low-Carbon-Footprint"
+  ],
+  "published": {
+    "serving_size": "2.33oz",
+    "calories": 200,
+    "protein_g": 3.92,
+    "carbs_g": 40.74,
+    "fat_g": 1.73,
+    "allergens": [
+      "None"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "1.73g",
+    "Saturated Fat": "0.23g",
+    "Trans Fat": "0.01g",
+    "Cholesterol": "0mg",
+    "Sodium": "202.22mg",
+    "Total Carbohydrate": "40.74g",
+    "Dietary Fiber": "1.11g",
+    "Sugars": "0.52g",
+    "Includes Added Sugars": "0g",
+    "Protein": "3.92g",
+    "Calcium": "37.9mg",
+    "Iron": "1.72mg",
+    "Potassium": "124.83mg",
+    "Vitamin A": "0.11µg",
+    "Vitamin B6": "0.23mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0.14mg",
+    "Vitamin D": "0µg",
+    "Calories": "200",
+    "Serving Size": "2.33oz",
+    "Allergens": "None"
+  }
+}

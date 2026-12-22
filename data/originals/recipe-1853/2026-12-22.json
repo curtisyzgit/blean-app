@@ -1,0 +1,47 @@
+{
+  "item": "recipe-1853",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=1853",
+  "collected_at": "2026-12-22T22:12:24.458Z",
+  "kind": "dish",
+  "name": "Carolina BBQ Pulled Pork Pizza",
+  "badges": [
+    "Contains Gluten",
+    "Contains Wheat",
+    "Contains Dairy"
+  ],
+  "published": {
+    "serving_size": "3.93oz",
+    "calories": 310,
+    "protein_g": 10.2,
+    "carbs_g": 26.68,
+    "fat_g": 17.95,
+    "allergens": [
+      "Gluten",
+      "Wheat",
+      "Dairy"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "17.95g",
+    "Saturated Fat": "4.29g",
+    "Trans Fat": "0.04g",
+    "Cholesterol": "22.71mg",
+    "Sodium": "579.32mg",
+    "Total Carbohydrate": "26.68g",
+    "Dietary Fiber": "1.14g",
+    "Sugars": "3.13g",
+    "Includes Added Sugars": "2.48g",
+    "Protein": "10.2g",
+    "Calcium": "109.92mg",
+    "Iron": "0.57mg",
+    "Potassium": "122.84mg",
+    "Vitamin A": "2.78µg",
+    "Vitamin B6": "0.06mg",
+    "Vitamin B12": "0.16µg",
+    "Vitamin C": "1.35mg",
+    "Vitamin D": "0.12µg",
+    "Calories": "310",
+    "Serving Size": "3.93oz",
+    "Allergens": "Gluten, Wheat, Dairy"
+  }
+}

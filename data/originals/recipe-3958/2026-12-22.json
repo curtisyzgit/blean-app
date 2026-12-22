@@ -1,0 +1,48 @@
+{
+  "item": "recipe-3958",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=3958",
+  "collected_at": "2026-12-22T22:09:49.918Z",
+  "kind": "dish",
+  "name": "Cranberry Crunch Bar",
+  "badges": [
+    "Halal",
+    "Contains Gluten",
+    "Contains Wheat",
+    "Contains Soy"
+  ],
+  "published": {
+    "serving_size": "1.92oz",
+    "calories": 212,
+    "protein_g": 2.67,
+    "carbs_g": 29.87,
+    "fat_g": 9.6,
+    "allergens": [
+      "Gluten",
+      "Wheat",
+      "Soy"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "9.6g",
+    "Saturated Fat": "2.81g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "114.65mg",
+    "Total Carbohydrate": "29.87g",
+    "Dietary Fiber": "2.43g",
+    "Sugars": "15.19g",
+    "Includes Added Sugars": "14.49g",
+    "Protein": "2.67g",
+    "Calcium": "13.27mg",
+    "Iron": "0.82mg",
+    "Potassium": "80.75mg",
+    "Vitamin A": "0.04µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0.01mg",
+    "Vitamin D": "0µg",
+    "Calories": "212",
+    "Serving Size": "1.92oz",
+    "Allergens": "Gluten, Wheat, Soy"
+  }
+}

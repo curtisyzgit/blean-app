@@ -1,0 +1,47 @@
+{
+  "item": "recipe-9687",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=9687",
+  "collected_at": "2026-12-22T22:08:17.163Z",
+  "kind": "dish",
+  "name": "Fresno Chili Beyond Beef",
+  "badges": [
+    "Vegan",
+    "Low-Carbon-Footprint",
+    "Contains Soy",
+    "Contains Wheat"
+  ],
+  "published": {
+    "serving_size": "3.78oz",
+    "calories": 191,
+    "protein_g": 14.42,
+    "carbs_g": 8.7,
+    "fat_g": 10.82,
+    "allergens": [
+      "Soy",
+      "Wheat"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "10.82g",
+    "Saturated Fat": "1.17g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "1822.04mg",
+    "Total Carbohydrate": "8.7g",
+    "Dietary Fiber": "2.02g",
+    "Sugars": "2.99g",
+    "Includes Added Sugars": "0g",
+    "Protein": "14.42g",
+    "Calcium": "26.48mg",
+    "Iron": "1.49mg",
+    "Potassium": "306.16mg",
+    "Vitamin A": "14.49µg",
+    "Vitamin B6": "0.06mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "15.11mg",
+    "Vitamin D": "0µg",
+    "Calories": "191",
+    "Serving Size": "3.78oz",
+    "Allergens": "Soy, Wheat"
+  }
+}

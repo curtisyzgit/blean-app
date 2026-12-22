@@ -1,0 +1,44 @@
+{
+  "item": "recipe-857",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=857",
+  "collected_at": "2026-12-22T21:45:57.600Z",
+  "kind": "dish",
+  "name": "Black Lentils",
+  "badges": [
+    "Vegan",
+    "Low-Carbon-Footprint"
+  ],
+  "published": {
+    "serving_size": "2.03oz",
+    "calories": 199,
+    "protein_g": 13.87,
+    "carbs_g": 35.68,
+    "fat_g": 0.6,
+    "allergens": [
+      "None"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "0.6g",
+    "Saturated Fat": "0.09g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "256.34mg",
+    "Total Carbohydrate": "35.68g",
+    "Dietary Fiber": "6.03g",
+    "Sugars": "1.14g",
+    "Includes Added Sugars": "0g",
+    "Protein": "13.87g",
+    "Calcium": "21.41mg",
+    "Iron": "3.67mg",
+    "Potassium": "381.34mg",
+    "Vitamin A": "1.13µg",
+    "Vitamin B6": "0.3mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "2.54mg",
+    "Vitamin D": "0µg",
+    "Calories": "199",
+    "Serving Size": "2.03oz",
+    "Allergens": "None"
+  }
+}

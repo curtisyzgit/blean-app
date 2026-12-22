@@ -1,0 +1,45 @@
+{
+  "item": "recipe-2418",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=2418",
+  "collected_at": "2026-12-22T21:40:34.262Z",
+  "kind": "dish",
+  "name": "Poached Eggs",
+  "badges": [
+    "Vegetarian",
+    "Low-Carbon-Footprint",
+    "Contains Eggs"
+  ],
+  "published": {
+    "serving_size": "3.61oz",
+    "calories": 143,
+    "protein_g": 12.53,
+    "carbs_g": 0.72,
+    "fat_g": 9.48,
+    "allergens": [
+      "Eggs"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "9.48g",
+    "Saturated Fat": "3.12g",
+    "Trans Fat": "0.04g",
+    "Cholesterol": "371.07mg",
+    "Sodium": "141.64mg",
+    "Total Carbohydrate": "0.72g",
+    "Dietary Fiber": "0g",
+    "Sugars": "0.37g",
+    "Includes Added Sugars": "0g",
+    "Protein": "12.53g",
+    "Calcium": "55.86mg",
+    "Iron": "1.75mg",
+    "Potassium": "137.65mg",
+    "Vitamin A": "159.6µg",
+    "Vitamin B6": "0.17mg",
+    "Vitamin B12": "0.89µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "1.99µg",
+    "Calories": "143",
+    "Serving Size": "3.61oz",
+    "Allergens": "Eggs"
+  }
+}

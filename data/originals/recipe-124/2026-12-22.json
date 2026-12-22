@@ -1,0 +1,41 @@
+{
+  "item": "recipe-124",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=124",
+  "collected_at": "2026-12-22T21:31:39.820Z",
+  "kind": "dish",
+  "name": "Chicken Noodle Soup",
+  "badges": [],
+  "published": {
+    "serving_size": "6.01oz",
+    "calories": 175,
+    "protein_g": 8.5,
+    "carbs_g": 27.35,
+    "fat_g": 4.14,
+    "allergens": [
+      "None"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "4.14g",
+    "Saturated Fat": "0.82g",
+    "Trans Fat": "0g",
+    "Cholesterol": "28.71mg",
+    "Sodium": "186.04mg",
+    "Total Carbohydrate": "27.35g",
+    "Dietary Fiber": "0.83g",
+    "Sugars": "19.84g",
+    "Includes Added Sugars": "0g",
+    "Protein": "8.5g",
+    "Calcium": "22.09mg",
+    "Iron": "0.92mg",
+    "Potassium": "238.22mg",
+    "Vitamin A": "105.35µg",
+    "Vitamin B6": "0.09mg",
+    "Vitamin B12": "0.05µg",
+    "Vitamin C": "2.76mg",
+    "Vitamin D": "0.02µg",
+    "Calories": "175",
+    "Serving Size": "6.01oz",
+    "Allergens": "None"
+  }
+}

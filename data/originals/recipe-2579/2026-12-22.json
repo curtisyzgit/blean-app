@@ -1,0 +1,53 @@
+{
+  "item": "recipe-2579",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=2579",
+  "collected_at": "2026-12-22T21:33:28.143Z",
+  "kind": "dish",
+  "name": "Chicken Caesar Salad",
+  "badges": [
+    "Contains Fish",
+    "Contains Soy",
+    "Contains Gluten",
+    "Contains Wheat",
+    "Contains Dairy",
+    "Contains Eggs"
+  ],
+  "published": {
+    "serving_size": "11oz",
+    "calories": 584,
+    "protein_g": 40.93,
+    "carbs_g": 10.72,
+    "fat_g": 42.95,
+    "allergens": [
+      "Fish",
+      "Soy",
+      "Gluten",
+      "Wheat",
+      "Dairy",
+      "Eggs"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "42.95g",
+    "Saturated Fat": "9.32g",
+    "Trans Fat": "0g",
+    "Cholesterol": "108.1mg",
+    "Sodium": "594.26mg",
+    "Total Carbohydrate": "10.72g",
+    "Dietary Fiber": "2.77g",
+    "Sugars": "1.75g",
+    "Includes Added Sugars": "0.37g",
+    "Protein": "40.93g",
+    "Calcium": "182.78mg",
+    "Iron": "2.12mg",
+    "Potassium": "367.68mg",
+    "Vitamin A": "490.46µg",
+    "Vitamin B6": "0.09mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "5.21mg",
+    "Vitamin D": "0µg",
+    "Calories": "584",
+    "Serving Size": "11oz",
+    "Allergens": "Fish, Soy, Gluten, Wheat, Dairy, Eggs"
+  }
+}

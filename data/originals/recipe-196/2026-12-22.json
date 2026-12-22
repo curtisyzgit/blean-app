@@ -1,0 +1,41 @@
+{
+  "item": "recipe-196",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=196",
+  "collected_at": "2026-12-22T21:39:47.713Z",
+  "kind": "dish",
+  "name": "Turkey",
+  "badges": [],
+  "published": {
+    "serving_size": "4oz",
+    "calories": 101,
+    "protein_g": 16.19,
+    "carbs_g": 6.07,
+    "fat_g": 1.01,
+    "allergens": [
+      "None"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "1.01g",
+    "Saturated Fat": "0g",
+    "Trans Fat": "0g",
+    "Cholesterol": "40.46mg",
+    "Sodium": "849.75mg",
+    "Total Carbohydrate": "6.07g",
+    "Dietary Fiber": "0g",
+    "Sugars": "2.03g",
+    "Includes Added Sugars": "0g",
+    "Protein": "16.19g",
+    "Calcium": "0mg",
+    "Iron": "0mg",
+    "Potassium": "0mg",
+    "Vitamin A": "0µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0µg",
+    "Calories": "101",
+    "Serving Size": "4oz",
+    "Allergens": "None"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "item": "recipe-2922",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=2922",
+  "collected_at": "2026-12-22T21:27:31.967Z",
+  "kind": "dish",
+  "name": "Espresso Decaf",
+  "badges": [
+    "Vegan",
+    "Low-Carbon-Footprint"
+  ],
+  "published": {
+    "serving_size": "2.25oz",
+    "calories": 17,
+    "protein_g": 0.56,
+    "carbs_g": 3.66,
+    "fat_g": 0.01,
+    "allergens": [
+      "None"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "0.01g",
+    "Saturated Fat": "0.01g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "3.47mg",
+    "Total Carbohydrate": "3.66g",
+    "Dietary Fiber": "0g",
+    "Sugars": "0g",
+    "Includes Added Sugars": "0g",
+    "Protein": "0.56g",
+    "Calcium": "8.5mg",
+    "Iron": "0.18mg",
+    "Potassium": "168.49mg",
+    "Vitamin A": "0µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0µg",
+    "Calories": "17",
+    "Serving Size": "2.25oz",
+    "Allergens": "None"
+  }
+}

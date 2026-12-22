@@ -1,0 +1,60 @@
+{
+  "item": "recipe-233",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=233",
+  "collected_at": "2026-12-22T21:21:46.204Z",
+  "kind": "dish",
+  "name": "Fudge Brownie",
+  "badges": [
+    "Vegetarian",
+    "Contains Tree-Nuts",
+    "Contains Dairy",
+    "Contains Gluten",
+    "Contains Eggs",
+    "Contains Wheat",
+    "Contains Soy",
+    "Contains Sesame",
+    "Contains Peanut",
+    "Contains Alcohol"
+  ],
+  "published": {
+    "serving_size": "1.88oz",
+    "calories": 146,
+    "protein_g": 3.35,
+    "carbs_g": 27.48,
+    "fat_g": 7.69,
+    "allergens": [
+      "Tree-Nuts",
+      "Dairy",
+      "Gluten",
+      "Eggs",
+      "Wheat",
+      "Soy",
+      "Sesame",
+      "Peanut",
+      "Alcohol"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "7.69g",
+    "Saturated Fat": "6.3g",
+    "Trans Fat": "0g",
+    "Cholesterol": "55.46mg",
+    "Sodium": "80.93mg",
+    "Total Carbohydrate": "27.48g",
+    "Dietary Fiber": "1.75g",
+    "Sugars": "19.72g",
+    "Includes Added Sugars": "18.91g",
+    "Protein": "3.35g",
+    "Calcium": "13.52mg",
+    "Iron": "1.74mg",
+    "Potassium": "191.01mg",
+    "Vitamin A": "0.29µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0.01mg",
+    "Vitamin D": "0.24µg",
+    "Calories": "146",
+    "Serving Size": "1.88oz",
+    "Allergens": "Tree-Nuts, Dairy, Gluten, Eggs, Wheat, Soy, Sesame, Peanut, Alcohol"
+  }
+}

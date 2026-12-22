@@ -1,0 +1,53 @@
+{
+  "item": "recipe-3964",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=3964",
+  "collected_at": "2026-12-22T22:13:21.203Z",
+  "kind": "dish",
+  "name": "Key Lime Pie",
+  "badges": [
+    "Vegetarian",
+    "Halal",
+    "Contains Dairy",
+    "Contains Gluten",
+    "Contains Eggs",
+    "Contains Wheat",
+    "Contains Soy"
+  ],
+  "published": {
+    "serving_size": "4.55oz",
+    "calories": 396,
+    "protein_g": 7.98,
+    "carbs_g": 60.66,
+    "fat_g": 13.71,
+    "allergens": [
+      "Dairy",
+      "Gluten",
+      "Eggs",
+      "Wheat",
+      "Soy"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "13.71g",
+    "Saturated Fat": "7.09g",
+    "Trans Fat": "0g",
+    "Cholesterol": "92.23mg",
+    "Sodium": "214.21mg",
+    "Total Carbohydrate": "60.66g",
+    "Dietary Fiber": "1.06g",
+    "Sugars": "47.9g",
+    "Includes Added Sugars": "6.96g",
+    "Protein": "7.98g",
+    "Calcium": "214.67mg",
+    "Iron": "0.88mg",
+    "Potassium": "262.81mg",
+    "Vitamin A": "0.22µg",
+    "Vitamin B6": "0.01mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "1.41mg",
+    "Vitamin D": "0µg",
+    "Calories": "396",
+    "Serving Size": "4.55oz",
+    "Allergens": "Dairy, Gluten, Eggs, Wheat, Soy"
+  }
+}

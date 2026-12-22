@@ -1,0 +1,44 @@
+{
+  "item": "recipe-1671",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=1671",
+  "collected_at": "2026-12-22T21:35:57.701Z",
+  "kind": "dish",
+  "name": "Black Beans",
+  "badges": [
+    "Vegan",
+    "Low-Carbon-Footprint"
+  ],
+  "published": {
+    "serving_size": "1oz",
+    "calories": 29,
+    "protein_g": 1.73,
+    "carbs_g": 4.99,
+    "fat_g": 0.11,
+    "allergens": [
+      "None"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "0.11g",
+    "Saturated Fat": "0g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "78.09mg",
+    "Total Carbohydrate": "4.99g",
+    "Dietary Fiber": "1.3g",
+    "Sugars": "0.22g",
+    "Includes Added Sugars": "0g",
+    "Protein": "1.73g",
+    "Calcium": "11.28mg",
+    "Iron": "0.39mg",
+    "Potassium": "119.31mg",
+    "Vitamin A": "0µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0µg",
+    "Calories": "29",
+    "Serving Size": "1oz",
+    "Allergens": "None"
+  }
+}

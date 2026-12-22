@@ -1,0 +1,759 @@
+{
+  "location": "The Study at Hedrick",
+  "menu_date": "2026-12-21",
+  "source_url": "https://dining.ucla.edu/the-study-at-hedrick/?date=2026-12-21",
+  "collected_at": "2026-12-22T22:02:13.312Z",
+  "hours": null,
+  "shown_date": "December 21, 2026",
+  "items": [
+    {
+      "meal": "All Day",
+      "station": "DAILY SPECIALS",
+      "name": "Pumpkin Spice Waffle w/ Spiced Whip",
+      "item": "recipe-10737",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=10737"
+    },
+    {
+      "meal": "All Day",
+      "station": "Craft-Your-Own Breakfast Skillet",
+      "name": "Craft Your Own Breakfast Skillet",
+      "item": "recipe-3891",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=3891"
+    },
+    {
+      "meal": "All Day",
+      "station": "Tartines",
+      "name": "Croque Monsieur",
+      "item": "recipe-768",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=768"
+    },
+    {
+      "meal": "All Day",
+      "station": "Tartines",
+      "name": "Croque Madame",
+      "item": "recipe-767",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=767"
+    },
+    {
+      "meal": "All Day",
+      "station": "Crêpes",
+      "name": "Chocolate-Hazelnut & Seasonal Fresh Fruit Crepe",
+      "item": "recipe-765",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=765"
+    },
+    {
+      "meal": "All Day",
+      "station": "Waffles",
+      "name": "Whipped Cream & Seasonal Fresh Fruit Belgian Waffle",
+      "item": "recipe-773",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=773"
+    },
+    {
+      "meal": "All Day",
+      "station": "Waffles",
+      "name": "Chocolate-Hazelnut & Seasonal Fresh Fruit Belgian Waffle",
+      "item": "recipe-771",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=771"
+    },
+    {
+      "meal": "All Day",
+      "station": "Waffles",
+      "name": "Waffle with Caramel & Seasonal Fresh Fruit",
+      "item": "recipe-8470",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=8470"
+    },
+    {
+      "meal": "All Day",
+      "station": "Bagel & Croissant Bar",
+      "name": "Craft Your Own Breakfast Sandwich",
+      "item": "recipe-3897",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=3897"
+    },
+    {
+      "meal": "All Day",
+      "station": "Bagel & Croissant Bar",
+      "name": "Create Your Own Breakfast Croissant",
+      "item": "recipe-6581",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6581"
+    },
+    {
+      "meal": "All Day",
+      "station": "Coffee & Tea",
+      "name": "Brewed Tea",
+      "item": "recipe-775",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=775"
+    },
+    {
+      "meal": "All Day",
+      "station": "Coffee & Tea",
+      "name": "Hot Chocolate",
+      "item": "recipe-481",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=481"
+    },
+    {
+      "meal": "All Day",
+      "station": "Coffee & Tea",
+      "name": "Brewed Coffee",
+      "item": "recipe-469",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=469"
+    },
+    {
+      "meal": "All Day",
+      "station": "Coffee & Tea",
+      "name": "Espresso Decaf",
+      "item": "recipe-2922",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=2922"
+    },
+    {
+      "meal": "All Day",
+      "station": "Coffee & Tea",
+      "name": "Iced Brewed Coffee",
+      "item": "recipe-776",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=776"
+    },
+    {
+      "meal": "All Day",
+      "station": "Coffee & Tea",
+      "name": "Nitro Cold Coffee",
+      "item": "recipe-777",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=777"
+    },
+    {
+      "meal": "All Day",
+      "station": "Coffee & Tea",
+      "name": "Chai Tea Latte",
+      "item": "recipe-477",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=477"
+    },
+    {
+      "meal": "All Day",
+      "station": "Coffee & Tea",
+      "name": "Horchata Latte",
+      "item": "recipe-9205",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=9205"
+    },
+    {
+      "meal": "All Day",
+      "station": "Espresso / Nitro",
+      "name": "Americano",
+      "item": "recipe-468",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=468"
+    },
+    {
+      "meal": "All Day",
+      "station": "Espresso / Nitro",
+      "name": "Cappuccino",
+      "item": "recipe-474",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=474"
+    },
+    {
+      "meal": "All Day",
+      "station": "Espresso / Nitro",
+      "name": "Café Latte",
+      "item": "recipe-471",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=471"
+    },
+    {
+      "meal": "All Day",
+      "station": "Espresso / Nitro",
+      "name": "Caramel Latte",
+      "item": "recipe-475",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=475"
+    },
+    {
+      "meal": "All Day",
+      "station": "Espresso / Nitro",
+      "name": "Espresso",
+      "item": "recipe-467",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=467"
+    },
+    {
+      "meal": "All Day",
+      "station": "Espresso / Nitro",
+      "name": "Mocha Latte",
+      "item": "recipe-483",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=483"
+    },
+    {
+      "meal": "All Day",
+      "station": "Espresso / Nitro",
+      "name": "Vanilla Latte",
+      "item": "recipe-484",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=484"
+    },
+    {
+      "meal": "All Day",
+      "station": "Espresso / Nitro",
+      "name": "White Chocolate Latte",
+      "item": "recipe-485",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=485"
+    },
+    {
+      "meal": "All Day",
+      "station": "CAKES & TARTS",
+      "name": "Oatmeal Raisin Cookie",
+      "item": "recipe-5429",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=5429"
+    },
+    {
+      "meal": "All Day",
+      "station": "CAKES & TARTS",
+      "name": "Chocolate Chip Cookie",
+      "item": "recipe-5428",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=5428"
+    },
+    {
+      "meal": "All Day",
+      "station": "CAKES & TARTS",
+      "name": "S'mores Tart",
+      "item": "recipe-10137",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=10137"
+    },
+    {
+      "meal": "All Day",
+      "station": "CAKES & TARTS",
+      "name": "Fudgy Brownie",
+      "item": "recipe-821",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=821"
+    },
+    {
+      "meal": "All Day",
+      "station": "CAKES & TARTS",
+      "name": "Red Velvet Cake",
+      "item": "recipe-2667",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=2667"
+    },
+    {
+      "meal": "All Day",
+      "station": "PASTRIES & VERRINES",
+      "name": "Chocolate Croissant",
+      "item": "recipe-500",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=500"
+    },
+    {
+      "meal": "All Day",
+      "station": "PASTRIES & VERRINES",
+      "name": "Croissant",
+      "item": "recipe-7605",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7605"
+    },
+    {
+      "meal": "All Day",
+      "station": "PASTRIES & VERRINES",
+      "name": "Bagel Cinnamon Raisin",
+      "item": "ingredient-7800",
+      "source_url": "https://dining.ucla.edu/menu-item/?ingredient=7800"
+    },
+    {
+      "meal": "All Day",
+      "station": "PASTRIES & VERRINES",
+      "name": "Bagel Everything Cheese",
+      "item": "ingredient-7807",
+      "source_url": "https://dining.ucla.edu/menu-item/?ingredient=7807"
+    },
+    {
+      "meal": "All Day",
+      "station": "PASTRIES & VERRINES",
+      "name": "Bagel Everything Jalapeno Cheese",
+      "item": "ingredient-7808",
+      "source_url": "https://dining.ucla.edu/menu-item/?ingredient=7808"
+    },
+    {
+      "meal": "All Day",
+      "station": "PASTRIES & VERRINES",
+      "name": "Everything Bagels",
+      "item": "recipe-6472",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6472"
+    },
+    {
+      "meal": "All Day",
+      "station": "PASTRIES & VERRINES",
+      "name": "Banana Walnut Muffin",
+      "item": "recipe-5422",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=5422"
+    },
+    {
+      "meal": "All Day",
+      "station": "PASTRIES & VERRINES",
+      "name": "Blueberry Muffin",
+      "item": "recipe-5421",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=5421"
+    },
+    {
+      "meal": "All Day",
+      "station": "PASTRIES & VERRINES",
+      "name": "Lemon Muffin",
+      "item": "recipe-4136",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=4136"
+    },
+    {
+      "meal": "All Day",
+      "station": "PASTRIES & VERRINES",
+      "name": "Red Velvet Cake",
+      "item": "recipe-2667",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=2667"
+    },
+    {
+      "meal": "All Day",
+      "station": "PASTRIES & VERRINES",
+      "name": "Maple Pecan Danish",
+      "item": "recipe-10347",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=10347"
+    },
+    {
+      "meal": "All Day",
+      "station": "PASTRIES & VERRINES",
+      "name": "Praline Eclair",
+      "item": "recipe-10289",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=10289"
+    },
+    {
+      "meal": "All Day",
+      "station": "PASTRIES & VERRINES",
+      "name": "Apple Turnover",
+      "item": "recipe-487",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=487"
+    },
+    {
+      "meal": "All Day",
+      "station": "PASTRIES & VERRINES",
+      "name": "Peach Cobbler",
+      "item": "recipe-10153",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=10153"
+    },
+    {
+      "meal": "All Day",
+      "station": "PASTRIES & VERRINES",
+      "name": "Pumpkin Chia Pudding w/ Cloud Cream",
+      "item": "recipe-10121",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=10121"
+    },
+    {
+      "meal": "All Day",
+      "station": "Handcraft Beverages",
+      "name": "Strawberry Hibiscus Lemonade",
+      "item": "recipe-8473",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=8473"
+    },
+    {
+      "meal": "All Day",
+      "station": "Handcraft Beverages",
+      "name": "Mango Mint",
+      "item": "recipe-8475",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=8475"
+    },
+    {
+      "meal": "All Day",
+      "station": "Handcraft Beverages",
+      "name": "Vitamin C Booster",
+      "item": "recipe-9628",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=9628"
+    },
+    {
+      "meal": "All Day",
+      "station": "Kombucha on Tap",
+      "name": "Pink Lady Apple Kombucha",
+      "item": "recipe-727",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=727"
+    },
+    {
+      "meal": "All Day",
+      "station": "Kombucha on Tap",
+      "name": "Pomegranate Kombucha",
+      "item": "recipe-728",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=728"
+    },
+    {
+      "meal": "All Day",
+      "station": "Kombucha on Tap",
+      "name": "Passion Fruit Tangerine Kombucha",
+      "item": "recipe-6019",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6019"
+    },
+    {
+      "meal": "All Day",
+      "station": "BUILD AND GO BREAKFAST YOGURT",
+      "name": "BUILD AND GO BREAKFAST YOGURT",
+      "item": "recipe-8840",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=8840"
+    },
+    {
+      "meal": "All Day",
+      "station": "BUILD AND GO FROZEN YOGURT",
+      "name": "Build and Go Frozen Yogurt",
+      "item": "recipe-8832",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=8832"
+    },
+    {
+      "meal": "All Day",
+      "station": "CRAFT-YOUR-OWN",
+      "name": "Craft Your Own Salad",
+      "item": "recipe-3742",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=3742"
+    },
+    {
+      "meal": "All Day",
+      "station": "CRAFT-YOUR-OWN",
+      "name": "Craft Your Own Pizza",
+      "item": "recipe-3825",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=3825"
+    },
+    {
+      "meal": "All Day",
+      "station": "CRAFT-YOUR-OWN",
+      "name": "Create Your Own Sandwich",
+      "item": "recipe-3689",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=3689"
+    },
+    {
+      "meal": "All Day",
+      "station": "Fries",
+      "name": "Swiss Fondue Frites",
+      "item": "recipe-763",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=763"
+    },
+    {
+      "meal": "All Day",
+      "station": "Fries",
+      "name": "Fondue Frites w/ Rasher",
+      "item": "recipe-764",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=764"
+    },
+    {
+      "meal": "All Day",
+      "station": "Fries",
+      "name": "Beef Chili Fondue Fries",
+      "item": "recipe-8573",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=8573"
+    },
+    {
+      "meal": "All Day",
+      "station": "Fries",
+      "name": "Fish & Chips",
+      "item": "recipe-8951",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=8951"
+    },
+    {
+      "meal": "All Day",
+      "station": "Plates",
+      "name": "Bavarian Pretzel and Sausage Platter",
+      "item": "recipe-740",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=740"
+    },
+    {
+      "meal": "All Day",
+      "station": "Plates",
+      "name": "Pastrami French Dip Sandwich",
+      "item": "recipe-10027",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=10027"
+    },
+    {
+      "meal": "All Day",
+      "station": "Soup Salad Combo",
+      "name": "Broccoli Cheddar Soup",
+      "item": "recipe-116",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=116"
+    },
+    {
+      "meal": "All Day",
+      "station": "Soup Salad Combo",
+      "name": "Chicken Noodle Soup",
+      "item": "recipe-124",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=124"
+    },
+    {
+      "meal": "All Day",
+      "station": "Market Entrées",
+      "name": "Fresh Fruit Cup",
+      "item": "recipe-719",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=719"
+    },
+    {
+      "meal": "All Day",
+      "station": "Market Entrées",
+      "name": "Vegan Muesli",
+      "item": "recipe-722",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=722"
+    },
+    {
+      "meal": "All Day",
+      "station": "Market Entrées",
+      "name": "Bircher Muesli w/ Nuts",
+      "item": "recipe-704",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=704"
+    },
+    {
+      "meal": "All Day",
+      "station": "Market Entrées",
+      "name": "Spiced Apple Caramel Parfait",
+      "item": "recipe-720",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=720"
+    },
+    {
+      "meal": "All Day",
+      "station": "Market Entrées",
+      "name": "Blueberry Strudel Parfait",
+      "item": "recipe-705",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=705"
+    },
+    {
+      "meal": "All Day",
+      "station": "Market Entrées",
+      "name": "Cheese & Cracker Protein Box",
+      "item": "recipe-716",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=716"
+    },
+    {
+      "meal": "All Day",
+      "station": "Market Entrées",
+      "name": "Apple & Peanut Butter Box",
+      "item": "recipe-799",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=799"
+    },
+    {
+      "meal": "All Day",
+      "station": "Market Entrées",
+      "name": "Chia Pudding Parfait",
+      "item": "recipe-10051",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=10051"
+    },
+    {
+      "meal": "All Day",
+      "station": "Market Entrées",
+      "name": "Prosciutto, Melon & Burrata",
+      "item": "recipe-10025",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=10025"
+    },
+    {
+      "meal": "All Day",
+      "station": "Market Sandwiches",
+      "name": "Peanut Butter & Strawberry Preserves Sandwich",
+      "item": "recipe-686",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=686"
+    },
+    {
+      "meal": "All Day",
+      "station": "Market Sandwiches",
+      "name": "Caprese Sandwich",
+      "item": "recipe-708",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=708"
+    },
+    {
+      "meal": "All Day",
+      "station": "Market Sandwiches",
+      "name": "Egg Salad Sandwich",
+      "item": "recipe-684",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=684"
+    },
+    {
+      "meal": "All Day",
+      "station": "Market Sandwiches",
+      "name": "Chicken Salad Sandwich",
+      "item": "recipe-680",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=680"
+    },
+    {
+      "meal": "All Day",
+      "station": "Market Sandwiches",
+      "name": "Chipotle Turkey Club Sandwich",
+      "item": "recipe-709",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=709"
+    },
+    {
+      "meal": "All Day",
+      "station": "Market Sandwiches",
+      "name": "Ultimate BLT Sandwich",
+      "item": "recipe-689",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=689"
+    },
+    {
+      "meal": "All Day",
+      "station": "Market Sandwiches",
+      "name": "The Study Sandwich",
+      "item": "recipe-1012",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=1012"
+    },
+    {
+      "meal": "All Day",
+      "station": "Market Sandwiches",
+      "name": "Tuna Salad Croissant Sandwich",
+      "item": "recipe-930",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=930"
+    },
+    {
+      "meal": "All Day",
+      "station": "Market Sandwiches",
+      "name": "Ham & Swiss Croissant Sandwich",
+      "item": "recipe-1011",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=1011"
+    },
+    {
+      "meal": "All Day",
+      "station": "Market Sandwiches",
+      "name": "Pesto Turkey Bacon Wrap",
+      "item": "recipe-8295",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=8295"
+    },
+    {
+      "meal": "All Day",
+      "station": "Market Sandwiches",
+      "name": "Vegan Chicken Caesar Wrap",
+      "item": "recipe-8296",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=8296"
+    },
+    {
+      "meal": "All Day",
+      "station": "Market Salads",
+      "name": "Chicken Caesar Salad",
+      "item": "recipe-2579",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=2579"
+    },
+    {
+      "meal": "All Day",
+      "station": "Market Salads",
+      "name": "Tarragon Chicken Salad",
+      "item": "recipe-1528",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=1528"
+    },
+    {
+      "meal": "All Day",
+      "station": "Market Salads",
+      "name": "Louie Shrimp & Avocado Salad",
+      "item": "recipe-702",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=702"
+    },
+    {
+      "meal": "All Day",
+      "station": "Market Salads",
+      "name": "Cucumber Dill & Salmon Salad",
+      "item": "recipe-2567",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=2567"
+    },
+    {
+      "meal": "All Day",
+      "station": "Market Salads",
+      "name": "Tuna Salad",
+      "item": "recipe-692",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=692"
+    },
+    {
+      "meal": "All Day",
+      "station": "Market Salads",
+      "name": "Vegan Chicken Caesar Salad",
+      "item": "recipe-8471",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=8471"
+    },
+    {
+      "meal": "All Day",
+      "station": "Market Salads",
+      "name": "Pepper Steak Salad",
+      "item": "recipe-711",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=711"
+    },
+    {
+      "meal": "All Day",
+      "station": "Market Beverages",
+      "name": "Standard Beverage",
+      "item": "ingredient-7919",
+      "source_url": "https://dining.ucla.edu/menu-item/?ingredient=7919"
+    },
+    {
+      "meal": "All Day",
+      "station": "Market Beverages",
+      "name": "Premium Beverage",
+      "item": "ingredient-7918",
+      "source_url": "https://dining.ucla.edu/menu-item/?ingredient=7918"
+    },
+    {
+      "meal": "All Day",
+      "station": "Sides",
+      "name": "Sea Salt Kettle Chips",
+      "item": "recipe-6557",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6557"
+    },
+    {
+      "meal": "All Day",
+      "station": "Sides",
+      "name": "BBQ Kettle Chips",
+      "item": "recipe-6558",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6558"
+    },
+    {
+      "meal": "All Day",
+      "station": "Sides",
+      "name": "Smartfood White Cheddar Popcorn",
+      "item": "recipe-6563",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6563"
+    },
+    {
+      "meal": "All Day",
+      "station": "Sides",
+      "name": "Apple",
+      "item": "recipe-6434",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6434"
+    },
+    {
+      "meal": "All Day",
+      "station": "Sides",
+      "name": "Banana",
+      "item": "recipe-6437",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6437"
+    },
+    {
+      "meal": "All Day",
+      "station": "Sides",
+      "name": "Oranges",
+      "item": "recipe-6438",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6438"
+    },
+    {
+      "meal": "All Day",
+      "station": "Sides",
+      "name": "Orange Juice",
+      "item": "recipe-6568",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6568"
+    },
+    {
+      "meal": "All Day",
+      "station": "Sides",
+      "name": "Apple Juice",
+      "item": "recipe-6567",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6567"
+    },
+    {
+      "meal": "All Day",
+      "station": "Sides",
+      "name": "Lowfat Milk",
+      "item": "recipe-6570",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6570"
+    },
+    {
+      "meal": "All Day",
+      "station": "Sides",
+      "name": "Chocolate Milk",
+      "item": "recipe-6571",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6571"
+    },
+    {
+      "meal": "All Day",
+      "station": "Sides",
+      "name": "Nonfat Milk",
+      "item": "recipe-6569",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6569"
+    },
+    {
+      "meal": "All Day",
+      "station": "Sides",
+      "name": "Soy Milk",
+      "item": "recipe-6572",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6572"
+    },
+    {
+      "meal": "All Day",
+      "station": "Sides",
+      "name": "Assorted Cereal Cups",
+      "item": "recipe-7530",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7530"
+    }
+  ]
+}

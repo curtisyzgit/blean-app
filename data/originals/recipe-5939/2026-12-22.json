@@ -1,0 +1,177 @@
+{
+  "item": "recipe-5939",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=5939",
+  "collected_at": "2026-12-22T21:21:10.139Z",
+  "kind": "build-your-own",
+  "name": "Salad Bar",
+  "badges": [],
+  "options": [
+    {
+      "name": "Diced Chicken Breast",
+      "item": "recipe-7070",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7070"
+    },
+    {
+      "name": "Bay Shrimp",
+      "item": "recipe-8101",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=8101"
+    },
+    {
+      "name": "Tuna",
+      "item": "recipe-8052",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=8052"
+    },
+    {
+      "name": "Diced Tofu",
+      "item": "recipe-7560",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7560"
+    },
+    {
+      "name": "Diced Ham",
+      "item": "recipe-8102",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=8102"
+    },
+    {
+      "name": "Chorizo Sausage Sub",
+      "item": "recipe-8068",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=8068"
+    },
+    {
+      "name": "Romaine Lettuce",
+      "item": "recipe-1655",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=1655"
+    },
+    {
+      "name": "Iceberg Lettuce",
+      "item": "recipe-1659",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=1659"
+    },
+    {
+      "name": "Spinach",
+      "item": "recipe-1624",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=1624"
+    },
+    {
+      "name": "Power Greens Blend",
+      "item": "recipe-1996",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=1996"
+    },
+    {
+      "name": "Sliced Black Olives",
+      "item": "recipe-1670",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=1670"
+    },
+    {
+      "name": "Garbanzo Beans",
+      "item": "recipe-1030",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=1030"
+    },
+    {
+      "name": "Black Beans",
+      "item": "recipe-1671",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=1671"
+    },
+    {
+      "name": "Shredded Carrots",
+      "item": "recipe-3970",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=3970"
+    },
+    {
+      "name": "Cherry Tomatoes",
+      "item": "recipe-7563",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7563"
+    },
+    {
+      "name": "Cucumber",
+      "item": "recipe-1667",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=1667"
+    },
+    {
+      "name": "Artichoke Hearts",
+      "item": "recipe-7565",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7565"
+    },
+    {
+      "name": "Corn",
+      "item": "recipe-1678",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=1678"
+    },
+    {
+      "name": "Shredded Cheddar Cheese",
+      "item": "recipe-7069",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7069"
+    },
+    {
+      "name": "Hard Cooked Eggs",
+      "item": "recipe-2018",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=2018"
+    },
+    {
+      "name": "Quinoa",
+      "item": "recipe-816",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=816"
+    },
+    {
+      "name": "Pepperoncini",
+      "item": "recipe-1681",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=1681"
+    },
+    {
+      "name": "Red Onions",
+      "item": "recipe-7562",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7562"
+    },
+    {
+      "name": "Dried Cranberry",
+      "item": "recipe-7219",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7219"
+    },
+    {
+      "name": "Banana Chips",
+      "item": "recipe-8103",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=8103"
+    },
+    {
+      "name": "Herb Seasoned Crouton",
+      "item": "recipe-7667",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7667"
+    },
+    {
+      "name": "Melted Mozzarella Shreds",
+      "item": "recipe-7647",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7647"
+    },
+    {
+      "name": "Kidney Beans",
+      "item": "recipe-6221",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6221"
+    },
+    {
+      "name": "Caesar Salad Dressing",
+      "item": "recipe-112",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=112"
+    },
+    {
+      "name": "Ranch Dressing",
+      "item": "recipe-113",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=113"
+    },
+    {
+      "name": "Balsamic Vinaigrette",
+      "item": "recipe-119",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=119"
+    },
+    {
+      "name": "Red Wine Vinaigrette",
+      "item": "recipe-2215",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=2215"
+    },
+    {
+      "name": "Honey Apple Cider Vinaigrette",
+      "item": "recipe-4274",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=4274"
+    }
+  ],
+  "published": null,
+  "as_printed": null
+}

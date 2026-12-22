@@ -1,0 +1,51 @@
+{
+  "item": "recipe-709",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=709",
+  "collected_at": "2026-12-22T21:32:52.022Z",
+  "kind": "dish",
+  "name": "Chipotle Turkey Club Sandwich",
+  "badges": [
+    "Contains Soy",
+    "Contains Gluten",
+    "Contains Wheat",
+    "Contains Dairy",
+    "Contains Eggs"
+  ],
+  "published": {
+    "serving_size": "15.46oz",
+    "calories": 1227,
+    "protein_g": 48.2,
+    "carbs_g": 110.38,
+    "fat_g": 65.95,
+    "allergens": [
+      "Soy",
+      "Gluten",
+      "Wheat",
+      "Dairy",
+      "Eggs"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "65.95g",
+    "Saturated Fat": "17.97g",
+    "Trans Fat": "0g",
+    "Cholesterol": "113.49mg",
+    "Sodium": "3557.75mg",
+    "Total Carbohydrate": "110.38g",
+    "Dietary Fiber": "9.29g",
+    "Sugars": "8.15g",
+    "Includes Added Sugars": "5.74g",
+    "Protein": "48.2g",
+    "Calcium": "214.02mg",
+    "Iron": "6.18mg",
+    "Potassium": "437.28mg",
+    "Vitamin A": "116.25µg",
+    "Vitamin B6": "0.22mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "12.27mg",
+    "Vitamin D": "0.18µg",
+    "Calories": "1227",
+    "Serving Size": "15.46oz",
+    "Allergens": "Soy, Gluten, Wheat, Dairy, Eggs"
+  }
+}

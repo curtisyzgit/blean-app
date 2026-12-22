@@ -1,0 +1,45 @@
+{
+  "item": "recipe-6121",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=6121",
+  "collected_at": "2026-12-22T22:15:45.852Z",
+  "kind": "dish",
+  "name": "Fried Eggs",
+  "badges": [
+    "Vegetarian",
+    "Low-Carbon-Footprint",
+    "Contains Eggs"
+  ],
+  "published": {
+    "serving_size": "1.87oz",
+    "calories": 95,
+    "protein_g": 6.78,
+    "carbs_g": 0,
+    "fat_g": 7.69,
+    "allergens": [
+      "Eggs"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "7.69g",
+    "Saturated Fat": "1.92g",
+    "Trans Fat": "0.02g",
+    "Cholesterol": "186.5mg",
+    "Sodium": "67.82mg",
+    "Total Carbohydrate": "0g",
+    "Dietary Fiber": "0g",
+    "Sugars": "0g",
+    "Includes Added Sugars": "0g",
+    "Protein": "6.78g",
+    "Calcium": "33.91mg",
+    "Iron": "0.9mg",
+    "Potassium": "67.82mg",
+    "Vitamin A": "0µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "1.02µg",
+    "Calories": "95",
+    "Serving Size": "1.87oz",
+    "Allergens": "Eggs"
+  }
+}

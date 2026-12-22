@@ -1,0 +1,47 @@
+{
+  "item": "recipe-711",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=711",
+  "collected_at": "2026-12-22T21:33:59.114Z",
+  "kind": "dish",
+  "name": "Pepper Steak Salad",
+  "badges": [
+    "Contains Tree-Nuts",
+    "Contains Dairy",
+    "Contains Alcohol"
+  ],
+  "published": {
+    "serving_size": "12.8oz",
+    "calories": 855,
+    "protein_g": 51.26,
+    "carbs_g": 40.38,
+    "fat_g": 56.27,
+    "allergens": [
+      "Tree-Nuts",
+      "Dairy",
+      "Alcohol"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "56.27g",
+    "Saturated Fat": "11.28g",
+    "Trans Fat": "0.07g",
+    "Cholesterol": "133.58mg",
+    "Sodium": "1203.81mg",
+    "Total Carbohydrate": "40.38g",
+    "Dietary Fiber": "7.51g",
+    "Sugars": "29.28g",
+    "Includes Added Sugars": "3.41g",
+    "Protein": "51.26g",
+    "Calcium": "235.31mg",
+    "Iron": "5.8mg",
+    "Potassium": "1120.07mg",
+    "Vitamin A": "404.99µg",
+    "Vitamin B6": "1.09mg",
+    "Vitamin B12": "2.32µg",
+    "Vitamin C": "24.71mg",
+    "Vitamin D": "0µg",
+    "Calories": "855",
+    "Serving Size": "12.8oz",
+    "Allergens": "Tree-Nuts, Dairy, Alcohol"
+  }
+}

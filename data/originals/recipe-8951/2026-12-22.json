@@ -1,0 +1,51 @@
+{
+  "item": "recipe-8951",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=8951",
+  "collected_at": "2026-12-22T21:31:19.183Z",
+  "kind": "dish",
+  "name": "Fish & Chips",
+  "badges": [
+    "Contains Fish",
+    "Contains Soy",
+    "Contains Gluten",
+    "Contains Wheat",
+    "Contains Eggs"
+  ],
+  "published": {
+    "serving_size": "16oz",
+    "calories": 968,
+    "protein_g": 30.93,
+    "carbs_g": 70.61,
+    "fat_g": 85.8,
+    "allergens": [
+      "Fish",
+      "Soy",
+      "Gluten",
+      "Wheat",
+      "Eggs"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "85.8g",
+    "Saturated Fat": "15.01g",
+    "Trans Fat": "0g",
+    "Cholesterol": "111.52mg",
+    "Sodium": "2717.69mg",
+    "Total Carbohydrate": "70.61g",
+    "Dietary Fiber": "4.67g",
+    "Sugars": "3.13g",
+    "Includes Added Sugars": "0g",
+    "Protein": "30.93g",
+    "Calcium": "46.53mg",
+    "Iron": "2.58mg",
+    "Potassium": "1096.79mg",
+    "Vitamin A": "0.63µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0.73mg",
+    "Vitamin D": "0µg",
+    "Calories": "968",
+    "Serving Size": "16oz",
+    "Allergens": "Fish, Soy, Gluten, Wheat, Eggs"
+  }
+}

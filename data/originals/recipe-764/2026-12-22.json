@@ -1,0 +1,51 @@
+{
+  "item": "recipe-764",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=764",
+  "collected_at": "2026-12-22T21:31:08.849Z",
+  "kind": "dish",
+  "name": "Fondue Frites w/ Rasher",
+  "badges": [
+    "Contains Soy",
+    "Contains Gluten",
+    "Contains Wheat",
+    "Contains Dairy",
+    "Contains Alcohol"
+  ],
+  "published": {
+    "serving_size": "18.44oz",
+    "calories": 993,
+    "protein_g": 22.95,
+    "carbs_g": 86.09,
+    "fat_g": 60.63,
+    "allergens": [
+      "Soy",
+      "Gluten",
+      "Wheat",
+      "Dairy",
+      "Alcohol"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "60.63g",
+    "Saturated Fat": "27.91g",
+    "Trans Fat": "0.05g",
+    "Cholesterol": "137.68mg",
+    "Sodium": "2021.96mg",
+    "Total Carbohydrate": "86.09g",
+    "Dietary Fiber": "8.36g",
+    "Sugars": "7.21g",
+    "Includes Added Sugars": "0g",
+    "Protein": "22.95g",
+    "Calcium": "184.51mg",
+    "Iron": "2.51mg",
+    "Potassium": "1450.13mg",
+    "Vitamin A": "93.04µg",
+    "Vitamin B6": "0.21mg",
+    "Vitamin B12": "0.84µg",
+    "Vitamin C": "12.02mg",
+    "Vitamin D": "0.31µg",
+    "Calories": "993",
+    "Serving Size": "18.44oz",
+    "Allergens": "Soy, Gluten, Wheat, Dairy, Alcohol"
+  }
+}

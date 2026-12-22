@@ -1,0 +1,50 @@
+{
+  "item": "recipe-300",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=300",
+  "collected_at": "2026-12-22T22:16:58.023Z",
+  "kind": "dish",
+  "name": "Double Chocolate Cookie",
+  "badges": [
+    "Vegetarian",
+    "Contains Gluten",
+    "Contains Wheat",
+    "Contains Soy",
+    "Contains Alcohol"
+  ],
+  "published": {
+    "serving_size": "1.3oz",
+    "calories": 166,
+    "protein_g": 1.99,
+    "carbs_g": 22.23,
+    "fat_g": 8.48,
+    "allergens": [
+      "Gluten",
+      "Wheat",
+      "Soy",
+      "Alcohol"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "8.48g",
+    "Saturated Fat": "3.24g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "95.77mg",
+    "Total Carbohydrate": "22.23g",
+    "Dietary Fiber": "1.21g",
+    "Sugars": "13.73g",
+    "Includes Added Sugars": "13.72g",
+    "Protein": "1.99g",
+    "Calcium": "4.61mg",
+    "Iron": "1.29mg",
+    "Potassium": "86.15mg",
+    "Vitamin A": "0.1µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0µg",
+    "Calories": "166",
+    "Serving Size": "1.3oz",
+    "Allergens": "Gluten, Wheat, Soy, Alcohol"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "item": "recipe-720",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=720",
+  "collected_at": "2026-12-22T21:32:00.435Z",
+  "kind": "dish",
+  "name": "Spiced Apple Caramel Parfait",
+  "badges": [
+    "Vegetarian",
+    "Contains Gluten",
+    "Contains Wheat",
+    "Contains Dairy"
+  ],
+  "published": {
+    "serving_size": "15.12oz",
+    "calories": 865,
+    "protein_g": 21.47,
+    "carbs_g": 141.02,
+    "fat_g": 24.85,
+    "allergens": [
+      "Gluten",
+      "Wheat",
+      "Dairy"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "24.85g",
+    "Saturated Fat": "14.44g",
+    "Trans Fat": "0.09g",
+    "Cholesterol": "72.97mg",
+    "Sodium": "249.04mg",
+    "Total Carbohydrate": "141.02g",
+    "Dietary Fiber": "3.51g",
+    "Sugars": "101.43g",
+    "Includes Added Sugars": "26.22g",
+    "Protein": "21.47g",
+    "Calcium": "291.38mg",
+    "Iron": "1.41mg",
+    "Potassium": "417.36mg",
+    "Vitamin A": "242.75µg",
+    "Vitamin B6": "0.13mg",
+    "Vitamin B12": "0.9µg",
+    "Vitamin C": "3.81mg",
+    "Vitamin D": "0µg",
+    "Calories": "865",
+    "Serving Size": "15.12oz",
+    "Allergens": "Gluten, Wheat, Dairy"
+  }
+}

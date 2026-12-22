@@ -1,0 +1,44 @@
+{
+  "item": "recipe-7658",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=7658",
+  "collected_at": "2026-12-22T21:48:22.038Z",
+  "kind": "dish",
+  "name": "Sliced Mozzarella Cheese",
+  "badges": [
+    "Vegetarian",
+    "Contains Dairy"
+  ],
+  "published": {
+    "serving_size": "3oz",
+    "calories": 122,
+    "protein_g": 10.11,
+    "carbs_g": 2.02,
+    "fat_g": 8.09,
+    "allergens": [
+      "Dairy"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "8.09g",
+    "Saturated Fat": "5.05g",
+    "Trans Fat": "0g",
+    "Cholesterol": "31332.3mg",
+    "Sodium": "252.68mg",
+    "Total Carbohydrate": "2.02g",
+    "Dietary Fiber": "0g",
+    "Sugars": "0g",
+    "Includes Added Sugars": "0g",
+    "Protein": "10.11g",
+    "Calcium": "295.13mg",
+    "Iron": "0mg",
+    "Potassium": "80.86mg",
+    "Vitamin A": "0µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0.2µg",
+    "Calories": "122",
+    "Serving Size": "3oz",
+    "Allergens": "Dairy"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "item": "recipe-5913",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=5913",
+  "collected_at": "2026-12-22T21:23:55.304Z",
+  "kind": "dish",
+  "name": "Campania",
+  "badges": [
+    "Vegetarian",
+    "Contains Gluten",
+    "Contains Wheat",
+    "Contains Dairy"
+  ],
+  "published": {
+    "serving_size": "10.84oz",
+    "calories": 392,
+    "protein_g": 19.88,
+    "carbs_g": 52.47,
+    "fat_g": 11.15,
+    "allergens": [
+      "Gluten",
+      "Wheat",
+      "Dairy"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "11.15g",
+    "Saturated Fat": "5.31g",
+    "Trans Fat": "0g",
+    "Cholesterol": "31368.41mg",
+    "Sodium": "635.47mg",
+    "Total Carbohydrate": "52.47g",
+    "Dietary Fiber": "4.76g",
+    "Sugars": "5.35g",
+    "Includes Added Sugars": "0.34g",
+    "Protein": "19.88g",
+    "Calcium": "312.02mg",
+    "Iron": "3.41mg",
+    "Potassium": "531.61mg",
+    "Vitamin A": "20.21µg",
+    "Vitamin B6": "0.15mg",
+    "Vitamin B12": "0.03µg",
+    "Vitamin C": "5.74mg",
+    "Vitamin D": "0.37µg",
+    "Calories": "392",
+    "Serving Size": "10.84oz",
+    "Allergens": "Gluten, Wheat, Dairy"
+  }
+}

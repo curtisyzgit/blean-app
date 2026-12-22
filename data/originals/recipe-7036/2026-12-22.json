@@ -1,0 +1,47 @@
+{
+  "item": "recipe-7036",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=7036",
+  "collected_at": "2026-12-22T21:44:43.664Z",
+  "kind": "dish",
+  "name": "Special K Strawberry Cereal",
+  "badges": [
+    "Vegan",
+    "Low-Carbon-Footprint",
+    "Contains Gluten",
+    "Contains Wheat"
+  ],
+  "published": {
+    "serving_size": "1oz",
+    "calories": 110,
+    "protein_g": 9.4,
+    "carbs_g": 20.97,
+    "fat_g": 0.36,
+    "allergens": [
+      "Gluten",
+      "Wheat"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "0.36g",
+    "Saturated Fat": "0g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "195.23mg",
+    "Total Carbohydrate": "20.97g",
+    "Dietary Fiber": "0.72g",
+    "Sugars": "10.12g",
+    "Includes Added Sugars": "0g",
+    "Protein": "9.4g",
+    "Calcium": "0mg",
+    "Iron": "7.81mg",
+    "Potassium": "7.23mg",
+    "Vitamin A": "0µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "6.51mg",
+    "Vitamin D": "1.45µg",
+    "Calories": "110",
+    "Serving Size": "1oz",
+    "Allergens": "Gluten, Wheat"
+  }
+}

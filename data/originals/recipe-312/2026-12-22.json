@@ -1,0 +1,54 @@
+{
+  "item": "recipe-312",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=312",
+  "collected_at": "2026-12-22T22:15:09.735Z",
+  "kind": "dish",
+  "name": "Almond Fudge Bar",
+  "badges": [
+    "Vegetarian",
+    "Contains Soy",
+    "Contains Gluten",
+    "Contains Wheat",
+    "Contains Dairy",
+    "Contains Eggs",
+    "Contains Alcohol"
+  ],
+  "published": {
+    "serving_size": "2.26oz",
+    "calories": 268,
+    "protein_g": 4.21,
+    "carbs_g": 38.31,
+    "fat_g": 13.75,
+    "allergens": [
+      "Soy",
+      "Gluten",
+      "Wheat",
+      "Dairy",
+      "Eggs",
+      "Alcohol"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "13.75g",
+    "Saturated Fat": "8.03g",
+    "Trans Fat": "0g",
+    "Cholesterol": "24.79mg",
+    "Sodium": "19.69mg",
+    "Total Carbohydrate": "38.31g",
+    "Dietary Fiber": "1.98g",
+    "Sugars": "28.31g",
+    "Includes Added Sugars": "18g",
+    "Protein": "4.21g",
+    "Calcium": "62.28mg",
+    "Iron": "2.05mg",
+    "Potassium": "146.86mg",
+    "Vitamin A": "52.22µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0.02µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0.02µg",
+    "Calories": "268",
+    "Serving Size": "2.26oz",
+    "Allergens": "Soy, Gluten, Wheat, Dairy, Eggs, Alcohol"
+  }
+}

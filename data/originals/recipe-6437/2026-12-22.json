@@ -1,0 +1,44 @@
+{
+  "item": "recipe-6437",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=6437",
+  "collected_at": "2026-12-22T21:26:04.275Z",
+  "kind": "dish",
+  "name": "Banana",
+  "badges": [
+    "Vegan",
+    "Low-Carbon-Footprint"
+  ],
+  "published": {
+    "serving_size": "5oz",
+    "calories": 126,
+    "protein_g": 1.54,
+    "carbs_g": 32.34,
+    "fat_g": 0.47,
+    "allergens": [
+      "None"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "0.47g",
+    "Saturated Fat": "0.16g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "1.42mg",
+    "Total Carbohydrate": "32.34g",
+    "Dietary Fiber": "3.68g",
+    "Sugars": "17.32g",
+    "Includes Added Sugars": "0g",
+    "Protein": "1.54g",
+    "Calcium": "7.08mg",
+    "Iron": "0.37mg",
+    "Potassium": "506.93mg",
+    "Vitamin A": "4.25µg",
+    "Vitamin B6": "0.52mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "12.32mg",
+    "Vitamin D": "0µg",
+    "Calories": "126",
+    "Serving Size": "5oz",
+    "Allergens": "None"
+  }
+}

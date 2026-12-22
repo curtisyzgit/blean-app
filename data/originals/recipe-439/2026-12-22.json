@@ -1,0 +1,51 @@
+{
+  "item": "recipe-439",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=439",
+  "collected_at": "2026-12-22T21:23:29.479Z",
+  "kind": "dish",
+  "name": "Asian Chicken Salad",
+  "badges": [
+    "Contains Soy",
+    "Contains Gluten",
+    "Contains Tree-Nuts",
+    "Contains Wheat",
+    "Contains Sesame"
+  ],
+  "published": {
+    "serving_size": "10.2oz",
+    "calories": 465,
+    "protein_g": 30.12,
+    "carbs_g": 27.03,
+    "fat_g": 25.44,
+    "allergens": [
+      "Soy",
+      "Gluten",
+      "Tree-Nuts",
+      "Wheat",
+      "Sesame"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "25.44g",
+    "Saturated Fat": "1.68g",
+    "Trans Fat": "0.03g",
+    "Cholesterol": "57.01mg",
+    "Sodium": "945.5mg",
+    "Total Carbohydrate": "27.03g",
+    "Dietary Fiber": "3.7g",
+    "Sugars": "14.74g",
+    "Includes Added Sugars": "12.43g",
+    "Protein": "30.12g",
+    "Calcium": "89.74mg",
+    "Iron": "1.76mg",
+    "Potassium": "373.14mg",
+    "Vitamin A": "374.56µg",
+    "Vitamin B6": "0.09mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "5mg",
+    "Vitamin D": "0µg",
+    "Calories": "465",
+    "Serving Size": "10.2oz",
+    "Allergens": "Soy, Gluten, Tree-Nuts, Wheat, Sesame"
+  }
+}

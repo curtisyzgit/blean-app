@@ -1,0 +1,22 @@
+{
+  "item": "panda-express-kung-pao-chicken",
+  "kind": "dish",
+  "name": "Kung Pao Chicken",
+  "source_url": "https://www.pandaexpress.com/nutritioninformation",
+  "collected_on": "2026-12-22",
+  "published": {
+    "serving_size": "6.7 oz",
+    "calories": 270,
+    "calories_from_fat": 120,
+    "fat_g": 14,
+    "saturated_fat_g": 3,
+    "trans_fat_g": 0,
+    "cholesterol_mg": 55,
+    "sodium_mg": 1300,
+    "carbs_g": 16,
+    "fiber_g": 2,
+    "sugars_g": 7,
+    "protein_g": 20,
+    "allergens": null
+  }
+}

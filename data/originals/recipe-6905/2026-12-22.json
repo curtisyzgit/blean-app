@@ -1,0 +1,44 @@
+{
+  "item": "recipe-6905",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=6905",
+  "collected_at": "2026-12-22T22:11:17.461Z",
+  "kind": "dish",
+  "name": "Roasted Brussels Sprouts",
+  "badges": [
+    "Vegan",
+    "Low-Carbon-Footprint"
+  ],
+  "published": {
+    "serving_size": "2.15oz",
+    "calories": 35,
+    "protein_g": 2.03,
+    "carbs_g": 5.4,
+    "fat_g": 1.14,
+    "allergens": [
+      "None"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "1.14g",
+    "Saturated Fat": "0.1g",
+    "Trans Fat": "0.01g",
+    "Cholesterol": "0mg",
+    "Sodium": "59mg",
+    "Total Carbohydrate": "5.4g",
+    "Dietary Fiber": "2.29g",
+    "Sugars": "1.32g",
+    "Includes Added Sugars": "0g",
+    "Protein": "2.03g",
+    "Calcium": "25.4mg",
+    "Iron": "0.85mg",
+    "Potassium": "234.25mg",
+    "Vitamin A": "22.85µg",
+    "Vitamin B6": "0.13mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "51.1mg",
+    "Vitamin D": "0µg",
+    "Calories": "35",
+    "Serving Size": "2.15oz",
+    "Allergens": "None"
+  }
+}

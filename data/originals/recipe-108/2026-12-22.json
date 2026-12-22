@@ -1,0 +1,57 @@
+{
+  "item": "recipe-108",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=108",
+  "collected_at": "2026-12-22T22:14:49.118Z",
+  "kind": "dish",
+  "name": "Boston Clam Chowder",
+  "badges": [
+    "Contains Fish",
+    "Contains Soy",
+    "Contains Crustacean-Shellfish",
+    "Contains Gluten",
+    "Contains Wheat",
+    "Contains Dairy",
+    "Contains Eggs",
+    "Contains Alcohol"
+  ],
+  "published": {
+    "serving_size": "6oz",
+    "calories": 157,
+    "protein_g": 6.7,
+    "carbs_g": 14.04,
+    "fat_g": 7.72,
+    "allergens": [
+      "Fish",
+      "Soy",
+      "Crustacean-Shellfish",
+      "Gluten",
+      "Wheat",
+      "Dairy",
+      "Eggs",
+      "Alcohol"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "7.72g",
+    "Saturated Fat": "4.86g",
+    "Trans Fat": "0g",
+    "Cholesterol": "33.03mg",
+    "Sodium": "1129.92mg",
+    "Total Carbohydrate": "14.04g",
+    "Dietary Fiber": "1.24g",
+    "Sugars": "1.92g",
+    "Includes Added Sugars": "0g",
+    "Protein": "6.7g",
+    "Calcium": "21.78mg",
+    "Iron": "1.07mg",
+    "Potassium": "179.13mg",
+    "Vitamin A": "8.28µg",
+    "Vitamin B6": "0.12mg",
+    "Vitamin B12": "0.2µg",
+    "Vitamin C": "3.88mg",
+    "Vitamin D": "0µg",
+    "Calories": "157",
+    "Serving Size": "6oz",
+    "Allergens": "Fish, Soy, Crustacean-Shellfish, Gluten, Wheat, Dairy, Eggs, Alcohol"
+  }
+}

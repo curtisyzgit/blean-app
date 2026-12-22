@@ -1,0 +1,29 @@
+{
+  "name": "Taco Bell",
+  "area": "ackerman",
+  "meals": [
+    "lunch",
+    "dinner"
+  ],
+  "acceptsMealSwipes": false,
+  "mealSwipeSource": {
+    "source_url": "https://housing.ucla.edu/meal-swipe-exchange",
+    "checked_on": "2026-12-22",
+    "says": "Listed as accepting the meal swipe exchange ($10, weekdays 11 a.m. to 4 p.m.).",
+    "owner_decision": "Keep \"No meal swipes\". Confirmed by the owner on 2026-12-22 after seeing this page."
+  },
+  "nutritionSource": {
+    "official_page": "https://www.tacobell.com/nutrition/info",
+    "numbers_shown_from": "https://www.nutritionix.com/taco-bell/menu/premium",
+    "checked_on": "2026-12-22"
+  },
+  "closed": [
+    {
+      "from": "2026-12-22",
+      "to": "2026-12-28",
+      "source_url": "https://www.asucla.ucla.edu/hours",
+      "checked_on": "2026-12-22"
+    }
+  ],
+  "items": []
+}

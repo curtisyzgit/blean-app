@@ -1,0 +1,47 @@
+{
+  "item": "recipe-2385",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=2385",
+  "collected_at": "2026-12-22T22:16:37.413Z",
+  "kind": "dish",
+  "name": "Honey Lime Chicken Thighs",
+  "badges": [
+    "Contains Gluten",
+    "Contains Wheat",
+    "Contains Soy"
+  ],
+  "published": {
+    "serving_size": "3.26oz",
+    "calories": 123,
+    "protein_g": 15.54,
+    "carbs_g": 5.27,
+    "fat_g": 3.83,
+    "allergens": [
+      "Gluten",
+      "Wheat",
+      "Soy"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "3.83g",
+    "Saturated Fat": "0.75g",
+    "Trans Fat": "0g",
+    "Cholesterol": "72.94mg",
+    "Sodium": "311.86mg",
+    "Total Carbohydrate": "5.27g",
+    "Dietary Fiber": "0.08g",
+    "Sugars": "4.67g",
+    "Includes Added Sugars": "0g",
+    "Protein": "15.54g",
+    "Calcium": "2.55mg",
+    "Iron": "0.04mg",
+    "Potassium": "8.89mg",
+    "Vitamin A": "1.4µg",
+    "Vitamin B6": "0.01mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0.76mg",
+    "Vitamin D": "0µg",
+    "Calories": "123",
+    "Serving Size": "3.26oz",
+    "Allergens": "Gluten, Wheat, Soy"
+  }
+}

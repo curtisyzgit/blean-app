@@ -1,0 +1,44 @@
+{
+  "item": "recipe-475",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=475",
+  "collected_at": "2026-12-22T21:28:13.238Z",
+  "kind": "dish",
+  "name": "Caramel Latte",
+  "badges": [
+    "Vegetarian",
+    "Contains Dairy"
+  ],
+  "published": {
+    "serving_size": "15.72oz",
+    "calories": 500,
+    "protein_g": 7.66,
+    "carbs_g": 94.65,
+    "fat_g": 3.52,
+    "allergens": [
+      "Dairy"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "3.52g",
+    "Saturated Fat": "2.01g",
+    "Trans Fat": "0g",
+    "Cholesterol": "13.99mg",
+    "Sodium": "162.69mg",
+    "Total Carbohydrate": "94.65g",
+    "Dietary Fiber": "0g",
+    "Sugars": "90.06g",
+    "Includes Added Sugars": "57.71g",
+    "Protein": "7.66g",
+    "Calcium": "304.92mg",
+    "Iron": "0.09mg",
+    "Potassium": "382.73mg",
+    "Vitamin A": "4.55µg",
+    "Vitamin B6": "0.09mg",
+    "Vitamin B12": "1.11µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0µg",
+    "Calories": "500",
+    "Serving Size": "15.72oz",
+    "Allergens": "Dairy"
+  }
+}

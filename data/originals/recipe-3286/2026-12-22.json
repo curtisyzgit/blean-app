@@ -1,0 +1,44 @@
+{
+  "item": "recipe-3286",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=3286",
+  "collected_at": "2026-12-22T21:20:44.319Z",
+  "kind": "dish",
+  "name": "Roasted Carrots w/ Smoked Jalapeño Butter",
+  "badges": [
+    "Vegetarian",
+    "Contains Dairy"
+  ],
+  "published": {
+    "serving_size": "3.38oz",
+    "calories": 108,
+    "protein_g": 0.83,
+    "carbs_g": 8.25,
+    "fat_g": 9.78,
+    "allergens": [
+      "Dairy"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "9.78g",
+    "Saturated Fat": "2.07g",
+    "Trans Fat": "0.04g",
+    "Cholesterol": "6.2mg",
+    "Sodium": "301.46mg",
+    "Total Carbohydrate": "8.25g",
+    "Dietary Fiber": "2.47g",
+    "Sugars": "3.94g",
+    "Includes Added Sugars": "0g",
+    "Protein": "0.83g",
+    "Calcium": "29.55mg",
+    "Iron": "0.31mg",
+    "Potassium": "273.22mg",
+    "Vitamin A": "683.51µg",
+    "Vitamin B6": "0.12mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "6.93mg",
+    "Vitamin D": "0µg",
+    "Calories": "108",
+    "Serving Size": "3.38oz",
+    "Allergens": "Dairy"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "item": "recipe-6572",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=6572",
+  "collected_at": "2026-12-22T21:34:45.510Z",
+  "kind": "dish",
+  "name": "Soy Milk",
+  "badges": [
+    "Vegan",
+    "Low-Carbon-Footprint",
+    "Contains Soy"
+  ],
+  "published": {
+    "serving_size": "8oz",
+    "calories": 103,
+    "protein_g": 6.66,
+    "carbs_g": 7.82,
+    "fat_g": 4.51,
+    "allergens": [
+      "Soy"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "4.51g",
+    "Saturated Fat": "0.48g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "113.35mg",
+    "Total Carbohydrate": "7.82g",
+    "Dietary Fiber": "0.91g",
+    "Sugars": "5.74g",
+    "Includes Added Sugars": "0g",
+    "Protein": "6.66g",
+    "Calcium": "317.38mg",
+    "Iron": "1.11mg",
+    "Potassium": "319.65mg",
+    "Vitamin A": "0µg",
+    "Vitamin B6": "0.52mg",
+    "Vitamin B12": "2.45µg",
+    "Vitamin C": "16.32mg",
+    "Vitamin D": "2.72µg",
+    "Calories": "103",
+    "Serving Size": "8oz",
+    "Allergens": "Soy"
+  }
+}

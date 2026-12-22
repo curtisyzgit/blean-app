@@ -1,0 +1,62 @@
+{
+  "item": "recipe-404",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=404",
+  "collected_at": "2026-12-22T21:22:12.009Z",
+  "kind": "build-your-own",
+  "name": "Ham & Swiss Sandwich",
+  "badges": [],
+  "options": [
+    {
+      "name": "White Hoagie Torpedo Roll",
+      "item": "recipe-251",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=251"
+    },
+    {
+      "name": "Ciabatta Roll",
+      "item": "recipe-832",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=832"
+    },
+    {
+      "name": "White Pita Bread",
+      "item": "ingredient-7391",
+      "source_url": "https://dining.ucla.edu/menu-item/?ingredient=7391"
+    },
+    {
+      "name": "Whole Wheat Sourdough Bread",
+      "item": "recipe-176",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=176"
+    },
+    {
+      "name": "Artisan Rye Bread",
+      "item": "recipe-405",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=405"
+    },
+    {
+      "name": "Black Forest Ham",
+      "item": "recipe-138",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=138"
+    },
+    {
+      "name": "Tomato",
+      "item": "ingredient-7075",
+      "source_url": "https://dining.ucla.edu/menu-item/?ingredient=7075"
+    },
+    {
+      "name": "Honey Mustard Dressing",
+      "item": "recipe-7176",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7176"
+    },
+    {
+      "name": "Lettuce",
+      "item": "ingredient-5999",
+      "source_url": "https://dining.ucla.edu/menu-item/?ingredient=5999"
+    },
+    {
+      "name": "Swiss Cheese",
+      "item": "ingredient-6386",
+      "source_url": "https://dining.ucla.edu/menu-item/?ingredient=6386"
+    }
+  ],
+  "published": null,
+  "as_printed": null
+}

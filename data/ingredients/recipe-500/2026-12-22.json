@@ -1,0 +1,17 @@
+{
+  "item": "recipe-500",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=500",
+  "collected_at": "2026-12-22T21:28:54.539Z",
+  "name": "Chocolate Croissant",
+  "ingredients": [
+    "Croissant Chocolate (WHEAT FLOUR, BUTTER (CREAM), WATER, CHOCOLATE (SUGAR, COCOA MASS, COCOA BUTTER, SOY LECITHIN, NATURAL VANILLA FLAVOR), SUGAR, YEAST, WHOLE MILK POWDER, SALT, WHEAT GLUTEN, FOOD ENZYMES (AMYLASE, HEMICELLULASE), ASCORBIC ACID. EGG WASH: EGGS, WATER. CONTAINS: WHEAT, MILK, EGGS, AND SOY. MAY CONTAIN: TREE NUTS) (Soy,Gluten,Tree-Nuts,Wheat,Dairy,Eggs)"
+  ],
+  "tagged_allergens": [
+    "Dairy",
+    "Eggs",
+    "Gluten",
+    "Soy",
+    "Tree-Nuts",
+    "Wheat"
+  ]
+}

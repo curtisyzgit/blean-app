@@ -1,0 +1,46 @@
+{
+  "item": "recipe-10533",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=10533",
+  "collected_at": "2026-12-22T21:44:20.367Z",
+  "kind": "dish",
+  "name": "SB M&M Milk Chocolate",
+  "badges": [
+    "Vegetarian",
+    "Contains Soy",
+    "Contains Dairy"
+  ],
+  "published": {
+    "serving_size": "1oz",
+    "calories": 142,
+    "protein_g": 1.69,
+    "carbs_g": 19.66,
+    "fat_g": 5.61,
+    "allergens": [
+      "Soy",
+      "Dairy"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "5.61g",
+    "Saturated Fat": "3.38g",
+    "Trans Fat": "0g",
+    "Cholesterol": "2.82mg",
+    "Sodium": "22.56mg",
+    "Total Carbohydrate": "19.66g",
+    "Dietary Fiber": "0.56g",
+    "Sugars": "17.99g",
+    "Includes Added Sugars": "0g",
+    "Protein": "1.69g",
+    "Calcium": "33.84mg",
+    "Iron": "0.2mg",
+    "Potassium": "0mg",
+    "Vitamin A": "0µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0µg",
+    "Calories": "142",
+    "Serving Size": "1oz",
+    "Allergens": "Soy, Dairy"
+  }
+}

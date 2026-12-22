@@ -1,0 +1,22 @@
+{
+  "item": "panda-express-chicken-egg-roll",
+  "kind": "dish",
+  "name": "Chicken Egg Roll",
+  "source_url": "https://www.pandaexpress.com/nutritioninformation",
+  "collected_on": "2026-12-22",
+  "published": {
+    "serving_size": "2.75 oz / 1 roll",
+    "calories": 200,
+    "calories_from_fat": 90,
+    "fat_g": 10,
+    "saturated_fat_g": 2,
+    "trans_fat_g": 0,
+    "cholesterol_mg": 20,
+    "sodium_mg": 340,
+    "carbs_g": 20,
+    "fiber_g": 2,
+    "sugars_g": 2,
+    "protein_g": 6,
+    "allergens": null
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "item": "recipe-3185",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=3185",
+  "collected_at": "2026-12-22T22:14:33.620Z",
+  "kind": "dish",
+  "name": "Mexican Style Deviled Shrimp (Camarones a la Diabla)",
+  "badges": [
+    "Contains Crustacean-Shellfish"
+  ],
+  "published": {
+    "serving_size": "3.03oz",
+    "calories": 64,
+    "protein_g": 7.3,
+    "carbs_g": 4.96,
+    "fat_g": 1.4,
+    "allergens": [
+      "Crustacean-Shellfish"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "1.4g",
+    "Saturated Fat": "0.2g",
+    "Trans Fat": "0.01g",
+    "Cholesterol": "63.71mg",
+    "Sodium": "420.15mg",
+    "Total Carbohydrate": "4.96g",
+    "Dietary Fiber": "0.4g",
+    "Sugars": "2.63g",
+    "Includes Added Sugars": "2.01g",
+    "Protein": "7.3g",
+    "Calcium": "32.54mg",
+    "Iron": "0.22mg",
+    "Potassium": "87.03mg",
+    "Vitamin A": "41.99µg",
+    "Vitamin B6": "0.1mg",
+    "Vitamin B12": "0.56µg",
+    "Vitamin C": "0.86mg",
+    "Vitamin D": "0.05µg",
+    "Calories": "64",
+    "Serving Size": "3.03oz",
+    "Allergens": "Crustacean-Shellfish"
+  }
+}

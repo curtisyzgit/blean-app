@@ -1,0 +1,49 @@
+{
+  "item": "recipe-680",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=680",
+  "collected_at": "2026-12-22T21:32:46.851Z",
+  "kind": "dish",
+  "name": "Chicken Salad Sandwich",
+  "badges": [
+    "Contains Soy",
+    "Contains Gluten",
+    "Contains Wheat",
+    "Contains Eggs"
+  ],
+  "published": {
+    "serving_size": "11oz",
+    "calories": 470,
+    "protein_g": 24.94,
+    "carbs_g": 51.27,
+    "fat_g": 17.46,
+    "allergens": [
+      "Soy",
+      "Gluten",
+      "Wheat",
+      "Eggs"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "17.46g",
+    "Saturated Fat": "2.52g",
+    "Trans Fat": "0g",
+    "Cholesterol": "43.33mg",
+    "Sodium": "1348.85mg",
+    "Total Carbohydrate": "51.27g",
+    "Dietary Fiber": "4.74g",
+    "Sugars": "2.28g",
+    "Includes Added Sugars": "0.03g",
+    "Protein": "24.94g",
+    "Calcium": "103.89mg",
+    "Iron": "5.8mg",
+    "Potassium": "565.74mg",
+    "Vitamin A": "328.94µg",
+    "Vitamin B6": "0.31mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "56.39mg",
+    "Vitamin D": "0µg",
+    "Calories": "470",
+    "Serving Size": "11oz",
+    "Allergens": "Soy, Gluten, Wheat, Eggs"
+  }
+}

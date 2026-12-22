@@ -1,0 +1,44 @@
+{
+  "item": "recipe-7435",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=7435",
+  "collected_at": "2026-12-22T22:17:39.325Z",
+  "kind": "dish",
+  "name": "De la Olla Beans",
+  "badges": [
+    "Vegan",
+    "Low-Carbon-Footprint"
+  ],
+  "published": {
+    "serving_size": "2oz",
+    "calories": 130,
+    "protein_g": 10.31,
+    "carbs_g": 31.11,
+    "fat_g": 2.73,
+    "allergens": [
+      "None"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "2.73g",
+    "Saturated Fat": "0.09g",
+    "Trans Fat": "0.01g",
+    "Cholesterol": "0mg",
+    "Sodium": "122.2mg",
+    "Total Carbohydrate": "31.11g",
+    "Dietary Fiber": "17.68g",
+    "Sugars": "1.6g",
+    "Includes Added Sugars": "0g",
+    "Protein": "10.31g",
+    "Calcium": "13.99mg",
+    "Iron": "3.68mg",
+    "Potassium": "973.53mg",
+    "Vitamin A": "0µg",
+    "Vitamin B6": "0.01mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0.22mg",
+    "Vitamin D": "0µg",
+    "Calories": "130",
+    "Serving Size": "2oz",
+    "Allergens": "None"
+  }
+}

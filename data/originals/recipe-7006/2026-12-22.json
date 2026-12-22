@@ -1,0 +1,53 @@
+{
+  "item": "recipe-7006",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=7006",
+  "collected_at": "2026-12-22T21:22:37.820Z",
+  "kind": "dish",
+  "name": "Peanut Butter and Egg Protein Box",
+  "badges": [
+    "Vegetarian",
+    "Low-Carbon-Footprint",
+    "Contains Soy",
+    "Contains Peanut",
+    "Contains Tree-Nuts",
+    "Contains Dairy",
+    "Contains Eggs"
+  ],
+  "published": {
+    "serving_size": "10.5oz",
+    "calories": 653,
+    "protein_g": 30.83,
+    "carbs_g": 36.63,
+    "fat_g": 45.35,
+    "allergens": [
+      "Soy",
+      "Peanut",
+      "Tree-Nuts",
+      "Dairy",
+      "Eggs"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "45.35g",
+    "Saturated Fat": "17.62g",
+    "Trans Fat": "0.03g",
+    "Cholesterol": "283.43mg",
+    "Sodium": "622.76mg",
+    "Total Carbohydrate": "36.63g",
+    "Dietary Fiber": "5.42g",
+    "Sugars": "22.2g",
+    "Includes Added Sugars": "1.7g",
+    "Protein": "30.83g",
+    "Calcium": "93.42mg",
+    "Iron": "2.86mg",
+    "Potassium": "741.95mg",
+    "Vitamin A": "17.47µg",
+    "Vitamin B6": "0.24mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "4.02mg",
+    "Vitamin D": "1.25µg",
+    "Calories": "653",
+    "Serving Size": "10.5oz",
+    "Allergens": "Soy, Peanut, Tree-Nuts, Dairy, Eggs"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "item": "recipe-4274",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=4274",
+  "collected_at": "2026-12-22T21:37:20.239Z",
+  "kind": "dish",
+  "name": "Honey Apple Cider Vinaigrette",
+  "badges": [
+    "Vegetarian",
+    "Low-Carbon-Footprint"
+  ],
+  "published": {
+    "serving_size": "2.04oz",
+    "calories": 247,
+    "protein_g": 0.2,
+    "carbs_g": 12.02,
+    "fat_g": 22.28,
+    "allergens": [
+      "None"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "22.28g",
+    "Saturated Fat": "1.61g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "53.97mg",
+    "Total Carbohydrate": "12.02g",
+    "Dietary Fiber": "0.32g",
+    "Sugars": "11.11g",
+    "Includes Added Sugars": "10.7g",
+    "Protein": "0.2g",
+    "Calcium": "5.5mg",
+    "Iron": "0.16mg",
+    "Potassium": "34.02mg",
+    "Vitamin A": "1.22µg",
+    "Vitamin B6": "0.02mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "1.99mg",
+    "Vitamin D": "0µg",
+    "Calories": "247",
+    "Serving Size": "2.04oz",
+    "Allergens": "None"
+  }
+}

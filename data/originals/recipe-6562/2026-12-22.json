@@ -1,0 +1,44 @@
+{
+  "item": "recipe-6562",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=6562",
+  "collected_at": "2026-12-22T21:46:28.527Z",
+  "kind": "dish",
+  "name": "Roasted Corn",
+  "badges": [
+    "Vegan",
+    "Low-Carbon-Footprint"
+  ],
+  "published": {
+    "serving_size": "1oz",
+    "calories": 69,
+    "protein_g": 1.86,
+    "carbs_g": 11.16,
+    "fat_g": 1.55,
+    "allergens": [
+      "None"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "1.55g",
+    "Saturated Fat": "0.31g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "0mg",
+    "Total Carbohydrate": "11.16g",
+    "Dietary Fiber": "1.86g",
+    "Sugars": "5.58g",
+    "Includes Added Sugars": "0g",
+    "Protein": "1.86g",
+    "Calcium": "0mg",
+    "Iron": "0.31mg",
+    "Potassium": "117.76mg",
+    "Vitamin A": "0µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0µg",
+    "Calories": "69",
+    "Serving Size": "1oz",
+    "Allergens": "None"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "item": "recipe-1507",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=1507",
+  "collected_at": "2026-12-22T21:41:15.482Z",
+  "kind": "dish",
+  "name": "Smoked Polish Sausage",
+  "badges": [
+    "High-Carbon-Footprint"
+  ],
+  "published": {
+    "serving_size": "4oz",
+    "calories": 370,
+    "protein_g": 15.98,
+    "carbs_g": 1.85,
+    "fat_g": 32.54,
+    "allergens": [
+      "None"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "32.54g",
+    "Saturated Fat": "11.7g",
+    "Trans Fat": "0g",
+    "Cholesterol": "79.31mg",
+    "Sodium": "992.51mg",
+    "Total Carbohydrate": "1.85g",
+    "Dietary Fiber": "0g",
+    "Sugars": "0g",
+    "Includes Added Sugars": "0g",
+    "Protein": "15.98g",
+    "Calcium": "13.6mg",
+    "Iron": "1.63mg",
+    "Potassium": "268.52mg",
+    "Vitamin A": "0µg",
+    "Vitamin B6": "0.22mg",
+    "Vitamin B12": "1.11µg",
+    "Vitamin C": "1.13mg",
+    "Vitamin D": "0µg",
+    "Calories": "370",
+    "Serving Size": "4oz",
+    "Allergens": "None"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "item": "panda-express-grilled-teriyaki-chicken",
+  "kind": "dish",
+  "name": "Grilled Teriyaki Chicken",
+  "source_url": "https://www.pandaexpress.com/nutritioninformation",
+  "collected_on": "2026-12-22",
+  "published": {
+    "serving_size": "6.1 oz",
+    "calories": 280,
+    "calories_from_fat": 80,
+    "fat_g": 9,
+    "saturated_fat_g": 3,
+    "trans_fat_g": 0,
+    "cholesterol_mg": 180,
+    "sodium_mg": 610,
+    "carbs_g": 13,
+    "fiber_g": 0,
+    "sugars_g": 9,
+    "protein_g": 38,
+    "allergens": null
+  }
+}

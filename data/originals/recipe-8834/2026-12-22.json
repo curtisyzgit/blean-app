@@ -1,0 +1,44 @@
+{
+  "item": "recipe-8834",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=8834",
+  "collected_at": "2026-12-22T21:43:24.884Z",
+  "kind": "dish",
+  "name": "Raspberries",
+  "badges": [
+    "Vegan",
+    "Low-Carbon-Footprint"
+  ],
+  "published": {
+    "serving_size": "1oz",
+    "calories": 15,
+    "protein_g": 0.42,
+    "carbs_g": 3.55,
+    "fat_g": 0.21,
+    "allergens": [
+      "None"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "0.21g",
+    "Saturated Fat": "0g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "0mg",
+    "Total Carbohydrate": "3.55g",
+    "Dietary Fiber": "1.88g",
+    "Sugars": "1.25g",
+    "Includes Added Sugars": "0g",
+    "Protein": "0.42g",
+    "Calcium": "8.36mg",
+    "Iron": "0.19mg",
+    "Potassium": "43.87mg",
+    "Vitamin A": "0µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0µg",
+    "Calories": "15",
+    "Serving Size": "1oz",
+    "Allergens": "None"
+  }
+}

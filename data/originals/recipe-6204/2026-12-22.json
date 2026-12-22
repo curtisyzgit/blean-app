@@ -1,0 +1,53 @@
+{
+  "item": "recipe-6204",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=6204",
+  "collected_at": "2026-12-22T21:19:37.378Z",
+  "kind": "dish",
+  "name": "Bruin Burger",
+  "badges": [
+    "High-Carbon-Footprint",
+    "Halal",
+    "Contains Gluten",
+    "Contains Eggs",
+    "Contains Wheat",
+    "Contains Soy",
+    "Contains Sesame"
+  ],
+  "published": {
+    "serving_size": "8.61oz",
+    "calories": 449,
+    "protein_g": 31.94,
+    "carbs_g": 35.09,
+    "fat_g": 19.52,
+    "allergens": [
+      "Gluten",
+      "Eggs",
+      "Wheat",
+      "Soy",
+      "Sesame"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "19.52g",
+    "Saturated Fat": "5.71g",
+    "Trans Fat": "0g",
+    "Cholesterol": "77.2mg",
+    "Sodium": "769.09mg",
+    "Total Carbohydrate": "35.09g",
+    "Dietary Fiber": "2.27g",
+    "Sugars": "4.83g",
+    "Includes Added Sugars": "3.37g",
+    "Protein": "31.94g",
+    "Calcium": "77.54mg",
+    "Iron": "4.88mg",
+    "Potassium": "554.1mg",
+    "Vitamin A": "70.59µg",
+    "Vitamin B6": "0.39mg",
+    "Vitamin B12": "2.49µg",
+    "Vitamin C": "6.25mg",
+    "Vitamin D": "0.17µg",
+    "Calories": "449",
+    "Serving Size": "8.61oz",
+    "Allergens": "Gluten, Eggs, Wheat, Soy, Sesame"
+  }
+}

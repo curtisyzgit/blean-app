@@ -1,0 +1,23 @@
+{
+  "item": "recipe-302",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=302",
+  "collected_at": "2026-12-22T22:14:59.436Z",
+  "name": "Sugar Cookies",
+  "ingredients": [
+    "Unsalted Butter 55# (Dairy)",
+    "Cake Flour (BLEACHED WHEAT FLOUR, NIACIN, IRON, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID.) (Gluten,Wheat)",
+    "All-purpose Flour (BLEACHED WHEAT FLOUR, MALTED BARLEY FLOUR, NIACIN, IRON, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID.) (Gluten,Wheat)",
+    "Dark Brown Sugar (Brown Sugar)",
+    "SP Granulated Sugar (Sugar)",
+    "Egg Yolk With Sugar (Eggs)",
+    "Bourbon Vanilla Extract (Water, Ethyl Alcohol, Glycerin, Extractives of Vanilla) (Alcohol)",
+    "SP Sea Salt"
+  ],
+  "tagged_allergens": [
+    "Alcohol",
+    "Dairy",
+    "Eggs",
+    "Gluten",
+    "Wheat"
+  ]
+}

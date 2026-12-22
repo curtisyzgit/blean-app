@@ -1,0 +1,182 @@
+{
+  "item": "recipe-3742",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=3742",
+  "collected_at": "2026-12-22T21:30:48.204Z",
+  "kind": "build-your-own",
+  "name": "Craft Your Own Salad",
+  "badges": [],
+  "options": [
+    {
+      "name": "Romaine Lettuce",
+      "item": "recipe-1655",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=1655"
+    },
+    {
+      "name": "Mesclun Lettuce Mix",
+      "item": "recipe-7074",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7074"
+    },
+    {
+      "name": "Power Greens Blend",
+      "item": "recipe-1996",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=1996"
+    },
+    {
+      "name": "Baby Spinach",
+      "item": "recipe-7382",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7382"
+    },
+    {
+      "name": "Apple Sage Links",
+      "item": "recipe-7651",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7651"
+    },
+    {
+      "name": "Avocado",
+      "item": "recipe-435",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=435"
+    },
+    {
+      "name": "Grilled Rosemary Chicken Breast",
+      "item": "recipe-142",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=142"
+    },
+    {
+      "name": "Peppered Steak",
+      "item": "recipe-713",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=713"
+    },
+    {
+      "name": "Dill Salmon",
+      "item": "recipe-4143",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=4143"
+    },
+    {
+      "name": "Dijon Tempeh",
+      "item": "recipe-1472",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=1472"
+    },
+    {
+      "name": "Herbed Artichokes",
+      "item": "recipe-1358",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=1358"
+    },
+    {
+      "name": "Roasted Golden Beets",
+      "item": "recipe-1455",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=1455"
+    },
+    {
+      "name": "Cucumber",
+      "item": "recipe-1667",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=1667"
+    },
+    {
+      "name": "Hard Cooked Eggs",
+      "item": "recipe-2018",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=2018"
+    },
+    {
+      "name": "Sliced Black Olives",
+      "item": "recipe-1670",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=1670"
+    },
+    {
+      "name": "Sliced Red Onion",
+      "item": "recipe-2558",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=2558"
+    },
+    {
+      "name": "Grape Tomatoes",
+      "item": "recipe-1734",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=1734"
+    },
+    {
+      "name": "Garbanzo Beans",
+      "item": "recipe-1030",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=1030"
+    },
+    {
+      "name": "Farro",
+      "item": "recipe-4152",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=4152"
+    },
+    {
+      "name": "Black Lentils",
+      "item": "recipe-857",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=857"
+    },
+    {
+      "name": "Blue Cheese Crumbles",
+      "item": "recipe-7665",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7665"
+    },
+    {
+      "name": "Crumbled Goat Cheese (chevre)",
+      "item": "recipe-7666",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7666"
+    },
+    {
+      "name": "Feta Cheese",
+      "item": "recipe-518",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=518"
+    },
+    {
+      "name": "Dried Cranberry",
+      "item": "recipe-7219",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7219"
+    },
+    {
+      "name": "Candied Walnuts",
+      "item": "recipe-714",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=714"
+    },
+    {
+      "name": "Cheese Garlic Crouton",
+      "item": "recipe-8105",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=8105"
+    },
+    {
+      "name": "Roasted Corn",
+      "item": "recipe-6562",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6562"
+    },
+    {
+      "name": "Kidney Beans",
+      "item": "recipe-6221",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6221"
+    },
+    {
+      "name": "Balsamic Dressing",
+      "item": "recipe-712",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=712"
+    },
+    {
+      "name": "Ranch Dressing",
+      "item": "recipe-113",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=113"
+    },
+    {
+      "name": "Caesar Salad Dressing",
+      "item": "recipe-112",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=112"
+    },
+    {
+      "name": "Italian Vinaigrette",
+      "item": "recipe-3324",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=3324"
+    },
+    {
+      "name": "Lemon Oregano Vinaigrette",
+      "item": "recipe-167",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=167"
+    },
+    {
+      "name": "Red Wine Vinaigrette",
+      "item": "recipe-2215",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=2215"
+    }
+  ],
+  "published": null,
+  "as_printed": null
+}

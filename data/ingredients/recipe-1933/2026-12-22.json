@@ -1,0 +1,25 @@
+{
+  "item": "recipe-1933",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=1933",
+  "collected_at": "2026-12-22T22:17:23.836Z",
+  "name": "Brunch Burger",
+  "ingredients": [
+    "Burger Patty: [ Ground Beef Halal, Beyond Ground Medium Bulk (WATER, YELLOW PEA PROTEIN*, AVOCADO OIL, NATURAL FLAVORS, BROWN RICE PROTEIN, RED LENTIL PROTEIN, 2% OR LESS OF METHYLCELLULOSE, POTATO STARCH, PEA STARCH, APPLE EXTRACT, FABA BEAN PROTEIN, POMEGRANATE CONCENTRATE, POTASSIUM SALT, LEMON JUICE CONCENTRATE, VINEGAR, SPICE, VEGETABLE JUICE COLOR (WITH BEET).*PEAS ARE LEGUMES. PEOPLE WITH SEVERE ALLERGIES TO LEGUMES LIKE PEANUTS SHOULD BE CAUTIOUS WHEN INTRODUCING PEA PROTEIN INTO THEIR DIET BECAUSE OF THE POSSIBILITY OF A PEA ALLERGY. CONTAINS NO PEANUTS OR TREE NUTS) ]",
+    "Hamburger Bun Buy In (UNBLEACHED ENRICHED FLOUR (WHEAT FLOUR, MALTED BARLEY FLOUR, NIACIN, REDUCED IRON, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID), WATER, HIGH FRUCTOSE CORN SYRUP, CONTAINS 2% OR LESS OF EACH OF THE FOLLOWING: YEAST, SOYBEAN OIL, SALT, WHEAT GLUTEN, DOUGH CONDITIONERS (CONTAINS ONE OR MORE OF THE FOLLOWING: SODIUM STEAROYL LACTYLATE, CALCIUM STEAROYL LACTYLATE, MONOGLYCERIDES, MONO- AND DIGLYCERIDES, DISTILLED MONOGLYCERIDES, CALCIUM PEROXIDE, CALCIUM IODATE, DATEM, ETHOXYLATED MONO- AND DIGLYCERIDES, ENZYMES, ASCORBIC ACID), SESAME FLOUR, CALCIUM PROPIONATE (TO RETARD SPOILAGE)CONTAINS: WHEAT, SESAME) (Soy,Gluten,Wheat,Sesame)",
+    "Egg Medium Grade AA (Eggs)",
+    "Gruyere Cheese Loaf",
+    "Sriracha Aioli: [ Mayonnaise (Soybean Oil, Distilled Vinegar, Egg Yolk, High Fructose Corn Syrup, Contains Less Than 2% Of Salt, Water, Mustard Seed, Calcium Disodium Edta (To Protect Flavor)) (Eggs, Soy), Sriracha Sauce (Chili, Sugar, Garlic, Salt, Distilled Vinegar, Potassium Sorbate, Sodium Bisulfate as Preservatives, Xantham Gum), Lime Juice, Garlic Clove Peeled, SP Paprika Smoked (PAPRIKA, AND SILICON DIOXIDE (ADDED TO MAKE FREE FLOWING).) ]",
+    "Bacon: [ Bacon 18-22 CT ]",
+    "Baby Arugula",
+    "Lemon Juice",
+    "SP Kosher Salt",
+    "Table Grind Black Pepper"
+  ],
+  "tagged_allergens": [
+    "Eggs",
+    "Gluten",
+    "Sesame",
+    "Soy",
+    "Wheat"
+  ]
+}

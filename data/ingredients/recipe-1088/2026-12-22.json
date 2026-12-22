@@ -1,0 +1,16 @@
+{
+  "item": "recipe-1088",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=1088",
+  "collected_at": "2026-12-22T21:21:41.040Z",
+  "name": "Pecan Pie",
+  "ingredients": [
+    "Pecan Pie Frozen (CORN SYRUP, ENRICHED FLOUR (WHEAT FLOUR, BLEACHED WHEAT FLOUR, MALTED BARLEY FLOUR, NIACIN, REDUCED IRON, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID), EGGS, VEGETABLE OIL (PALM, SOYBEAN), SUGAR, PECANS, WATER,, CONTAINS 2% OR LESS: SALT, NATURAL FLAVOR, CARRAGEENAN, MONOGLYCERIDES, ANNATTO EXTRACT, TURMERIC.) (Soy,Gluten,Tree-Nuts,Wheat,Eggs)"
+  ],
+  "tagged_allergens": [
+    "Eggs",
+    "Gluten",
+    "Soy",
+    "Tree-Nuts",
+    "Wheat"
+  ]
+}

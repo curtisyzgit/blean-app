@@ -1,0 +1,51 @@
+{
+  "item": "recipe-1528",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=1528",
+  "collected_at": "2026-12-22T21:33:33.304Z",
+  "kind": "dish",
+  "name": "Tarragon Chicken Salad",
+  "badges": [
+    "Contains Soy",
+    "Contains Gluten",
+    "Contains Wheat",
+    "Contains Sesame",
+    "Contains Eggs"
+  ],
+  "published": {
+    "serving_size": "9.51oz",
+    "calories": 407,
+    "protein_g": 25.82,
+    "carbs_g": 28.89,
+    "fat_g": 21.53,
+    "allergens": [
+      "Soy",
+      "Gluten",
+      "Wheat",
+      "Sesame",
+      "Eggs"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "21.53g",
+    "Saturated Fat": "2.56g",
+    "Trans Fat": "0g",
+    "Cholesterol": "60.1mg",
+    "Sodium": "1046.79mg",
+    "Total Carbohydrate": "28.89g",
+    "Dietary Fiber": "4.93g",
+    "Sugars": "5.47g",
+    "Includes Added Sugars": "0.03g",
+    "Protein": "25.82g",
+    "Calcium": "82.74mg",
+    "Iron": "2.21mg",
+    "Potassium": "488.85mg",
+    "Vitamin A": "186.82µg",
+    "Vitamin B6": "0.3mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "62.04mg",
+    "Vitamin D": "0µg",
+    "Calories": "407",
+    "Serving Size": "9.51oz",
+    "Allergens": "Soy, Gluten, Wheat, Sesame, Eggs"
+  }
+}

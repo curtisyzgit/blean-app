@@ -1,0 +1,44 @@
+{
+  "item": "recipe-1358",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=1358",
+  "collected_at": "2026-12-22T21:45:36.968Z",
+  "kind": "dish",
+  "name": "Herbed Artichokes",
+  "badges": [
+    "Vegan",
+    "Low-Carbon-Footprint"
+  ],
+  "published": {
+    "serving_size": "1.99oz",
+    "calories": 38,
+    "protein_g": 1.29,
+    "carbs_g": 5.18,
+    "fat_g": 1.24,
+    "allergens": [
+      "None"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "1.24g",
+    "Saturated Fat": "0.17g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "272.17mg",
+    "Total Carbohydrate": "5.18g",
+    "Dietary Fiber": "1.93g",
+    "Sugars": "2.56g",
+    "Includes Added Sugars": "0g",
+    "Protein": "1.29g",
+    "Calcium": "26.01mg",
+    "Iron": "0.53mg",
+    "Potassium": "179.91mg",
+    "Vitamin A": "0.33µg",
+    "Vitamin B6": "0.01mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0.1mg",
+    "Vitamin D": "0µg",
+    "Calories": "38",
+    "Serving Size": "1.99oz",
+    "Allergens": "None"
+  }
+}

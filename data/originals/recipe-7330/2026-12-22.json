@@ -1,0 +1,44 @@
+{
+  "item": "recipe-7330",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=7330",
+  "collected_at": "2026-12-22T22:11:07.199Z",
+  "kind": "dish",
+  "name": "Cajun Red Beans & Rice",
+  "badges": [
+    "Vegan",
+    "Low-Carbon-Footprint"
+  ],
+  "published": {
+    "serving_size": "6.04oz",
+    "calories": 450,
+    "protein_g": 9.65,
+    "carbs_g": 87.12,
+    "fat_g": 5.77,
+    "allergens": [
+      "None"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "5.77g",
+    "Saturated Fat": "0.65g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "75.64mg",
+    "Total Carbohydrate": "87.12g",
+    "Dietary Fiber": "4.29g",
+    "Sugars": "2.57g",
+    "Includes Added Sugars": "0g",
+    "Protein": "9.65g",
+    "Calcium": "80.96mg",
+    "Iron": "3.63mg",
+    "Potassium": "407.71mg",
+    "Vitamin A": "6.74µg",
+    "Vitamin B6": "0.5mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "14.18mg",
+    "Vitamin D": "0µg",
+    "Calories": "450",
+    "Serving Size": "6.04oz",
+    "Allergens": "None"
+  }
+}

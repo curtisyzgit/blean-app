@@ -1,0 +1,56 @@
+{
+  "item": "recipe-228",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=228",
+  "collected_at": "2026-12-22T22:09:44.763Z",
+  "kind": "dish",
+  "name": "Dutch Apple Pie",
+  "badges": [
+    "Vegan",
+    "Low-Carbon-Footprint",
+    "Halal",
+    "Contains Tree-Nuts",
+    "Contains Dairy",
+    "Contains Gluten",
+    "Contains Wheat",
+    "Contains Soy",
+    "Contains Peanut"
+  ],
+  "published": {
+    "serving_size": "4.4oz",
+    "calories": 324,
+    "protein_g": 3.23,
+    "carbs_g": 47.01,
+    "fat_g": 13.44,
+    "allergens": [
+      "Tree-Nuts",
+      "Dairy",
+      "Gluten",
+      "Wheat",
+      "Soy",
+      "Peanut"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "13.44g",
+    "Saturated Fat": "4.52g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "257.83mg",
+    "Total Carbohydrate": "47.01g",
+    "Dietary Fiber": "2.72g",
+    "Sugars": "19.86g",
+    "Includes Added Sugars": "11.82g",
+    "Protein": "3.23g",
+    "Calcium": "16.65mg",
+    "Iron": "0.83mg",
+    "Potassium": "119.11mg",
+    "Vitamin A": "0.69µg",
+    "Vitamin B6": "0.01mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0.55mg",
+    "Vitamin D": "0µg",
+    "Calories": "324",
+    "Serving Size": "4.4oz",
+    "Allergens": "Tree-Nuts, Dairy, Gluten, Wheat, Soy, Peanut"
+  }
+}

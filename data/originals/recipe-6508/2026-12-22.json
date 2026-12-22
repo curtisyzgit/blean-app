@@ -1,0 +1,44 @@
+{
+  "item": "recipe-6508",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=6508",
+  "collected_at": "2026-12-22T21:44:03.603Z",
+  "kind": "dish",
+  "name": "Non-Fat Strawberry Frozen Yogurt",
+  "badges": [
+    "Vegetarian",
+    "Contains Dairy"
+  ],
+  "published": {
+    "serving_size": "8oz",
+    "calories": 273,
+    "protein_g": 5.46,
+    "carbs_g": 60.1,
+    "fat_g": 0,
+    "allergens": [
+      "Dairy"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "0g",
+    "Saturated Fat": "0g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "191.2mg",
+    "Total Carbohydrate": "60.1g",
+    "Dietary Fiber": "0g",
+    "Sugars": "49.17g",
+    "Includes Added Sugars": "0g",
+    "Protein": "5.46g",
+    "Calcium": "0mg",
+    "Iron": "0mg",
+    "Potassium": "0mg",
+    "Vitamin A": "0µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0µg",
+    "Calories": "273",
+    "Serving Size": "8oz",
+    "Allergens": "Dairy"
+  }
+}

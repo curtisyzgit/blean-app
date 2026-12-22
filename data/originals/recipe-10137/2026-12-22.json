@@ -1,0 +1,58 @@
+{
+  "item": "recipe-10137",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=10137",
+  "collected_at": "2026-12-22T21:28:39.038Z",
+  "kind": "dish",
+  "name": "S'mores Tart",
+  "badges": [
+    "Vegetarian",
+    "Contains Soy",
+    "Contains Gluten",
+    "Contains Peanut",
+    "Contains Tree-Nuts",
+    "Contains Wheat",
+    "Contains Sesame",
+    "Contains Dairy",
+    "Contains Eggs"
+  ],
+  "published": {
+    "serving_size": "3.62oz",
+    "calories": 364,
+    "protein_g": 4.81,
+    "carbs_g": 44.8,
+    "fat_g": 23.51,
+    "allergens": [
+      "Soy",
+      "Gluten",
+      "Peanut",
+      "Tree-Nuts",
+      "Wheat",
+      "Sesame",
+      "Dairy",
+      "Eggs"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "23.51g",
+    "Saturated Fat": "14.78g",
+    "Trans Fat": "0g",
+    "Cholesterol": "82.52mg",
+    "Sodium": "69.88mg",
+    "Total Carbohydrate": "44.8g",
+    "Dietary Fiber": "2.99g",
+    "Sugars": "33.6g",
+    "Includes Added Sugars": "19.48g",
+    "Protein": "4.81g",
+    "Calcium": "37.7mg",
+    "Iron": "1.35mg",
+    "Potassium": "160.03mg",
+    "Vitamin A": "15.99µg",
+    "Vitamin B6": "0.01mg",
+    "Vitamin B12": "0.13µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "5.39µg",
+    "Calories": "364",
+    "Serving Size": "3.62oz",
+    "Allergens": "Soy, Gluten, Peanut, Tree-Nuts, Wheat, Sesame, Dairy, Eggs"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "item": "recipe-5432",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=5432",
+  "collected_at": "2026-12-22T22:17:54.770Z",
+  "name": "Chocolate Ganache Cake",
+  "ingredients": [
+    "Chocolate Cake Batter: [ Chocolate Muffin Mix (Sugar, Bleached Enriched Wheat Flour (Niacin, Reduced Iron, Thiamine Mononitrate, Riboflavin, Folic Acid), Cocoa (Processed With Alkali), Modified Food Starch, Dried Whey (Milk), Contains 2% Or Less Of The Following: Soybean Oil, Leavening (Sodium Bicarbonate, Sodium Aluminum Phosphate), Palm Oil, Wheat Gluten, Emulsifier Blend (Propylene Glycol Monoesters, Mono- And Diglycerides, Soy Lecithin, Citric Acid), Salt, Caramel Color, Artificial Flavor, Sodium Stearoyl Lactylate, Red 40 (Color).) (Dairy, Eggs, Gluten, Sesame, Soy, Tree-Nuts, Wheat), Canola Oil (Canola Oil), Egg Liquid (Cage Free Whole Eggs, Citric Acid (citric Acid Added To Preserve Color)) (Eggs), Water ]",
+    "Chocolate Cream Mousse: [ Heavy Whipping Cream (HEAVY CREAM, CONTAINS LESS THAN 1% OF: CARRAGEENAN, MONO AND DIGLYCERIDES, POLYSORBATE 80. CONTAINS: MILK) (Dairy), Milk Whole GAL (Dairy), Vanilla Mousse Mix (Dehydrated Corn Syrup, Sugar, Animal Gelatin (Bovine), Skimmed Milk Powder, Starch,flavouring) (Dairy), Cocoa Powder Republica del Cacao (cocoa) ]",
+    "Chocolate Ganache: [ Heavy Whipping Cream (HEAVY CREAM, CONTAINS LESS THAN 1% OF: CARRAGEENAN, MONO AND DIGLYCERIDES, POLYSORBATE 80. CONTAINS: MILK) (Dairy), Chocolate Wafer Dark 65% (Cacao liquor from Ecuador, sugar, cacao butter, whole cane sugar (panela), emulsifier (sunflower lecithin), natural vanilla extract. This product may contain traces of nuts (almond, pecan nut, hazelnut), peanut, gluten, sesame and soy proteins.) (Gluten, Peanut, Sesame, Soy, Tree-Nuts) ]",
+    "Chocolate Wafer Dark 65% (Contains:Tree Nuts|Soy May Contain:Tree Nuts | SoyIngredients: Cocoa liquor (cocoa mass) from Ecuador, sugar, cocoa butter, whole sugar cane (panela), emulsifier (soy lecithin), natural vanilla extract. This product may contain traces of nuts (almonds, halzenuts, pistachio, pecan nuts), peanut, gluten, sesame, milk and egg proteins) (Soy,Gluten,Peanut,Tree-Nuts,Sesame,Dairy,Eggs)"
+  ],
+  "tagged_allergens": [
+    "Dairy",
+    "Eggs",
+    "Gluten",
+    "Peanut",
+    "Sesame",
+    "Soy",
+    "Tree-Nuts",
+    "Wheat"
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "item": "recipe-3689",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=3689",
+  "collected_at": "2026-12-22T21:30:58.542Z",
+  "kind": "build-your-own",
+  "name": "Create Your Own Sandwich",
+  "badges": [],
+  "options": [
+    {
+      "name": "White Hoagie Torpedo Roll",
+      "item": "recipe-251",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=251"
+    },
+    {
+      "name": "White Sourdough Bread",
+      "item": "recipe-820",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=820"
+    },
+    {
+      "name": "Whole Wheat Sourdough Bread",
+      "item": "recipe-176",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=176"
+    },
+    {
+      "name": "Artisan Rye Bread",
+      "item": "recipe-405",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=405"
+    },
+    {
+      "name": "Whole Wheat Bread",
+      "item": "recipe-1106",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=1106"
+    },
+    {
+      "name": "Ciabatta Roll",
+      "item": "recipe-832",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=832"
+    },
+    {
+      "name": "Sharp Cheddar-style",
+      "item": "recipe-7379",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7379"
+    },
+    {
+      "name": "Sliced Provolone Cheese",
+      "item": "recipe-7657",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7657"
+    },
+    {
+      "name": "Sliced Mozzarella Cheese",
+      "item": "recipe-7658",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7658"
+    },
+    {
+      "name": "Sliced Cheddar Cheese",
+      "item": "recipe-7366",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7366"
+    },
+    {
+      "name": "Avocado Pulp",
+      "item": "recipe-1737",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=1737"
+    },
+    {
+      "name": "Egg Salad",
+      "item": "recipe-685",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=685"
+    },
+    {
+      "name": "Turkey",
+      "item": "recipe-196",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=196"
+    },
+    {
+      "name": "Grilled Rosemary Chicken Breast",
+      "item": "recipe-142",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=142"
+    },
+    {
+      "name": "Bacon 13-17 Ct",
+      "item": "recipe-7381",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7381"
+    },
+    {
+      "name": "Prosciutto",
+      "item": "recipe-197",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=197"
+    },
+    {
+      "name": "Black Forest Ham",
+      "item": "recipe-138",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=138"
+    },
+    {
+      "name": "Pepperoni Slices",
+      "item": "recipe-7648",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7648"
+    },
+    {
+      "name": "Roast Beef",
+      "item": "recipe-195",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=195"
+    },
+    {
+      "name": "Unreal Turkey",
+      "item": "recipe-7659",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7659"
+    },
+    {
+      "name": "Unreal Roast Beef",
+      "item": "recipe-7660",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7660"
+    },
+    {
+      "name": "Apple Sage Links",
+      "item": "recipe-7651",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7651"
+    },
+    {
+      "name": "Shredded Lettuce",
+      "item": "recipe-7663",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7663"
+    },
+    {
+      "name": "Baby Spinach",
+      "item": "recipe-7382",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7382"
+    },
+    {
+      "name": "Sliced Tomatoes",
+      "item": "recipe-395",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=395"
+    },
+    {
+      "name": "Cucumber",
+      "item": "recipe-1667",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=1667"
+    },
+    {
+      "name": "Sliced Red Onion",
+      "item": "recipe-2558",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=2558"
+    },
+    {
+      "name": "Jalapenos",
+      "item": "recipe-8049",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=8049"
+    },
+    {
+      "name": "Pepperoncini",
+      "item": "recipe-1681",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=1681"
+    },
+    {
+      "name": "Tri-color Bell Pepper Sliced",
+      "item": "recipe-5617",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=5617"
+    },
+    {
+      "name": "Sliced Pickles",
+      "item": "recipe-7385",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7385"
+    },
+    {
+      "name": "Olive Salad",
+      "item": "recipe-1275",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=1275"
+    },
+    {
+      "name": "House Egg-free Mayo",
+      "item": "recipe-7661",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7661"
+    },
+    {
+      "name": "Mayonnaise",
+      "item": "recipe-7008",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7008"
+    },
+    {
+      "name": "Yellow Mustard",
+      "item": "recipe-7009",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7009"
+    },
+    {
+      "name": "Pesto Sauce",
+      "item": "recipe-894",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=894"
+    },
+    {
+      "name": "Sun-dried Tomato Pesto",
+      "item": "recipe-1044",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=1044"
+    },
+    {
+      "name": "Balsamic Vinaigrette",
+      "item": "recipe-119",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=119"
+    },
+    {
+      "name": "Olive Oil",
+      "item": "recipe-7088",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7088"
+    }
+  ],
+  "published": null,
+  "as_printed": null
+}

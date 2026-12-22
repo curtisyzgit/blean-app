@@ -1,0 +1,17 @@
+{
+  "item": "recipe-3600",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=3600",
+  "collected_at": "2026-12-22T22:11:53.502Z",
+  "name": "The Griddler",
+  "ingredients": [
+    "Pancake Frozen (ENRICHED FLOUR WHEAT FLOUR, MALTED BARLEY FLOUR, NIACIN, REDUCED IRON, VITAMIN B1 [THIAMIN MONONITRATE], VITAMIN B2 [RIBOFLAVIN], FOLIC ACID, WATER, SUGAR, VEGETABLE OIL SOYBEAN AND/OR CANOLA, BUTTERMILK, EGGS, CONTAINS 2 OR LESS OF LEAVENING BAKING SODA, SODIUM ALUMINUM PHOSPHATE, MONOCALCIUM PHOSPHATE, SALT, FRUCTOSE, SOY LECITHIN. VITAMINS AND MINERALS: VITAMIN A PALMITATE, VITAMIN B6 PYRIDOXINE HYDROCHLORIDE, VITAMIN B12, REDUCED IRON.)",
+    "Over Easy Egg w/ Cheese: [ Egg Medium Grade AA (Eggs), American Cheese Ribbon (Cultured Milk and Skim Milk, Water, Cream, Sodium Citrate, Salt, Sodium Phosphate, Sorbic Acid (Preservative), Citric Acid, Artificial Color, Acetic Acid, Enzymes, Soy Lecithin) (Dairy, Soy), Unsalted Butter 36/1# (Dairy), SP Kosher Salt, Table Grind Black Pepper ]",
+    "Turkey Sausage Patty: [ Turkey Sausage Patty (TURKEY, CONTAINS 2% OR LESS SAUSAGE SEASONING (SPICES, SUGAR, YEAST EXTRACT, DRIED RED PEPPER), SALT, ROSEMARY EXTRACT.), Unsalted Butter 36/1# (Dairy) ]",
+    "Maple Pancake Syrup (HIGH FRUCTOSE CORN SYRUP, CORN SYRUP, WATER, SALT, PRESERVATIVES - POTASSIUM SORBATE, SODIUM BENOZATE AND BENZOIC ACID, CELLULOSE GUM, CARAMEL COLOR AND NATURAL AND ARTIFICIAL FLAVORS)"
+  ],
+  "tagged_allergens": [
+    "Dairy",
+    "Eggs",
+    "Soy"
+  ]
+}

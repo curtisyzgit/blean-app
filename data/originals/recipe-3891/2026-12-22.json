@@ -1,0 +1,72 @@
+{
+  "item": "recipe-3891",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=3891",
+  "collected_at": "2026-12-22T21:26:30.089Z",
+  "kind": "build-your-own",
+  "name": "Craft Your Own Breakfast Skillet",
+  "badges": [],
+  "options": [
+    {
+      "name": "Skillet Potato Hash",
+      "item": "recipe-1403",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=1403"
+    },
+    {
+      "name": "Fried Eggs",
+      "item": "recipe-1431",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=1431"
+    },
+    {
+      "name": "Tofu Mushroom Scramble",
+      "item": "recipe-1416",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=1416"
+    },
+    {
+      "name": "Poached Eggs",
+      "item": "recipe-2418",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=2418"
+    },
+    {
+      "name": "Scrambled Eggs",
+      "item": "recipe-506",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=506"
+    },
+    {
+      "name": "Scrambled Egg Whites",
+      "item": "recipe-989",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=989"
+    },
+    {
+      "name": "Just Egg™ (made From Plants)",
+      "item": "recipe-508",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=508"
+    },
+    {
+      "name": "Bacon 13-17 Ct",
+      "item": "recipe-7381",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7381"
+    },
+    {
+      "name": "Diced Black Forest Ham",
+      "item": "recipe-7649",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7649"
+    },
+    {
+      "name": "Avocado Topping",
+      "item": "recipe-1676",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=1676"
+    },
+    {
+      "name": "Asst. Spices",
+      "item": "recipe-2382",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=2382"
+    },
+    {
+      "name": "Smoked Polish Sausage",
+      "item": "recipe-1507",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=1507"
+    }
+  ],
+  "published": null,
+  "as_printed": null
+}

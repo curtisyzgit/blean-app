@@ -1,0 +1,62 @@
+{
+  "item": "recipe-400",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=400",
+  "collected_at": "2026-12-22T21:22:22.323Z",
+  "kind": "build-your-own",
+  "name": "Chicken Pesto Sandwich",
+  "badges": [],
+  "options": [
+    {
+      "name": "White Hoagie Torpedo Roll",
+      "item": "recipe-251",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=251"
+    },
+    {
+      "name": "Ciabatta Roll",
+      "item": "recipe-832",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=832"
+    },
+    {
+      "name": "White Pita Bread",
+      "item": "ingredient-7391",
+      "source_url": "https://dining.ucla.edu/menu-item/?ingredient=7391"
+    },
+    {
+      "name": "Whole Wheat Sourdough Bread",
+      "item": "recipe-176",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=176"
+    },
+    {
+      "name": "Artisan Rye Bread",
+      "item": "recipe-405",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=405"
+    },
+    {
+      "name": "Grilled Rosemary Chicken Breast",
+      "item": "recipe-142",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=142"
+    },
+    {
+      "name": "Romaine Lettuce",
+      "item": "ingredient-6405",
+      "source_url": "https://dining.ucla.edu/menu-item/?ingredient=6405"
+    },
+    {
+      "name": "Tomato",
+      "item": "ingredient-7075",
+      "source_url": "https://dining.ucla.edu/menu-item/?ingredient=7075"
+    },
+    {
+      "name": "Pesto Sauce",
+      "item": "ingredient-6336",
+      "source_url": "https://dining.ucla.edu/menu-item/?ingredient=6336"
+    },
+    {
+      "name": "Mozzarella Cheese",
+      "item": "ingredient-6319",
+      "source_url": "https://dining.ucla.edu/menu-item/?ingredient=6319"
+    }
+  ],
+  "published": null,
+  "as_printed": null
+}

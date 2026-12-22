@@ -1,0 +1,45 @@
+{
+  "item": "recipe-894",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=894",
+  "collected_at": "2026-12-22T21:47:20.119Z",
+  "kind": "dish",
+  "name": "Pesto Sauce",
+  "badges": [
+    "Vegetarian",
+    "Halal",
+    "Contains Dairy"
+  ],
+  "published": {
+    "serving_size": "1oz",
+    "calories": 213,
+    "protein_g": 0.41,
+    "carbs_g": 0.21,
+    "fat_g": 24.3,
+    "allergens": [
+      "Dairy"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "24.3g",
+    "Saturated Fat": "1.9g",
+    "Trans Fat": "0.1g",
+    "Cholesterol": "1.54mg",
+    "Sodium": "39mg",
+    "Total Carbohydrate": "0.21g",
+    "Dietary Fiber": "0g",
+    "Sugars": "0g",
+    "Includes Added Sugars": "0g",
+    "Protein": "0.41g",
+    "Calcium": "13.45mg",
+    "Iron": "0.1mg",
+    "Potassium": "7.19mg",
+    "Vitamin A": "0µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0µg",
+    "Calories": "213",
+    "Serving Size": "1oz",
+    "Allergens": "Dairy"
+  }
+}

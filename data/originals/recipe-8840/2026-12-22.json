@@ -1,0 +1,72 @@
+{
+  "item": "recipe-8840",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=8840",
+  "collected_at": "2026-12-22T21:30:37.900Z",
+  "kind": "build-your-own",
+  "name": "BUILD AND GO BREAKFAST YOGURT",
+  "badges": [],
+  "options": [
+    {
+      "name": "Low Fat Greek Yogurt",
+      "item": "recipe-6549",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6549"
+    },
+    {
+      "name": "Strawberry Yogurt",
+      "item": "recipe-6520",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6520"
+    },
+    {
+      "name": "Raspberries",
+      "item": "recipe-8834",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=8834"
+    },
+    {
+      "name": "Wild Blueberries",
+      "item": "recipe-6518",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6518"
+    },
+    {
+      "name": "Mango",
+      "item": "recipe-6519",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6519"
+    },
+    {
+      "name": "Oat Crumble",
+      "item": "recipe-707",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=707"
+    },
+    {
+      "name": "Banana",
+      "item": "recipe-6437",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6437"
+    },
+    {
+      "name": "Strawberries",
+      "item": "recipe-8836",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=8836"
+    },
+    {
+      "name": "Sliced Almonds",
+      "item": "recipe-7050",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7050"
+    },
+    {
+      "name": "Toasted Coconut",
+      "item": "recipe-8096",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=8096"
+    },
+    {
+      "name": "Honey",
+      "item": "recipe-7043",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7043"
+    },
+    {
+      "name": "Agave",
+      "item": "recipe-8841",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=8841"
+    }
+  ],
+  "published": null,
+  "as_printed": null
+}

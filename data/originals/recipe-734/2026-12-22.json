@@ -1,0 +1,43 @@
+{
+  "item": "recipe-734",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=734",
+  "collected_at": "2026-12-22T21:24:36.558Z",
+  "kind": "dish",
+  "name": "Breyers® Chocolate Ice Cream",
+  "badges": [
+    "Contains Dairy"
+  ],
+  "published": {
+    "serving_size": "4oz",
+    "calories": 225,
+    "protein_g": 3.95,
+    "carbs_g": 27.67,
+    "fat_g": 11.86,
+    "allergens": [
+      "Dairy"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "11.86g",
+    "Saturated Fat": "7.91g",
+    "Trans Fat": "0g",
+    "Cholesterol": "32.94mg",
+    "Sodium": "65.87mg",
+    "Total Carbohydrate": "27.67g",
+    "Dietary Fiber": "1.31g",
+    "Sugars": "26.35g",
+    "Includes Added Sugars": "19.76g",
+    "Protein": "3.95g",
+    "Calcium": "131.75mg",
+    "Iron": "1.97mg",
+    "Potassium": "329.36mg",
+    "Vitamin A": "0µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0µg",
+    "Calories": "225",
+    "Serving Size": "4oz",
+    "Allergens": "Dairy"
+  }
+}

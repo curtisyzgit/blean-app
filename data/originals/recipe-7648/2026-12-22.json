@@ -1,0 +1,43 @@
+{
+  "item": "recipe-7648",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=7648",
+  "collected_at": "2026-12-22T21:47:40.770Z",
+  "kind": "dish",
+  "name": "Pepperoni Slices",
+  "badges": [
+    "High-Carbon-Footprint"
+  ],
+  "published": {
+    "serving_size": "3oz",
+    "calories": 304,
+    "protein_g": 21.23,
+    "carbs_g": 3.03,
+    "fat_g": 21.23,
+    "allergens": [
+      "None"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "21.23g",
+    "Saturated Fat": "7.58g",
+    "Trans Fat": "0g",
+    "Cholesterol": "75.81mg",
+    "Sodium": "1485.76mg",
+    "Total Carbohydrate": "3.03g",
+    "Dietary Fiber": "0g",
+    "Sugars": "0g",
+    "Includes Added Sugars": "0g",
+    "Protein": "21.23g",
+    "Calcium": "0mg",
+    "Iron": "0mg",
+    "Potassium": "0mg",
+    "Vitamin A": "0µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0µg",
+    "Calories": "304",
+    "Serving Size": "3oz",
+    "Allergens": "None"
+  }
+}

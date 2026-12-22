@@ -1,0 +1,41 @@
+{
+  "item": "recipe-1976",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=1976",
+  "collected_at": "2026-12-22T22:09:13.877Z",
+  "kind": "dish",
+  "name": "Chicken Tortilla Soup",
+  "badges": [],
+  "published": {
+    "serving_size": "6.05oz",
+    "calories": 179,
+    "protein_g": 9.51,
+    "carbs_g": 26.76,
+    "fat_g": 4.71,
+    "allergens": [
+      "None"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "4.71g",
+    "Saturated Fat": "0.82g",
+    "Trans Fat": "0g",
+    "Cholesterol": "26.84mg",
+    "Sodium": "207.38mg",
+    "Total Carbohydrate": "26.76g",
+    "Dietary Fiber": "2.3g",
+    "Sugars": "15.56g",
+    "Includes Added Sugars": "0g",
+    "Protein": "9.51g",
+    "Calcium": "35.75mg",
+    "Iron": "1.15mg",
+    "Potassium": "396.53mg",
+    "Vitamin A": "146.94µg",
+    "Vitamin B6": "0.1mg",
+    "Vitamin B12": "0.03µg",
+    "Vitamin C": "4.66mg",
+    "Vitamin D": "0.02µg",
+    "Calories": "179",
+    "Serving Size": "6.05oz",
+    "Allergens": "None"
+  }
+}

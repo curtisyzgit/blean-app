@@ -1,0 +1,44 @@
+{
+  "item": "recipe-8068",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=8068",
+  "collected_at": "2026-12-22T21:35:21.594Z",
+  "kind": "dish",
+  "name": "Chorizo Sausage Sub",
+  "badges": [
+    "Vegan",
+    "Contains Soy"
+  ],
+  "published": {
+    "serving_size": "1oz",
+    "calories": 53,
+    "protein_g": 4.3,
+    "carbs_g": 2.87,
+    "fat_g": 3.82,
+    "allergens": [
+      "Soy"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "3.82g",
+    "Saturated Fat": "0.48g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "200.75mg",
+    "Total Carbohydrate": "2.87g",
+    "Dietary Fiber": "2.39g",
+    "Sugars": "0.48g",
+    "Includes Added Sugars": "0g",
+    "Protein": "4.3g",
+    "Calcium": "24.86mg",
+    "Iron": "0.86mg",
+    "Potassium": "138.61mg",
+    "Vitamin A": "0µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0µg",
+    "Calories": "53",
+    "Serving Size": "1oz",
+    "Allergens": "Soy"
+  }
+}

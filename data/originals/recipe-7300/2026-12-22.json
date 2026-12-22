@@ -1,0 +1,50 @@
+{
+  "item": "recipe-7300",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=7300",
+  "collected_at": "2026-12-22T22:17:18.696Z",
+  "kind": "dish",
+  "name": "Buttermilk Pancakes",
+  "badges": [
+    "Vegetarian",
+    "Contains Dairy",
+    "Contains Gluten",
+    "Contains Wheat",
+    "Contains Soy"
+  ],
+  "published": {
+    "serving_size": "7.01oz",
+    "calories": 342,
+    "protein_g": 7.94,
+    "carbs_g": 67.58,
+    "fat_g": 5.88,
+    "allergens": [
+      "Dairy",
+      "Gluten",
+      "Wheat",
+      "Soy"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "5.88g",
+    "Saturated Fat": "1.89g",
+    "Trans Fat": "0g",
+    "Cholesterol": "8.1mg",
+    "Sodium": "1077.33mg",
+    "Total Carbohydrate": "67.58g",
+    "Dietary Fiber": "0g",
+    "Sugars": "11.94g",
+    "Includes Added Sugars": "9.93g",
+    "Protein": "7.94g",
+    "Calcium": "122.3mg",
+    "Iron": "3.57mg",
+    "Potassium": "159mg",
+    "Vitamin A": "0µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0µg",
+    "Calories": "342",
+    "Serving Size": "7.01oz",
+    "Allergens": "Dairy, Gluten, Wheat, Soy"
+  }
+}

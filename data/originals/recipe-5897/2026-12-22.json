@@ -1,0 +1,47 @@
+{
+  "item": "recipe-5897",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=5897",
+  "collected_at": "2026-12-22T21:24:15.939Z",
+  "kind": "dish",
+  "name": "Genova",
+  "badges": [
+    "Contains Gluten",
+    "Contains Wheat",
+    "Contains Dairy"
+  ],
+  "published": {
+    "serving_size": "12.5oz",
+    "calories": 861,
+    "protein_g": 59.66,
+    "carbs_g": 72.81,
+    "fat_g": 36.03,
+    "allergens": [
+      "Gluten",
+      "Wheat",
+      "Dairy"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "36.03g",
+    "Saturated Fat": "19.2g",
+    "Trans Fat": "0.04g",
+    "Cholesterol": "148.45mg",
+    "Sodium": "1106.48mg",
+    "Total Carbohydrate": "72.81g",
+    "Dietary Fiber": "3.26g",
+    "Sugars": "1.63g",
+    "Includes Added Sugars": "0.6g",
+    "Protein": "59.66g",
+    "Calcium": "519.55mg",
+    "Iron": "6.06mg",
+    "Potassium": "239.19mg",
+    "Vitamin A": "24.38µg",
+    "Vitamin B6": "0.11mg",
+    "Vitamin B12": "0.32µg",
+    "Vitamin C": "1.63mg",
+    "Vitamin D": "0.14µg",
+    "Calories": "861",
+    "Serving Size": "12.5oz",
+    "Allergens": "Gluten, Wheat, Dairy"
+  }
+}

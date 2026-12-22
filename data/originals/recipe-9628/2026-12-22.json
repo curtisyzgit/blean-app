@@ -1,0 +1,44 @@
+{
+  "item": "recipe-9628",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=9628",
+  "collected_at": "2026-12-22T21:30:17.209Z",
+  "kind": "dish",
+  "name": "Vitamin C Booster",
+  "badges": [
+    "Vegan",
+    "Low-Carbon-Footprint"
+  ],
+  "published": {
+    "serving_size": "6.09oz",
+    "calories": 77,
+    "protein_g": 1.24,
+    "carbs_g": 19.35,
+    "fat_g": 0.33,
+    "allergens": [
+      "None"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "0.33g",
+    "Saturated Fat": "0.07g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "4.54mg",
+    "Total Carbohydrate": "19.35g",
+    "Dietary Fiber": "2.98g",
+    "Sugars": "12.59g",
+    "Includes Added Sugars": "0g",
+    "Protein": "1.24g",
+    "Calcium": "39.62mg",
+    "Iron": "0.67mg",
+    "Potassium": "238.21mg",
+    "Vitamin A": "12.7µg",
+    "Vitamin B6": "0.12mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "57.55mg",
+    "Vitamin D": "0µg",
+    "Calories": "77",
+    "Serving Size": "6.09oz",
+    "Allergens": "None"
+  }
+}

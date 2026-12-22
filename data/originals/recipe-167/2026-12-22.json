@@ -1,0 +1,45 @@
+{
+  "item": "recipe-167",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=167",
+  "collected_at": "2026-12-22T21:46:43.984Z",
+  "kind": "dish",
+  "name": "Lemon Oregano Vinaigrette",
+  "badges": [
+    "Vegan",
+    "Low-Carbon-Footprint",
+    "Contains Alcohol"
+  ],
+  "published": {
+    "serving_size": "2.05oz",
+    "calories": 239,
+    "protein_g": 0.32,
+    "carbs_g": 1.87,
+    "fat_g": 26.78,
+    "allergens": [
+      "Alcohol"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "26.78g",
+    "Saturated Fat": "1.93g",
+    "Trans Fat": "0.12g",
+    "Cholesterol": "0mg",
+    "Sodium": "518.47mg",
+    "Total Carbohydrate": "1.87g",
+    "Dietary Fiber": "0.31g",
+    "Sugars": "0.13g",
+    "Includes Added Sugars": "0g",
+    "Protein": "0.32g",
+    "Calcium": "12.15mg",
+    "Iron": "0.2mg",
+    "Potassium": "30.37mg",
+    "Vitamin A": "2.58µg",
+    "Vitamin B6": "0.05mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "2.62mg",
+    "Vitamin D": "0µg",
+    "Calories": "239",
+    "Serving Size": "2.05oz",
+    "Allergens": "Alcohol"
+  }
+}

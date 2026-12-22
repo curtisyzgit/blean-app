@@ -1,0 +1,44 @@
+{
+  "item": "recipe-484",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=484",
+  "collected_at": "2026-12-22T21:28:28.712Z",
+  "kind": "dish",
+  "name": "Vanilla Latte",
+  "badges": [
+    "Vegetarian",
+    "Contains Dairy"
+  ],
+  "published": {
+    "serving_size": "15.73oz",
+    "calories": 378,
+    "protein_g": 8.6,
+    "carbs_g": 70.79,
+    "fat_g": 0.22,
+    "allergens": [
+      "Dairy"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "0.22g",
+    "Saturated Fat": "0.13g",
+    "Trans Fat": "0g",
+    "Cholesterol": "5.08mg",
+    "Sodium": "113.14mg",
+    "Total Carbohydrate": "70.79g",
+    "Dietary Fiber": "0g",
+    "Sugars": "70.93g",
+    "Includes Added Sugars": "57.95g",
+    "Protein": "8.6g",
+    "Calcium": "314.91mg",
+    "Iron": "0.09mg",
+    "Potassium": "408.93mg",
+    "Vitamin A": "5.08µg",
+    "Vitamin B6": "0.09mg",
+    "Vitamin B12": "1.29µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0µg",
+    "Calories": "378",
+    "Serving Size": "15.73oz",
+    "Allergens": "Dairy"
+  }
+}

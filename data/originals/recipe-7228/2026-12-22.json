@@ -1,0 +1,47 @@
+{
+  "item": "recipe-7228",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=7228",
+  "collected_at": "2026-12-22T21:37:30.518Z",
+  "kind": "dish",
+  "name": "Granola Clusters",
+  "badges": [
+    "Vegan",
+    "Low-Carbon-Footprint",
+    "Contains Gluten",
+    "Contains Wheat"
+  ],
+  "published": {
+    "serving_size": "2oz",
+    "calories": 218,
+    "protein_g": 5.66,
+    "carbs_g": 45.28,
+    "fat_g": 2.83,
+    "allergens": [
+      "Gluten",
+      "Wheat"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "2.83g",
+    "Saturated Fat": "0.47g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "117.91mg",
+    "Total Carbohydrate": "45.28g",
+    "Dietary Fiber": "3.78g",
+    "Sugars": "15.1g",
+    "Includes Added Sugars": "14.15g",
+    "Protein": "5.66g",
+    "Calcium": "37.74mg",
+    "Iron": "2.45mg",
+    "Potassium": "179.24mg",
+    "Vitamin A": "0µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0µg",
+    "Calories": "218",
+    "Serving Size": "2oz",
+    "Allergens": "Gluten, Wheat"
+  }
+}

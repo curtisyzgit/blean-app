@@ -1,0 +1,44 @@
+{
+  "item": "recipe-508",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=508",
+  "collected_at": "2026-12-22T21:40:49.719Z",
+  "kind": "dish",
+  "name": "JUST Egg™ (made from plants)",
+  "badges": [
+    "Vegan",
+    "Low-Carbon-Footprint"
+  ],
+  "published": {
+    "serving_size": "2oz",
+    "calories": 67,
+    "protein_g": 4.66,
+    "carbs_g": 2,
+    "fat_g": 4.66,
+    "allergens": [
+      "None"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "4.66g",
+    "Saturated Fat": "0.33g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "199.76mg",
+    "Total Carbohydrate": "2g",
+    "Dietary Fiber": "0g",
+    "Sugars": "0g",
+    "Includes Added Sugars": "0g",
+    "Protein": "4.66g",
+    "Calcium": "0mg",
+    "Iron": "0mg",
+    "Potassium": "1.33mg",
+    "Vitamin A": "0µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0µg",
+    "Calories": "67",
+    "Serving Size": "2oz",
+    "Allergens": "None"
+  }
+}

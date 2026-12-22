@@ -1,0 +1,44 @@
+{
+  "item": "recipe-3970",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=3970",
+  "collected_at": "2026-12-22T21:36:02.855Z",
+  "kind": "dish",
+  "name": "Shredded Carrots",
+  "badges": [
+    "Vegan",
+    "Low-Carbon-Footprint"
+  ],
+  "published": {
+    "serving_size": "1oz",
+    "calories": 12,
+    "protein_g": 0.26,
+    "carbs_g": 2.7,
+    "fat_g": 0.07,
+    "allergens": [
+      "None"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "0.07g",
+    "Saturated Fat": "0.01g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "19.46mg",
+    "Total Carbohydrate": "2.7g",
+    "Dietary Fiber": "0.79g",
+    "Sugars": "1.34g",
+    "Includes Added Sugars": "0g",
+    "Protein": "0.26g",
+    "Calcium": "9.31mg",
+    "Iron": "0.08mg",
+    "Potassium": "90.24mg",
+    "Vitamin A": "235.47µg",
+    "Vitamin B6": "0.04mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "1.66mg",
+    "Vitamin D": "0µg",
+    "Calories": "12",
+    "Serving Size": "1oz",
+    "Allergens": "None"
+  }
+}

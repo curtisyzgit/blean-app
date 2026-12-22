@@ -1,0 +1,37 @@
+{
+  "item": "ingredient-7918",
+  "source_url": "https://dining.ucla.edu/menu-item/?ingredient=7918",
+  "collected_at": "2026-12-22T21:34:09.454Z",
+  "kind": "dish",
+  "name": "Premium Beverage",
+  "badges": [],
+  "published": {
+    "serving_size": "1",
+    "calories": 0,
+    "protein_g": null,
+    "carbs_g": null,
+    "fat_g": null,
+    "allergens": [
+      "None"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "0",
+    "Saturated Fat": "0",
+    "Trans Fat": "0",
+    "Cholesterol": "0",
+    "Sodium": "0",
+    "Total Carbohydrate": "0",
+    "Dietary Fiber": "0",
+    "Sugars": "0",
+    "Includes Added Sugars": "0",
+    "Protein": "0",
+    "Calcium": "0",
+    "Iron": "0",
+    "Potassium": "0",
+    "Vitamin D": "0",
+    "Calories": "0",
+    "Serving Size": "1",
+    "Allergens": "None"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "item": "recipe-9555",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=9555",
+  "collected_at": "2026-12-22T21:37:25.365Z",
+  "kind": "dish",
+  "name": "Plain Greek Yogurt",
+  "badges": [
+    "Vegetarian",
+    "Contains Dairy"
+  ],
+  "published": {
+    "serving_size": "2oz",
+    "calories": 42,
+    "protein_g": 5.63,
+    "carbs_g": 2.23,
+    "fat_g": 1.09,
+    "allergens": [
+      "Dairy"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "1.09g",
+    "Saturated Fat": "0.7g",
+    "Trans Fat": "0.03g",
+    "Cholesterol": "5.66mg",
+    "Sodium": "19.24mg",
+    "Total Carbohydrate": "2.23g",
+    "Dietary Fiber": "0g",
+    "Sugars": "2.01g",
+    "Includes Added Sugars": "0g",
+    "Protein": "5.63g",
+    "Calcium": "65.09mg",
+    "Iron": "0.02mg",
+    "Potassium": "79.81mg",
+    "Vitamin A": "50.94µg",
+    "Vitamin B6": "0.03mg",
+    "Vitamin B12": "0.29µg",
+    "Vitamin C": "0.45mg",
+    "Vitamin D": "0µg",
+    "Calories": "42",
+    "Serving Size": "2oz",
+    "Allergens": "Dairy"
+  }
+}

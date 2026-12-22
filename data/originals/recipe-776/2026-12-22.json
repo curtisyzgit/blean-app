@@ -1,0 +1,44 @@
+{
+  "item": "recipe-776",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=776",
+  "collected_at": "2026-12-22T21:27:37.123Z",
+  "kind": "dish",
+  "name": "Iced Brewed Coffee",
+  "badges": [
+    "Vegan",
+    "Low-Carbon-Footprint"
+  ],
+  "published": {
+    "serving_size": "16oz",
+    "calories": 107,
+    "protein_g": 7.07,
+    "carbs_g": 21.27,
+    "fat_g": 0,
+    "allergens": [
+      "None"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "0g",
+    "Saturated Fat": "0g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "44.49mg",
+    "Total Carbohydrate": "21.27g",
+    "Dietary Fiber": "0g",
+    "Sugars": "0g",
+    "Includes Added Sugars": "0g",
+    "Protein": "7.07g",
+    "Calcium": "6.8mg",
+    "Iron": "0mg",
+    "Potassium": "1984.06mg",
+    "Vitamin A": "0µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0µg",
+    "Calories": "107",
+    "Serving Size": "16oz",
+    "Allergens": "None"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "item": "recipe-123",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=123",
+  "collected_at": "2026-12-22T22:16:06.459Z",
+  "kind": "dish",
+  "name": "Tomatillo Salsa",
+  "badges": [
+    "Vegan",
+    "Low-Carbon-Footprint"
+  ],
+  "published": {
+    "serving_size": "1.95oz",
+    "calories": 21,
+    "protein_g": 0.08,
+    "carbs_g": 4,
+    "fat_g": 0.01,
+    "allergens": [
+      "None"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "0.01g",
+    "Saturated Fat": "0g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "457.4mg",
+    "Total Carbohydrate": "4g",
+    "Dietary Fiber": "0.08g",
+    "Sugars": "1.9g",
+    "Includes Added Sugars": "0g",
+    "Protein": "0.08g",
+    "Calcium": "1.31mg",
+    "Iron": "0.04mg",
+    "Potassium": "11.48mg",
+    "Vitamin A": "4.04µg",
+    "Vitamin B6": "0.01mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0.66mg",
+    "Vitamin D": "0µg",
+    "Calories": "21",
+    "Serving Size": "1.95oz",
+    "Allergens": "None"
+  }
+}

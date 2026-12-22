@@ -1,0 +1,51 @@
+{
+  "item": "recipe-6472",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=6472",
+  "collected_at": "2026-12-22T21:29:20.343Z",
+  "kind": "dish",
+  "name": "Everything Bagels",
+  "badges": [
+    "Vegan",
+    "Low-Carbon-Footprint",
+    "Contains Soy",
+    "Contains Gluten",
+    "Contains Wheat",
+    "Contains Sesame"
+  ],
+  "published": {
+    "serving_size": "1.33oz",
+    "calories": 111,
+    "protein_g": 3.98,
+    "carbs_g": 21.23,
+    "fat_g": 1.11,
+    "allergens": [
+      "Soy",
+      "Gluten",
+      "Wheat",
+      "Sesame"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "1.11g",
+    "Saturated Fat": "0g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "256.56mg",
+    "Total Carbohydrate": "21.23g",
+    "Dietary Fiber": "1.33g",
+    "Sugars": "1.77g",
+    "Includes Added Sugars": "1.33g",
+    "Protein": "3.98g",
+    "Calcium": "44.24mg",
+    "Iron": "1.28mg",
+    "Potassium": "35.39mg",
+    "Vitamin A": "0µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0µg",
+    "Calories": "111",
+    "Serving Size": "1.33oz",
+    "Allergens": "Soy, Gluten, Wheat, Sesame"
+  }
+}

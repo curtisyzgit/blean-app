@@ -1,0 +1,44 @@
+{
+  "item": "recipe-3829",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=3829",
+  "collected_at": "2026-12-22T21:41:51.580Z",
+  "kind": "dish",
+  "name": "Herb Cream Cheese",
+  "badges": [
+    "Vegetarian",
+    "Contains Dairy"
+  ],
+  "published": {
+    "serving_size": "1.03oz",
+    "calories": 113,
+    "protein_g": 2.05,
+    "carbs_g": 0.1,
+    "fat_g": 9.13,
+    "allergens": [
+      "Dairy"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "9.13g",
+    "Saturated Fat": "6.08g",
+    "Trans Fat": "0g",
+    "Cholesterol": "30.41mg",
+    "Sodium": "226.61mg",
+    "Total Carbohydrate": "0.1g",
+    "Dietary Fiber": "0.03g",
+    "Sugars": "0.01g",
+    "Includes Added Sugars": "0g",
+    "Protein": "2.05g",
+    "Calcium": "0.66mg",
+    "Iron": "0.03mg",
+    "Potassium": "2.05mg",
+    "Vitamin A": "1.02µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0.34mg",
+    "Vitamin D": "0µg",
+    "Calories": "113",
+    "Serving Size": "1.03oz",
+    "Allergens": "Dairy"
+  }
+}

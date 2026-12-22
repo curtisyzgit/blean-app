@@ -1,0 +1,44 @@
+{
+  "item": "recipe-1420",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=1420",
+  "collected_at": "2026-12-22T21:46:59.456Z",
+  "kind": "dish",
+  "name": "Smoked Tomato Sauce",
+  "badges": [
+    "Vegan",
+    "Low-Carbon-Footprint"
+  ],
+  "published": {
+    "serving_size": "1oz",
+    "calories": 12,
+    "protein_g": 0.28,
+    "carbs_g": 1.4,
+    "fat_g": 0.46,
+    "allergens": [
+      "None"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "0.46g",
+    "Saturated Fat": "0.04g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "61.54mg",
+    "Total Carbohydrate": "1.4g",
+    "Dietary Fiber": "0.27g",
+    "Sugars": "0.66g",
+    "Includes Added Sugars": "0.04g",
+    "Protein": "0.28g",
+    "Calcium": "6.33mg",
+    "Iron": "0.17mg",
+    "Potassium": "9.72mg",
+    "Vitamin A": "15.46µg",
+    "Vitamin B6": "0.02mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "3.59mg",
+    "Vitamin D": "0µg",
+    "Calories": "12",
+    "Serving Size": "1oz",
+    "Allergens": "None"
+  }
+}

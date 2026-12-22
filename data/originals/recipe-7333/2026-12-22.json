@@ -1,0 +1,44 @@
+{
+  "item": "recipe-7333",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=7333",
+  "collected_at": "2026-12-22T22:16:42.576Z",
+  "kind": "dish",
+  "name": "Garlic Flavored Rice",
+  "badges": [
+    "Vegan",
+    "Low-Carbon-Footprint"
+  ],
+  "published": {
+    "serving_size": "3.25oz",
+    "calories": 105,
+    "protein_g": 1.84,
+    "carbs_g": 19.57,
+    "fat_g": 1.94,
+    "allergens": [
+      "None"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "1.94g",
+    "Saturated Fat": "0.19g",
+    "Trans Fat": "0.01g",
+    "Cholesterol": "0mg",
+    "Sodium": "217.06mg",
+    "Total Carbohydrate": "19.57g",
+    "Dietary Fiber": "0.59g",
+    "Sugars": "0.5g",
+    "Includes Added Sugars": "0g",
+    "Protein": "1.84g",
+    "Calcium": "20.52mg",
+    "Iron": "0.79mg",
+    "Potassium": "54.8mg",
+    "Vitamin A": "0µg",
+    "Vitamin B6": "0.12mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0.75mg",
+    "Vitamin D": "0µg",
+    "Calories": "105",
+    "Serving Size": "3.25oz",
+    "Allergens": "None"
+  }
+}

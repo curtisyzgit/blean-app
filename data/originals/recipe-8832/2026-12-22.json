@@ -1,0 +1,112 @@
+{
+  "item": "recipe-8832",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=8832",
+  "collected_at": "2026-12-22T21:30:43.035Z",
+  "kind": "build-your-own",
+  "name": "Build and Go Frozen Yogurt",
+  "badges": [],
+  "options": [
+    {
+      "name": "Non-fat Cookies & Cream Frozen Yogurt",
+      "item": "recipe-6504",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6504"
+    },
+    {
+      "name": "Non-fat Vanilla Frozen Yogurt",
+      "item": "recipe-6511",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6511"
+    },
+    {
+      "name": "Non-fat Strawberry Frozen Yogurt",
+      "item": "recipe-6508",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6508"
+    },
+    {
+      "name": "Sliced Almonds",
+      "item": "recipe-7050",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7050"
+    },
+    {
+      "name": "Shredded Coconut",
+      "item": "recipe-7042",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7042"
+    },
+    {
+      "name": "Semi Sweet Chocolate Chips",
+      "item": "recipe-7226",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7226"
+    },
+    {
+      "name": "M&m Chocolate Milk",
+      "item": "recipe-10533",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=10533"
+    },
+    {
+      "name": "Cinnamon Granola",
+      "item": "recipe-8388",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=8388"
+    },
+    {
+      "name": "Granola Clusters",
+      "item": "recipe-7228",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7228"
+    },
+    {
+      "name": "Cinnamon Toast Crunch Cereal",
+      "item": "recipe-7160",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7160"
+    },
+    {
+      "name": "Froot Loops Cereal",
+      "item": "recipe-7153",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7153"
+    },
+    {
+      "name": "Special K Strawberry Cereal",
+      "item": "recipe-7036",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7036"
+    },
+    {
+      "name": "Raspberries",
+      "item": "recipe-8834",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=8834"
+    },
+    {
+      "name": "Wild Blueberries",
+      "item": "recipe-6518",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6518"
+    },
+    {
+      "name": "Mango",
+      "item": "recipe-6519",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6519"
+    },
+    {
+      "name": "Strawberries",
+      "item": "recipe-8836",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=8836"
+    },
+    {
+      "name": "Banana",
+      "item": "recipe-6437",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6437"
+    },
+    {
+      "name": "Chocolate Sauce",
+      "item": "recipe-8115",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=8115"
+    },
+    {
+      "name": "Caramel Sauce",
+      "item": "recipe-8839",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=8839"
+    },
+    {
+      "name": "Strawberry Syrup",
+      "item": "recipe-8838",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=8838"
+    }
+  ],
+  "published": null,
+  "as_printed": null
+}

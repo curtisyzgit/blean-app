@@ -1,0 +1,21 @@
+{
+  "item": "recipe-1012",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=1012",
+  "collected_at": "2026-12-22T21:33:02.385Z",
+  "name": "The Study Sandwich",
+  "ingredients": [
+    "White Hoagie Torpedo Roll: [ High-Gluten Bread Flour (WHEAT FLOUR, MALTED BARLEY FLOUR, NIACIN, IRON, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID.) (Gluten, Wheat), Water, Rice Flour Mochiko (Rice Flour), Extra Virgin Olive Oil (Extra Virgin Olive Oil), SP Granulated Sugar (Sugar), Yeast Dry Red SAF (YEAST, SORBITAN MONOSTEARATE), SP Sea Salt (Sodium Chloride), Canola Oil (Canola Oil) ]",
+    "Turkey: [ Turkey Breast Oven Roast (Turkey Breast, Turkey Broth, Contains 2% Less Of Salt, Dextrose, Tapioca Starch, Modified Food Starch, Potassium Lactate, Carrageenan, Sodium Phosphate, Sodium Diacetate, Vegetable Oil.) ]",
+    "Black Forest Ham: [ Black Forest Ham ]",
+    "Swiss Cheese Sliced 0.75 oz (Pasteurized part-skim milk, cheese culture, salt and enzymes Contains: Milk) (Dairy)",
+    "Tomato 5x6",
+    "Frisee Lettuce",
+    "Mustard Dijon (Distilled White Vinegar, Mustard Seed, Water, Salt, White Wine, Citric Acid, Partaric Acid, Fruit Pectin, Sugar, Spices) (Alcohol)"
+  ],
+  "tagged_allergens": [
+    "Alcohol",
+    "Dairy",
+    "Gluten",
+    "Wheat"
+  ]
+}

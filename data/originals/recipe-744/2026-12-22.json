@@ -1,0 +1,45 @@
+{
+  "item": "recipe-744",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=744",
+  "collected_at": "2026-12-22T22:08:53.275Z",
+  "kind": "dish",
+  "name": "French Fries",
+  "badges": [
+    "Vegan",
+    "Low-Carbon-Footprint",
+    "Contains Soy"
+  ],
+  "published": {
+    "serving_size": "4oz",
+    "calories": 163,
+    "protein_g": 2.7,
+    "carbs_g": 26.98,
+    "fat_g": 4.04,
+    "allergens": [
+      "Soy"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "4.04g",
+    "Saturated Fat": "1.35g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "377.66mg",
+    "Total Carbohydrate": "26.98g",
+    "Dietary Fiber": "2.7g",
+    "Sugars": "1.35g",
+    "Includes Added Sugars": "0g",
+    "Protein": "2.7g",
+    "Calcium": "0mg",
+    "Iron": "0.49mg",
+    "Potassium": "391.16mg",
+    "Vitamin A": "0µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0µg",
+    "Calories": "163",
+    "Serving Size": "4oz",
+    "Allergens": "Soy"
+  }
+}

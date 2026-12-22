@@ -1,0 +1,54 @@
+{
+  "item": "recipe-238",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=238",
+  "collected_at": "2026-12-22T21:21:35.899Z",
+  "kind": "dish",
+  "name": "Mexican Wedding Cookie",
+  "badges": [
+    "Vegetarian",
+    "Contains Tree-Nuts",
+    "Contains Dairy",
+    "Contains Gluten",
+    "Contains Wheat",
+    "Contains Soy",
+    "Contains Alcohol"
+  ],
+  "published": {
+    "serving_size": "1.51oz",
+    "calories": 236,
+    "protein_g": 2.22,
+    "carbs_g": 19.56,
+    "fat_g": 17.28,
+    "allergens": [
+      "Tree-Nuts",
+      "Dairy",
+      "Gluten",
+      "Wheat",
+      "Soy",
+      "Alcohol"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "17.28g",
+    "Saturated Fat": "5.58g",
+    "Trans Fat": "0g",
+    "Cholesterol": "14.68mg",
+    "Sodium": "0.75mg",
+    "Total Carbohydrate": "19.56g",
+    "Dietary Fiber": "1.17g",
+    "Sugars": "6.88g",
+    "Includes Added Sugars": "4.55g",
+    "Protein": "2.22g",
+    "Calcium": "6.42mg",
+    "Iron": "0.84mg",
+    "Potassium": "29.64mg",
+    "Vitamin A": "46.92µg",
+    "Vitamin B6": "0.01mg",
+    "Vitamin B12": "0.01µg",
+    "Vitamin C": "0.08mg",
+    "Vitamin D": "0µg",
+    "Calories": "236",
+    "Serving Size": "1.51oz",
+    "Allergens": "Tree-Nuts, Dairy, Gluten, Wheat, Soy, Alcohol"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "item": "recipe-816",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=816",
+  "collected_at": "2026-12-22T21:36:38.958Z",
+  "kind": "dish",
+  "name": "Quinoa",
+  "badges": [
+    "Vegan",
+    "Low-Carbon-Footprint"
+  ],
+  "published": {
+    "serving_size": "1oz",
+    "calories": 41,
+    "protein_g": 1.53,
+    "carbs_g": 7.14,
+    "fat_g": 0.64,
+    "allergens": [
+      "None"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "0.64g",
+    "Saturated Fat": "0.08g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "8.06mg",
+    "Total Carbohydrate": "7.14g",
+    "Dietary Fiber": "0.85g",
+    "Sugars": "0.22g",
+    "Includes Added Sugars": "0g",
+    "Protein": "1.53g",
+    "Calcium": "7.22mg",
+    "Iron": "0.5mg",
+    "Potassium": "72.85mg",
+    "Vitamin A": "13.34µg",
+    "Vitamin B6": "0.06mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0.55mg",
+    "Vitamin D": "0µg",
+    "Calories": "41",
+    "Serving Size": "1oz",
+    "Allergens": "None"
+  }
+}

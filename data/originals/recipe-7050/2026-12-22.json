@@ -1,0 +1,45 @@
+{
+  "item": "recipe-7050",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=7050",
+  "collected_at": "2026-12-22T21:43:36.037Z",
+  "kind": "dish",
+  "name": "Sliced Almonds",
+  "badges": [
+    "Vegan",
+    "Low-Carbon-Footprint",
+    "Contains Tree-Nuts"
+  ],
+  "published": {
+    "serving_size": "1oz",
+    "calories": 173,
+    "protein_g": 6.04,
+    "carbs_g": 5.04,
+    "fat_g": 15.11,
+    "allergens": [
+      "Tree-Nuts"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "15.11g",
+    "Saturated Fat": "1.01g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "5.04mg",
+    "Total Carbohydrate": "5.04g",
+    "Dietary Fiber": "3.02g",
+    "Sugars": "1.01g",
+    "Includes Added Sugars": "0g",
+    "Protein": "6.04g",
+    "Calcium": "70.5mg",
+    "Iron": "0.91mg",
+    "Potassium": "181.29mg",
+    "Vitamin A": "0µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0µg",
+    "Calories": "173",
+    "Serving Size": "1oz",
+    "Allergens": "Tree-Nuts"
+  }
+}

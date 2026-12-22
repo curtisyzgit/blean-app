@@ -1,0 +1,43 @@
+{
+  "item": "recipe-8838",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=8838",
+  "collected_at": "2026-12-22T21:45:00.886Z",
+  "kind": "dish",
+  "name": "Strawberry Syrup",
+  "badges": [
+    "Vegan"
+  ],
+  "published": {
+    "serving_size": "1oz",
+    "calories": 39,
+    "protein_g": 0.21,
+    "carbs_g": 12.52,
+    "fat_g": 0,
+    "allergens": [
+      "None"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "0g",
+    "Saturated Fat": "0g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "6.37mg",
+    "Total Carbohydrate": "12.52g",
+    "Dietary Fiber": "0.28g",
+    "Sugars": "8.74g",
+    "Includes Added Sugars": "0g",
+    "Protein": "0.21g",
+    "Calcium": "0mg",
+    "Iron": "0mg",
+    "Potassium": "28.07mg",
+    "Vitamin A": "0µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0µg",
+    "Calories": "39",
+    "Serving Size": "1oz",
+    "Allergens": "None"
+  }
+}

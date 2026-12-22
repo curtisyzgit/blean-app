@@ -1,0 +1,50 @@
+{
+  "item": "recipe-10347",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=10347",
+  "collected_at": "2026-12-22T21:29:40.990Z",
+  "kind": "dish",
+  "name": "Maple Pecan Danish",
+  "badges": [
+    "Vegetarian",
+    "Contains Tree-Nuts",
+    "Contains Wheat",
+    "Contains Dairy",
+    "Contains Eggs"
+  ],
+  "published": {
+    "serving_size": "3.3oz",
+    "calories": 433,
+    "protein_g": 4.8,
+    "carbs_g": 40.76,
+    "fat_g": 27.57,
+    "allergens": [
+      "Tree-Nuts",
+      "Wheat",
+      "Dairy",
+      "Eggs"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "27.57g",
+    "Saturated Fat": "11.99g",
+    "Trans Fat": "0g",
+    "Cholesterol": "29.97mg",
+    "Sodium": "137.86mg",
+    "Total Carbohydrate": "40.76g",
+    "Dietary Fiber": "1.2g",
+    "Sugars": "13.18g",
+    "Includes Added Sugars": "13.18g",
+    "Protein": "4.8g",
+    "Calcium": "83.91mg",
+    "Iron": "0.12mg",
+    "Potassium": "83.91mg",
+    "Vitamin A": "0µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0µg",
+    "Calories": "433",
+    "Serving Size": "3.3oz",
+    "Allergens": "Tree-Nuts, Wheat, Dairy, Eggs"
+  }
+}

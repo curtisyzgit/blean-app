@@ -1,0 +1,56 @@
+{
+  "item": "recipe-10147",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=10147",
+  "collected_at": "2026-12-22T21:21:30.713Z",
+  "kind": "dish",
+  "name": "Chocoflan",
+  "badges": [
+    "Vegetarian",
+    "Contains Soy",
+    "Contains Gluten",
+    "Contains Tree-Nuts",
+    "Contains Wheat",
+    "Contains Sesame",
+    "Contains Dairy",
+    "Contains Eggs"
+  ],
+  "published": {
+    "serving_size": "4.63oz",
+    "calories": 537,
+    "protein_g": 9.74,
+    "carbs_g": 63.57,
+    "fat_g": 26.37,
+    "allergens": [
+      "Soy",
+      "Gluten",
+      "Tree-Nuts",
+      "Wheat",
+      "Sesame",
+      "Dairy",
+      "Eggs"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "26.37g",
+    "Saturated Fat": "5.3g",
+    "Trans Fat": "0.04g",
+    "Cholesterol": "126.82mg",
+    "Sodium": "426.33mg",
+    "Total Carbohydrate": "63.57g",
+    "Dietary Fiber": "1.13g",
+    "Sugars": "47.26g",
+    "Includes Added Sugars": "28.46g",
+    "Protein": "9.74g",
+    "Calcium": "145.86mg",
+    "Iron": "0.56mg",
+    "Potassium": "168.8mg",
+    "Vitamin A": "65.04µg",
+    "Vitamin B6": "0.07mg",
+    "Vitamin B12": "0.34µg",
+    "Vitamin C": "0.37mg",
+    "Vitamin D": "0.81µg",
+    "Calories": "537",
+    "Serving Size": "4.63oz",
+    "Allergens": "Soy, Gluten, Tree-Nuts, Wheat, Sesame, Dairy, Eggs"
+  }
+}

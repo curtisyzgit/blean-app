@@ -1,0 +1,53 @@
+{
+  "item": "recipe-4839",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=4839",
+  "collected_at": "2026-12-22T22:09:39.598Z",
+  "kind": "dish",
+  "name": "White Chocolate Chip Cookie w/ Cranberries",
+  "badges": [
+    "Vegetarian",
+    "Halal",
+    "Contains Dairy",
+    "Contains Gluten",
+    "Contains Eggs",
+    "Contains Wheat",
+    "Contains Soy"
+  ],
+  "published": {
+    "serving_size": "1.29oz",
+    "calories": 162,
+    "protein_g": 1.82,
+    "carbs_g": 22.45,
+    "fat_g": 7.39,
+    "allergens": [
+      "Dairy",
+      "Gluten",
+      "Eggs",
+      "Wheat",
+      "Soy"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "7.39g",
+    "Saturated Fat": "4.56g",
+    "Trans Fat": "0g",
+    "Cholesterol": "25.25mg",
+    "Sodium": "105.55mg",
+    "Total Carbohydrate": "22.45g",
+    "Dietary Fiber": "0.64g",
+    "Sugars": "14.34g",
+    "Includes Added Sugars": "9.71g",
+    "Protein": "1.82g",
+    "Calcium": "3.23mg",
+    "Iron": "0.49mg",
+    "Potassium": "4.92mg",
+    "Vitamin A": "50.93µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0.01µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0.06µg",
+    "Calories": "162",
+    "Serving Size": "1.29oz",
+    "Allergens": "Dairy, Gluten, Eggs, Wheat, Soy"
+  }
+}

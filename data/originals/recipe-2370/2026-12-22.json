@@ -1,0 +1,48 @@
+{
+  "item": "recipe-2370",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=2370",
+  "collected_at": "2026-12-22T21:19:27.048Z",
+  "kind": "dish",
+  "name": "Cheese Pizza",
+  "badges": [
+    "Vegetarian",
+    "Contains Dairy",
+    "Contains Gluten",
+    "Contains Wheat"
+  ],
+  "published": {
+    "serving_size": "3.24oz",
+    "calories": 271,
+    "protein_g": 7.91,
+    "carbs_g": 23.52,
+    "fat_g": 16.31,
+    "allergens": [
+      "Dairy",
+      "Gluten",
+      "Wheat"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "16.31g",
+    "Saturated Fat": "3.6g",
+    "Trans Fat": "0.06g",
+    "Cholesterol": "15.17mg",
+    "Sodium": "497.23mg",
+    "Total Carbohydrate": "23.52g",
+    "Dietary Fiber": "1.2g",
+    "Sugars": "0.29g",
+    "Includes Added Sugars": "0g",
+    "Protein": "7.91g",
+    "Calcium": "98.3mg",
+    "Iron": "1.65mg",
+    "Potassium": "19.76mg",
+    "Vitamin A": "6.4µg",
+    "Vitamin B6": "0.01mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "1.65mg",
+    "Vitamin D": "0.06µg",
+    "Calories": "271",
+    "Serving Size": "3.24oz",
+    "Allergens": "Dairy, Gluten, Wheat"
+  }
+}

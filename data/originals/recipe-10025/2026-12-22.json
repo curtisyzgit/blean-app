@@ -1,0 +1,49 @@
+{
+  "item": "recipe-10025",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=10025",
+  "collected_at": "2026-12-22T21:32:26.204Z",
+  "kind": "dish",
+  "name": "Prosciutto, Melon & Burrata",
+  "badges": [
+    "Contains Gluten",
+    "Contains Wheat",
+    "Contains Dairy",
+    "Contains Alcohol"
+  ],
+  "published": {
+    "serving_size": "12.53oz",
+    "calories": 398,
+    "protein_g": 19.92,
+    "carbs_g": 29.33,
+    "fat_g": 23.44,
+    "allergens": [
+      "Gluten",
+      "Wheat",
+      "Dairy",
+      "Alcohol"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "23.44g",
+    "Saturated Fat": "11.43g",
+    "Trans Fat": "0g",
+    "Cholesterol": "40.48mg",
+    "Sodium": "2978.93mg",
+    "Total Carbohydrate": "29.33g",
+    "Dietary Fiber": "2.45g",
+    "Sugars": "18.93g",
+    "Includes Added Sugars": "0g",
+    "Protein": "19.92g",
+    "Calcium": "35.9mg",
+    "Iron": "0.82mg",
+    "Potassium": "621.28mg",
+    "Vitamin A": "286.78µg",
+    "Vitamin B6": "0.21mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "63.28mg",
+    "Vitamin D": "0µg",
+    "Calories": "398",
+    "Serving Size": "12.53oz",
+    "Allergens": "Gluten, Wheat, Dairy, Alcohol"
+  }
+}

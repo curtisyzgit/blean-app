@@ -1,0 +1,26 @@
+{
+  "item": "recipe-242",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=242",
+  "collected_at": "2026-12-22T22:18:05.067Z",
+  "name": "Chocolate Silk Pie",
+  "ingredients": [
+    "9\" Pie Shell (NRICHED FLOUR (WHEAT FLOUR, NIACIN, REDUCED IRON, THIAMINE MONONITRATE, RIBOFLAVIN, FOLIC ACID), SHORTENING (INTERESTERIFIED SOYBEAN OIL, FULLY HYDROGENATED COTTONSEED OIL), WATER, CONTAINS 2% OR LESS: GRAPE JUICE CONCENTRATE, SALT, CITRUS FIBER, XANTHAN GUM CONTAINS: WHEAT Processed in a facility that processes products made with Peanuts, Tree nuts (WALNUTS, COCONUT), milk and soy.) (Soy,Gluten,Peanut,Tree-Nuts,Wheat,Dairy)",
+    "Heavy Whipping Cream (Heavy Cream (Milk), Contains less Than 0.5% Of : Carrageenan, Mono and Diglycerides, Polysorbate 80. Contains: Milk) (Dairy)",
+    "Chocolate Wafer Dark 65% (Contains:Tree Nuts|Soy May Contain:Tree Nuts | SoyIngredients: Cocoa liquor (cocoa mass) from Ecuador, sugar, cocoa butter, whole sugar cane (panela), emulsifier (soy lecithin), natural vanilla extract. This product may contain traces of nuts (almonds, halzenuts, pistachio, pecan nuts), peanut, gluten, sesame, milk and egg proteins) (Soy,Gluten,Peanut,Tree-Nuts,Sesame,Dairy,Eggs)",
+    "Egg Liquid (Eggs)",
+    "Whipped Topping Non-Dairy (WATER, HYDROGENATED PALM KERNEL OIL, HIGH FRUCTOSE CORN SYRUP, CORN SYRUP, SUGAR, CONTAINS LESS THAN 2% OF THE FOLLOWING: *SODIUM CASEINATE (A MILK DERIVATIVE), ARTIFICIAL FLAVOR, POLYSORBATE 60, SORBITAN MONOSTEARATE, SALT, SOY LECITHIN, MONO AND DIGLYCERIDES, CARRAGEENAN, COLORED WITH BETA CAROTENE. *NOT A SOURCE OF LACTOSE)",
+    "SP Granulated Sugar (Sugar)",
+    "Water",
+    "Gelatin Powder"
+  ],
+  "tagged_allergens": [
+    "Dairy",
+    "Eggs",
+    "Gluten",
+    "Peanut",
+    "Sesame",
+    "Soy",
+    "Tree-Nuts",
+    "Wheat"
+  ]
+}

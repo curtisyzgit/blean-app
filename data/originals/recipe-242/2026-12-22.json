@@ -1,0 +1,57 @@
+{
+  "item": "recipe-242",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=242",
+  "collected_at": "2026-12-22T22:18:05.067Z",
+  "kind": "dish",
+  "name": "Chocolate Silk Pie",
+  "badges": [
+    "Contains Tree-Nuts",
+    "Contains Dairy",
+    "Contains Gluten",
+    "Contains Eggs",
+    "Contains Wheat",
+    "Contains Soy",
+    "Contains Sesame",
+    "Contains Peanut"
+  ],
+  "published": {
+    "serving_size": "2.48oz",
+    "calories": 224,
+    "protein_g": 2.96,
+    "carbs_g": 21.26,
+    "fat_g": 17.35,
+    "allergens": [
+      "Tree-Nuts",
+      "Dairy",
+      "Gluten",
+      "Eggs",
+      "Wheat",
+      "Soy",
+      "Sesame",
+      "Peanut"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "17.35g",
+    "Saturated Fat": "10.4g",
+    "Trans Fat": "0g",
+    "Cholesterol": "63.7mg",
+    "Sodium": "149.95mg",
+    "Total Carbohydrate": "21.26g",
+    "Dietary Fiber": "1.06g",
+    "Sugars": "10.02g",
+    "Includes Added Sugars": "7.5g",
+    "Protein": "2.96g",
+    "Calcium": "23.19mg",
+    "Iron": "0.58mg",
+    "Potassium": "77.02mg",
+    "Vitamin A": "0µg",
+    "Vitamin B6": "0.04mg",
+    "Vitamin B12": "0.2µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0.25µg",
+    "Calories": "224",
+    "Serving Size": "2.48oz",
+    "Allergens": "Tree-Nuts, Dairy, Gluten, Eggs, Wheat, Soy, Sesame, Peanut"
+  }
+}

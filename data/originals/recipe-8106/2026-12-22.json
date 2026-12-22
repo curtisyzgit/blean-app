@@ -1,0 +1,44 @@
+{
+  "item": "recipe-8106",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=8106",
+  "collected_at": "2026-12-22T21:47:30.454Z",
+  "kind": "dish",
+  "name": "Four Cheese Blend",
+  "badges": [
+    "Vegetarian",
+    "Contains Dairy"
+  ],
+  "published": {
+    "serving_size": "1oz",
+    "calories": 114,
+    "protein_g": 5.64,
+    "carbs_g": 0,
+    "fat_g": 8.46,
+    "allergens": [
+      "Dairy"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "8.46g",
+    "Saturated Fat": "5.64g",
+    "Trans Fat": "0g",
+    "Cholesterol": "22.56mg",
+    "Sodium": "225.6mg",
+    "Total Carbohydrate": "0g",
+    "Dietary Fiber": "0g",
+    "Sugars": "0g",
+    "Includes Added Sugars": "0g",
+    "Protein": "5.64g",
+    "Calcium": "225.6mg",
+    "Iron": "0mg",
+    "Potassium": "56.4mg",
+    "Vitamin A": "0µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0µg",
+    "Calories": "114",
+    "Serving Size": "1oz",
+    "Allergens": "Dairy"
+  }
+}

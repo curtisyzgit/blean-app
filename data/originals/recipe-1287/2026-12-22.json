@@ -1,0 +1,55 @@
+{
+  "item": "recipe-1287",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=1287",
+  "collected_at": "2026-12-22T22:10:51.727Z",
+  "kind": "dish",
+  "name": "Tabasco Beef Burger",
+  "badges": [
+    "High-Carbon-Footprint",
+    "Halal",
+    "Contains Soy",
+    "Contains Gluten",
+    "Contains Wheat",
+    "Contains Sesame",
+    "Contains Dairy",
+    "Contains Eggs"
+  ],
+  "published": {
+    "serving_size": "10.59oz",
+    "calories": 695,
+    "protein_g": 38.86,
+    "carbs_g": 40.15,
+    "fat_g": 42.31,
+    "allergens": [
+      "Soy",
+      "Gluten",
+      "Wheat",
+      "Sesame",
+      "Dairy",
+      "Eggs"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "42.31g",
+    "Saturated Fat": "11.85g",
+    "Trans Fat": "0g",
+    "Cholesterol": "104.43mg",
+    "Sodium": "3328.59mg",
+    "Total Carbohydrate": "40.15g",
+    "Dietary Fiber": "3.15g",
+    "Sugars": "5.4g",
+    "Includes Added Sugars": "3.96g",
+    "Protein": "38.86g",
+    "Calcium": "91.83mg",
+    "Iron": "5.97mg",
+    "Potassium": "672.55mg",
+    "Vitamin A": "104.82µg",
+    "Vitamin B6": "0.51mg",
+    "Vitamin B12": "3.63µg",
+    "Vitamin C": "7.17mg",
+    "Vitamin D": "1.35µg",
+    "Calories": "695",
+    "Serving Size": "10.59oz",
+    "Allergens": "Soy, Gluten, Wheat, Sesame, Dairy, Eggs"
+  }
+}

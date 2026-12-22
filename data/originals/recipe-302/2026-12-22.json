@@ -1,0 +1,52 @@
+{
+  "item": "recipe-302",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=302",
+  "collected_at": "2026-12-22T22:14:59.436Z",
+  "kind": "dish",
+  "name": "Sugar Cookies",
+  "badges": [
+    "Vegetarian",
+    "Contains Gluten",
+    "Contains Wheat",
+    "Contains Dairy",
+    "Contains Eggs",
+    "Contains Alcohol"
+  ],
+  "published": {
+    "serving_size": "1.3oz",
+    "calories": 180,
+    "protein_g": 2.14,
+    "carbs_g": 18.98,
+    "fat_g": 10.65,
+    "allergens": [
+      "Gluten",
+      "Wheat",
+      "Dairy",
+      "Eggs",
+      "Alcohol"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "10.65g",
+    "Saturated Fat": "6.52g",
+    "Trans Fat": "0g",
+    "Cholesterol": "33.36mg",
+    "Sodium": "16.97mg",
+    "Total Carbohydrate": "18.98g",
+    "Dietary Fiber": "0.44g",
+    "Sugars": "7.78g",
+    "Includes Added Sugars": "7.67g",
+    "Protein": "2.14g",
+    "Calcium": "5.05mg",
+    "Iron": "0.7mg",
+    "Potassium": "11.43mg",
+    "Vitamin A": "89.64µg",
+    "Vitamin B6": "0.04mg",
+    "Vitamin B12": "0.03µg",
+    "Vitamin C": "0.01mg",
+    "Vitamin D": "0.02µg",
+    "Calories": "180",
+    "Serving Size": "1.3oz",
+    "Allergens": "Gluten, Wheat, Dairy, Eggs, Alcohol"
+  }
+}

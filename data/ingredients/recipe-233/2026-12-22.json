@@ -1,0 +1,28 @@
+{
+  "item": "recipe-233",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=233",
+  "collected_at": "2026-12-22T21:21:46.204Z",
+  "name": "Fudge Brownie",
+  "ingredients": [
+    "SP Granulated Sugar (Sugar)",
+    "Unsalted Butter 36/1# (Dairy)",
+    "Egg Liquid (Eggs)",
+    "All-purpose Flour (BLEACHED WHEAT FLOUR, MALTED BARLEY FLOUR, NIACIN, IRON, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID.) (Gluten,Wheat)",
+    "Cocoa Powder Republica del Cacao (cocoa)",
+    "Chocolate Wafer Dark 65% (Contains:Tree Nuts|Soy May Contain:Tree Nuts | SoyIngredients: Cocoa liquor (cocoa mass) from Ecuador, sugar, cocoa butter, whole sugar cane (panela), emulsifier (soy lecithin), natural vanilla extract. This product may contain traces of nuts (almonds, halzenuts, pistachio, pecan nuts), peanut, gluten, sesame, milk and egg proteins) (Soy,Gluten,Peanut,Tree-Nuts,Sesame,Dairy,Eggs)",
+    "Bourbon Vanilla Extract (Water, Ethyl Alcohol, Glycerin, Extractives of Vanilla) (Alcohol)",
+    "SP Sea Salt",
+    "Baking Powder (Corn Starch, Sodium Bicarbonate, Sodium Aluminum Sulfate, Monocalcium Phosphate.)"
+  ],
+  "tagged_allergens": [
+    "Alcohol",
+    "Dairy",
+    "Eggs",
+    "Gluten",
+    "Peanut",
+    "Sesame",
+    "Soy",
+    "Tree-Nuts",
+    "Wheat"
+  ]
+}

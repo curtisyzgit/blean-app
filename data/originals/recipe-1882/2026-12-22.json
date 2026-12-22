@@ -1,0 +1,47 @@
+{
+  "item": "recipe-1882",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=1882",
+  "collected_at": "2026-12-22T21:19:32.204Z",
+  "kind": "dish",
+  "name": "Garlic Chicken Pizza",
+  "badges": [
+    "Contains Dairy",
+    "Contains Gluten",
+    "Contains Wheat"
+  ],
+  "published": {
+    "serving_size": "3.94oz",
+    "calories": 299,
+    "protein_g": 11.05,
+    "carbs_g": 25.43,
+    "fat_g": 17.14,
+    "allergens": [
+      "Dairy",
+      "Gluten",
+      "Wheat"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "17.14g",
+    "Saturated Fat": "4.13g",
+    "Trans Fat": "0.06g",
+    "Cholesterol": "24.21mg",
+    "Sodium": "484.13mg",
+    "Total Carbohydrate": "25.43g",
+    "Dietary Fiber": "1.27g",
+    "Sugars": "0.78g",
+    "Includes Added Sugars": "0g",
+    "Protein": "11.05g",
+    "Calcium": "113.31mg",
+    "Iron": "1.69mg",
+    "Potassium": "49.3mg",
+    "Vitamin A": "4.56µg",
+    "Vitamin B6": "0.06mg",
+    "Vitamin B12": "0.04µg",
+    "Vitamin C": "1.33mg",
+    "Vitamin D": "0.19µg",
+    "Calories": "299",
+    "Serving Size": "3.94oz",
+    "Allergens": "Dairy, Gluten, Wheat"
+  }
+}

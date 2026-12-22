@@ -1,0 +1,43 @@
+{
+  "item": "recipe-8101",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=8101",
+  "collected_at": "2026-12-22T21:35:00.974Z",
+  "kind": "dish",
+  "name": "Bay Shrimp",
+  "badges": [
+    "Contains Crustacean-Shellfish"
+  ],
+  "published": {
+    "serving_size": "1oz",
+    "calories": 25,
+    "protein_g": 5.67,
+    "carbs_g": 0,
+    "fat_g": 0.14,
+    "allergens": [
+      "Crustacean-Shellfish"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "0.14g",
+    "Saturated Fat": "0.03g",
+    "Trans Fat": "0g",
+    "Cholesterol": "45.4mg",
+    "Sodium": "33.56mg",
+    "Total Carbohydrate": "0g",
+    "Dietary Fiber": "0g",
+    "Sugars": "0g",
+    "Includes Added Sugars": "0g",
+    "Protein": "5.67g",
+    "Calcium": "18.05mg",
+    "Iron": "0.15mg",
+    "Potassium": "74.45mg",
+    "Vitamin A": "0µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0µg",
+    "Calories": "25",
+    "Serving Size": "1oz",
+    "Allergens": "Crustacean-Shellfish"
+  }
+}

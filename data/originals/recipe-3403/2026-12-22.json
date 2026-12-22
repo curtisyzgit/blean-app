@@ -1,0 +1,50 @@
+{
+  "item": "recipe-3403",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=3403",
+  "collected_at": "2026-12-22T22:14:07.668Z",
+  "kind": "dish",
+  "name": "Guacamole Nachos",
+  "badges": [
+    "Vegetarian",
+    "Contains Soy",
+    "Contains Gluten",
+    "Contains Wheat",
+    "Contains Dairy"
+  ],
+  "published": {
+    "serving_size": "6.42oz",
+    "calories": 509,
+    "protein_g": 13.9,
+    "carbs_g": 60.74,
+    "fat_g": 23.68,
+    "allergens": [
+      "Soy",
+      "Gluten",
+      "Wheat",
+      "Dairy"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "23.68g",
+    "Saturated Fat": "4.07g",
+    "Trans Fat": "1g",
+    "Cholesterol": "3.8mg",
+    "Sodium": "1027.55mg",
+    "Total Carbohydrate": "60.74g",
+    "Dietary Fiber": "14.02g",
+    "Sugars": "0.93g",
+    "Includes Added Sugars": "0g",
+    "Protein": "13.9g",
+    "Calcium": "257.84mg",
+    "Iron": "4.06mg",
+    "Potassium": "706.95mg",
+    "Vitamin A": "15.53µg",
+    "Vitamin B6": "0.09mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "6.95mg",
+    "Vitamin D": "0µg",
+    "Calories": "509",
+    "Serving Size": "6.42oz",
+    "Allergens": "Soy, Gluten, Wheat, Dairy"
+  }
+}

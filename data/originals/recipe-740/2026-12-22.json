@@ -1,0 +1,49 @@
+{
+  "item": "recipe-740",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=740",
+  "collected_at": "2026-12-22T21:31:24.352Z",
+  "kind": "dish",
+  "name": "Bavarian Pretzel and Sausage Platter",
+  "badges": [
+    "Contains Gluten",
+    "Contains Wheat",
+    "Contains Dairy",
+    "Contains Alcohol"
+  ],
+  "published": {
+    "serving_size": "13.68oz",
+    "calories": 1565,
+    "protein_g": 29.5,
+    "carbs_g": 86.61,
+    "fat_g": 99.06,
+    "allergens": [
+      "Gluten",
+      "Wheat",
+      "Dairy",
+      "Alcohol"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "99.06g",
+    "Saturated Fat": "23.73g",
+    "Trans Fat": "0.23g",
+    "Cholesterol": "123.44mg",
+    "Sodium": "2629.23mg",
+    "Total Carbohydrate": "86.61g",
+    "Dietary Fiber": "2.79g",
+    "Sugars": "5.39g",
+    "Includes Added Sugars": "0.97g",
+    "Protein": "29.5g",
+    "Calcium": "169.81mg",
+    "Iron": "6.71mg",
+    "Potassium": "269.06mg",
+    "Vitamin A": "15.12µg",
+    "Vitamin B6": "0.08mg",
+    "Vitamin B12": "0.19µg",
+    "Vitamin C": "2.64mg",
+    "Vitamin D": "0.08µg",
+    "Calories": "1565",
+    "Serving Size": "13.68oz",
+    "Allergens": "Gluten, Wheat, Dairy, Alcohol"
+  }
+}

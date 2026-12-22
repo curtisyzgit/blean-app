@@ -1,0 +1,52 @@
+{
+  "item": "recipe-4906",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=4906",
+  "collected_at": "2026-12-22T22:17:08.345Z",
+  "kind": "dish",
+  "name": "Magic Bar",
+  "badges": [
+    "Vegetarian",
+    "Contains Tree-Nuts",
+    "Contains Dairy",
+    "Contains Gluten",
+    "Contains Wheat",
+    "Contains Soy"
+  ],
+  "published": {
+    "serving_size": "1.48oz",
+    "calories": 2656,
+    "protein_g": 2.72,
+    "carbs_g": 22.76,
+    "fat_g": 8.06,
+    "allergens": [
+      "Tree-Nuts",
+      "Dairy",
+      "Gluten",
+      "Wheat",
+      "Soy"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "8.06g",
+    "Saturated Fat": "4.49g",
+    "Trans Fat": "0g",
+    "Cholesterol": "14.16mg",
+    "Sodium": "64.54mg",
+    "Total Carbohydrate": "22.76g",
+    "Dietary Fiber": "1.4g",
+    "Sugars": "15.24g",
+    "Includes Added Sugars": "4.71g",
+    "Protein": "2.72g",
+    "Calcium": "48mg",
+    "Iron": "0.47mg",
+    "Potassium": "96.07mg",
+    "Vitamin A": "0.06µg",
+    "Vitamin B6": "0.02mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0.05mg",
+    "Vitamin D": "0µg",
+    "Calories": "2656",
+    "Serving Size": "1.48oz",
+    "Allergens": "Tree-Nuts, Dairy, Gluten, Wheat, Soy"
+  }
+}

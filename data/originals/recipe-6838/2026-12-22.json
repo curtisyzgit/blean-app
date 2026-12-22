@@ -1,0 +1,44 @@
+{
+  "item": "recipe-6838",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=6838",
+  "collected_at": "2026-12-22T21:38:06.617Z",
+  "kind": "dish",
+  "name": "Vanilla Soft Serve Ice Cream",
+  "badges": [
+    "Vegetarian",
+    "Contains Dairy"
+  ],
+  "published": {
+    "serving_size": "1oz",
+    "calories": 56,
+    "protein_g": 1.3,
+    "carbs_g": 8.1,
+    "fat_g": 1.95,
+    "allergens": [
+      "Dairy"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "1.95g",
+    "Saturated Fat": "1.3g",
+    "Trans Fat": "0g",
+    "Cholesterol": "8.1mg",
+    "Sodium": "35.66mg",
+    "Total Carbohydrate": "8.1g",
+    "Dietary Fiber": "0g",
+    "Sugars": "7.13g",
+    "Includes Added Sugars": "5.19g",
+    "Protein": "1.3g",
+    "Calcium": "42.14mg",
+    "Iron": "0.03mg",
+    "Potassium": "68.07mg",
+    "Vitamin A": "51.86µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0µg",
+    "Calories": "56",
+    "Serving Size": "1oz",
+    "Allergens": "Dairy"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "item": "recipe-8103",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=8103",
+  "collected_at": "2026-12-22T21:36:59.616Z",
+  "kind": "dish",
+  "name": "Banana Chips",
+  "badges": [
+    "Vegan",
+    "Low-Carbon-Footprint"
+  ],
+  "published": {
+    "serving_size": "1oz",
+    "calories": 99,
+    "protein_g": 1.1,
+    "carbs_g": 24.89,
+    "fat_g": 0.51,
+    "allergens": [
+      "None"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "0.51g",
+    "Saturated Fat": "0.2g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "0.85mg",
+    "Total Carbohydrate": "24.89g",
+    "Dietary Fiber": "2.79g",
+    "Sugars": "13.34g",
+    "Includes Added Sugars": "0g",
+    "Protein": "1.1g",
+    "Calcium": "6.2mg",
+    "Iron": "0.32mg",
+    "Potassium": "420.47mg",
+    "Vitamin A": "3.38µg",
+    "Vitamin B6": "0.12mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "1.97mg",
+    "Vitamin D": "0µg",
+    "Calories": "99",
+    "Serving Size": "1oz",
+    "Allergens": "None"
+  }
+}

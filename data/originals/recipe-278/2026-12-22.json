@@ -1,0 +1,54 @@
+{
+  "item": "recipe-278",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=278",
+  "collected_at": "2026-12-22T22:13:10.916Z",
+  "kind": "dish",
+  "name": "Cheesecake",
+  "badges": [
+    "Vegetarian",
+    "Contains Dairy",
+    "Contains Gluten",
+    "Contains Eggs",
+    "Contains Wheat",
+    "Contains Soy",
+    "Contains Alcohol"
+  ],
+  "published": {
+    "serving_size": "3.38oz",
+    "calories": 2988,
+    "protein_g": 5.64,
+    "carbs_g": 24.42,
+    "fat_g": 20.4,
+    "allergens": [
+      "Dairy",
+      "Gluten",
+      "Eggs",
+      "Wheat",
+      "Soy",
+      "Alcohol"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "20.4g",
+    "Saturated Fat": "13.11g",
+    "Trans Fat": "0g",
+    "Cholesterol": "114.18mg",
+    "Sodium": "233.57mg",
+    "Total Carbohydrate": "24.42g",
+    "Dietary Fiber": "0.67g",
+    "Sugars": "17.59g",
+    "Includes Added Sugars": "17.09g",
+    "Protein": "5.64g",
+    "Calcium": "23.5mg",
+    "Iron": "0.6mg",
+    "Potassium": "58.55mg",
+    "Vitamin A": "0µg",
+    "Vitamin B6": "0.01mg",
+    "Vitamin B12": "0.03µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0.35µg",
+    "Calories": "2988",
+    "Serving Size": "3.38oz",
+    "Allergens": "Dairy, Gluten, Eggs, Wheat, Soy, Alcohol"
+  }
+}

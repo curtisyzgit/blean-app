@@ -1,0 +1,50 @@
+{
+  "item": "recipe-686",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=686",
+  "collected_at": "2026-12-22T21:32:31.363Z",
+  "kind": "dish",
+  "name": "Peanut Butter & Strawberry Preserves Sandwich",
+  "badges": [
+    "Vegetarian",
+    "Contains Gluten",
+    "Contains Wheat",
+    "Contains Dairy",
+    "Contains Eggs"
+  ],
+  "published": {
+    "serving_size": "6oz",
+    "calories": 581,
+    "protein_g": 17.36,
+    "carbs_g": 63.14,
+    "fat_g": 35.14,
+    "allergens": [
+      "Gluten",
+      "Wheat",
+      "Dairy",
+      "Eggs"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "35.14g",
+    "Saturated Fat": "11.17g",
+    "Trans Fat": "0.05g",
+    "Cholesterol": "53.47mg",
+    "Sodium": "585.77mg",
+    "Total Carbohydrate": "63.14g",
+    "Dietary Fiber": "3.74g",
+    "Sugars": "32.76g",
+    "Includes Added Sugars": "26.33g",
+    "Protein": "17.36g",
+    "Calcium": "49.84mg",
+    "Iron": "2.35mg",
+    "Potassium": "373.12mg",
+    "Vitamin A": "4.4µg",
+    "Vitamin B6": "0.26mg",
+    "Vitamin B12": "0.05µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0.34µg",
+    "Calories": "581",
+    "Serving Size": "6oz",
+    "Allergens": "Gluten, Wheat, Dairy, Eggs"
+  }
+}

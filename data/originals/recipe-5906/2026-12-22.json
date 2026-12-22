@@ -1,0 +1,48 @@
+{
+  "item": "recipe-5906",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=5906",
+  "collected_at": "2026-12-22T21:24:21.106Z",
+  "kind": "dish",
+  "name": "Margherita",
+  "badges": [
+    "Vegetarian",
+    "Contains Gluten",
+    "Contains Wheat",
+    "Contains Dairy"
+  ],
+  "published": {
+    "serving_size": "12.05oz",
+    "calories": 806,
+    "protein_g": 36.64,
+    "carbs_g": 72.43,
+    "fat_g": 42.93,
+    "allergens": [
+      "Gluten",
+      "Wheat",
+      "Dairy"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "42.93g",
+    "Saturated Fat": "13.8g",
+    "Trans Fat": "0.1g",
+    "Cholesterol": "64.75mg",
+    "Sodium": "978.88mg",
+    "Total Carbohydrate": "72.43g",
+    "Dietary Fiber": "4.37g",
+    "Sugars": "3.18g",
+    "Includes Added Sugars": "0.58g",
+    "Protein": "36.64g",
+    "Calcium": "463.42mg",
+    "Iron": "5.94mg",
+    "Potassium": "255.13mg",
+    "Vitamin A": "59.97µg",
+    "Vitamin B6": "0.1mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "15.64mg",
+    "Vitamin D": "0.2µg",
+    "Calories": "806",
+    "Serving Size": "12.05oz",
+    "Allergens": "Gluten, Wheat, Dairy"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "item": "recipe-7649",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=7649",
+  "collected_at": "2026-12-22T21:41:00.005Z",
+  "kind": "dish",
+  "name": "Diced Black Forest Ham",
+  "badges": [],
+  "published": {
+    "serving_size": "3oz",
+    "calories": 105,
+    "protein_g": 13.41,
+    "carbs_g": 4.47,
+    "fat_g": 4.47,
+    "allergens": [
+      "None"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "4.47g",
+    "Saturated Fat": "1.49g",
+    "Trans Fat": "0g",
+    "Cholesterol": "37.24mg",
+    "Sodium": "968.17mg",
+    "Total Carbohydrate": "4.47g",
+    "Dietary Fiber": "0g",
+    "Sugars": "2.98g",
+    "Includes Added Sugars": "0g",
+    "Protein": "13.41g",
+    "Calcium": "0mg",
+    "Iron": "0mg",
+    "Potassium": "0mg",
+    "Vitamin A": "0µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0µg",
+    "Calories": "105",
+    "Serving Size": "3oz",
+    "Allergens": "None"
+  }
+}

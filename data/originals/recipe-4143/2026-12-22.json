@@ -1,0 +1,43 @@
+{
+  "item": "recipe-4143",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=4143",
+  "collected_at": "2026-12-22T21:45:26.649Z",
+  "kind": "dish",
+  "name": "Dill Salmon",
+  "badges": [
+    "Contains Fish"
+  ],
+  "published": {
+    "serving_size": "4.04oz",
+    "calories": 171,
+    "protein_g": 24.21,
+    "carbs_g": 0.43,
+    "fat_g": 8.03,
+    "allergens": [
+      "Fish"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "8.03g",
+    "Saturated Fat": "1.12g",
+    "Trans Fat": "0g",
+    "Cholesterol": "70.2mg",
+    "Sodium": "373.74mg",
+    "Total Carbohydrate": "0.43g",
+    "Dietary Fiber": "0.17g",
+    "Sugars": "0.03g",
+    "Includes Added Sugars": "0g",
+    "Protein": "24.21g",
+    "Calcium": "14.81mg",
+    "Iron": "0.76mg",
+    "Potassium": "416.35mg",
+    "Vitamin A": "73.23µg",
+    "Vitamin B6": "0.31mg",
+    "Vitamin B12": "8.58µg",
+    "Vitamin C": "2.25mg",
+    "Vitamin D": "0µg",
+    "Calories": "171",
+    "Serving Size": "4.04oz",
+    "Allergens": "Fish"
+  }
+}

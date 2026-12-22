@@ -1,0 +1,52 @@
+{
+  "item": "recipe-8573",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=8573",
+  "collected_at": "2026-12-22T21:31:14.000Z",
+  "kind": "dish",
+  "name": "Beef Chili Fondue Fries",
+  "badges": [
+    "High-Carbon-Footprint",
+    "Contains Soy",
+    "Contains Gluten",
+    "Contains Wheat",
+    "Contains Dairy",
+    "Contains Alcohol"
+  ],
+  "published": {
+    "serving_size": "16.1oz",
+    "calories": 919,
+    "protein_g": 23.23,
+    "carbs_g": 76.89,
+    "fat_g": 45.77,
+    "allergens": [
+      "Soy",
+      "Gluten",
+      "Wheat",
+      "Dairy",
+      "Alcohol"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "45.77g",
+    "Saturated Fat": "20.72g",
+    "Trans Fat": "0g",
+    "Cholesterol": "116.13mg",
+    "Sodium": "1275.86mg",
+    "Total Carbohydrate": "76.89g",
+    "Dietary Fiber": "7.76g",
+    "Sugars": "6.62g",
+    "Includes Added Sugars": "0.46g",
+    "Protein": "23.23g",
+    "Calcium": "98.93mg",
+    "Iron": "3.29mg",
+    "Potassium": "1167.4mg",
+    "Vitamin A": "49.46µg",
+    "Vitamin B6": "0.09mg",
+    "Vitamin B12": "0.41µg",
+    "Vitamin C": "4.88mg",
+    "Vitamin D": "0.05µg",
+    "Calories": "919",
+    "Serving Size": "16.1oz",
+    "Allergens": "Soy, Gluten, Wheat, Dairy, Alcohol"
+  }
+}

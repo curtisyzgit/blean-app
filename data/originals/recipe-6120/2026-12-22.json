@@ -1,0 +1,44 @@
+{
+  "item": "recipe-6120",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=6120",
+  "collected_at": "2026-12-22T22:16:01.309Z",
+  "kind": "dish",
+  "name": "Buttery Hash Browns",
+  "badges": [
+    "Vegetarian",
+    "Contains Dairy"
+  ],
+  "published": {
+    "serving_size": "3.16oz",
+    "calories": 84,
+    "protein_g": 1.62,
+    "carbs_g": 17.55,
+    "fat_g": 4.05,
+    "allergens": [
+      "Dairy"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "4.05g",
+    "Saturated Fat": "3.97g",
+    "Trans Fat": "0g",
+    "Cholesterol": "17mg",
+    "Sodium": "257.75mg",
+    "Total Carbohydrate": "17.55g",
+    "Dietary Fiber": "1.7g",
+    "Sugars": "0.82g",
+    "Includes Added Sugars": "0g",
+    "Protein": "1.62g",
+    "Calcium": "6.83mg",
+    "Iron": "0.47mg",
+    "Potassium": "389.12mg",
+    "Vitamin A": "0.08µg",
+    "Vitamin B6": "0.23mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "4.44mg",
+    "Vitamin D": "0µg",
+    "Calories": "84",
+    "Serving Size": "3.16oz",
+    "Allergens": "Dairy"
+  }
+}

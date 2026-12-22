@@ -1,0 +1,44 @@
+{
+  "item": "recipe-8096",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=8096",
+  "collected_at": "2026-12-22T21:43:41.870Z",
+  "kind": "dish",
+  "name": "Toasted Coconut",
+  "badges": [
+    "Vegan",
+    "Low-Carbon-Footprint"
+  ],
+  "published": {
+    "serving_size": "0.13oz",
+    "calories": 18,
+    "protein_g": 0,
+    "carbs_g": 1.92,
+    "fat_g": 0.84,
+    "allergens": [
+      "None"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "0.84g",
+    "Saturated Fat": "0.84g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "4.8mg",
+    "Total Carbohydrate": "1.92g",
+    "Dietary Fiber": "0.48g",
+    "Sugars": "1.2g",
+    "Includes Added Sugars": "0.96g",
+    "Protein": "0g",
+    "Calcium": "0.24mg",
+    "Iron": "0mg",
+    "Potassium": "14.4mg",
+    "Vitamin A": "0µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0µg",
+    "Calories": "18",
+    "Serving Size": "0.13oz",
+    "Allergens": "None"
+  }
+}

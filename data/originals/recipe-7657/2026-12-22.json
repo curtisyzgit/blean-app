@@ -1,0 +1,44 @@
+{
+  "item": "recipe-7657",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=7657",
+  "collected_at": "2026-12-22T21:48:16.868Z",
+  "kind": "dish",
+  "name": "Sliced Provolone Cheese",
+  "badges": [
+    "Vegetarian",
+    "Contains Dairy"
+  ],
+  "published": {
+    "serving_size": "2oz",
+    "calories": 199,
+    "protein_g": 14.72,
+    "carbs_g": 1.13,
+    "fat_g": 15.28,
+    "allergens": [
+      "Dairy"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "15.28g",
+    "Saturated Fat": "9.62g",
+    "Trans Fat": "0g",
+    "Cholesterol": "39.62mg",
+    "Sodium": "498.08mg",
+    "Total Carbohydrate": "1.13g",
+    "Dietary Fiber": "0g",
+    "Sugars": "0.57g",
+    "Includes Added Sugars": "0g",
+    "Protein": "14.72g",
+    "Calcium": "427.9mg",
+    "Iron": "0.29mg",
+    "Potassium": "79.24mg",
+    "Vitamin A": "0µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0µg",
+    "Calories": "199",
+    "Serving Size": "2oz",
+    "Allergens": "Dairy"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "item": "recipe-2567",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=2567",
+  "collected_at": "2026-12-22T21:33:43.607Z",
+  "kind": "dish",
+  "name": "Cucumber Dill & Salmon Salad",
+  "badges": [
+    "Contains Fish",
+    "Contains Alcohol"
+  ],
+  "published": {
+    "serving_size": "16oz",
+    "calories": 645,
+    "protein_g": 29.3,
+    "carbs_g": 15.01,
+    "fat_g": 53.6,
+    "allergens": [
+      "Fish",
+      "Alcohol"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "53.6g",
+    "Saturated Fat": "6.62g",
+    "Trans Fat": "0.14g",
+    "Cholesterol": "70.75mg",
+    "Sodium": "1300.91mg",
+    "Total Carbohydrate": "15.01g",
+    "Dietary Fiber": "3.72g",
+    "Sugars": "6.26g",
+    "Includes Added Sugars": "1.81g",
+    "Protein": "29.3g",
+    "Calcium": "102.67mg",
+    "Iron": "2.13mg",
+    "Potassium": "1053.39mg",
+    "Vitamin A": "247.43µg",
+    "Vitamin B6": "1.04mg",
+    "Vitamin B12": "4.17µg",
+    "Vitamin C": "31.7mg",
+    "Vitamin D": "14.15µg",
+    "Calories": "645",
+    "Serving Size": "16oz",
+    "Allergens": "Fish, Alcohol"
+  }
+}

@@ -1,0 +1,211 @@
+{
+  "name": "Panda Express",
+  "area": "ackerman",
+  "meals": [
+    "lunch",
+    "dinner"
+  ],
+  "acceptsMealSwipes": false,
+  "mealSwipeSource": {
+    "source_url": "https://housing.ucla.edu/meal-swipe-exchange",
+    "checked_on": "2026-12-22",
+    "says": "Listed as not accepting the meal swipe exchange."
+  },
+  "note": "Blean doesn't have Panda's ingredients, so dislikes are matched by dish name only. Panda says any dish may contain any major allergen.",
+  "closed": [
+    {
+      "from": "2026-12-22",
+      "to": "2026-12-28",
+      "source_url": "https://www.asucla.ucla.edu/hours",
+      "checked_on": "2026-12-22"
+    }
+  ],
+  "items": [
+    {
+      "item": "panda-express-chow-mein",
+      "station": "Base",
+      "category": "side",
+      "base": true
+    },
+    {
+      "item": "panda-express-chow-fun",
+      "station": "Base",
+      "category": "side",
+      "base": true,
+      "regional": true
+    },
+    {
+      "item": "panda-express-fried-rice",
+      "station": "Base",
+      "category": "side",
+      "base": true
+    },
+    {
+      "item": "panda-express-white-steamed-rice",
+      "station": "Base",
+      "category": "side",
+      "base": true
+    },
+    {
+      "item": "panda-express-quinoa-fried-rice",
+      "station": "Base",
+      "category": "side",
+      "base": true,
+      "regional": true
+    },
+    {
+      "item": "panda-express-super-greens",
+      "station": "Base",
+      "category": "side",
+      "base": true
+    },
+    {
+      "item": "panda-express-eggplant-tofu",
+      "station": "Vegetables",
+      "category": "main",
+      "regional": true
+    },
+    {
+      "item": "panda-express-super-greens-entree",
+      "station": "Vegetables",
+      "category": "side",
+      "planned": false
+    },
+    {
+      "item": "panda-express-black-pepper-chicken",
+      "station": "Chicken",
+      "category": "main",
+      "regional": true
+    },
+    {
+      "item": "panda-express-kung-pao-chicken",
+      "station": "Chicken",
+      "category": "main"
+    },
+    {
+      "item": "panda-express-grilled-teriyaki-chicken",
+      "station": "Chicken",
+      "category": "main"
+    },
+    {
+      "item": "panda-express-mushroom-chicken",
+      "station": "Chicken",
+      "category": "main"
+    },
+    {
+      "item": "panda-express-the-original-orange-chicken",
+      "station": "Chicken",
+      "category": "main"
+    },
+    {
+      "item": "panda-express-honey-sesame-chicken-breast",
+      "station": "Chicken Breast",
+      "category": "main"
+    },
+    {
+      "item": "panda-express-string-bean-chicken-breast",
+      "station": "Chicken Breast",
+      "category": "main"
+    },
+    {
+      "item": "panda-express-sweetfire-chicken-breast",
+      "station": "Chicken Breast",
+      "category": "main",
+      "regional": true
+    },
+    {
+      "item": "panda-express-beijing-beef",
+      "station": "Beef",
+      "category": "main"
+    },
+    {
+      "item": "panda-express-broccoli-beef",
+      "station": "Beef",
+      "category": "main"
+    },
+    {
+      "item": "panda-express-black-pepper-sirloin-steak",
+      "station": "Beef",
+      "category": "main"
+    },
+    {
+      "item": "panda-express-honey-walnut-shrimp",
+      "station": "Seafood",
+      "category": "main"
+    },
+    {
+      "item": "panda-express-chicken-egg-roll",
+      "station": "Appetizers",
+      "category": "side"
+    },
+    {
+      "item": "panda-express-chicken-potsticker",
+      "station": "Appetizers",
+      "category": "side",
+      "regional": true
+    },
+    {
+      "item": "panda-express-cream-cheese-rangoon",
+      "station": "Appetizers",
+      "category": "side"
+    },
+    {
+      "item": "panda-express-vegetable-spring-roll",
+      "station": "Appetizers",
+      "category": "side"
+    },
+    {
+      "item": "panda-express-hot-sour-soup-cup",
+      "station": "Soup",
+      "category": "soup",
+      "regional": true
+    },
+    {
+      "item": "panda-express-hot-sour-soup-bowl",
+      "station": "Soup",
+      "category": "soup",
+      "regional": true
+    },
+    {
+      "item": "panda-express-teriyaki-sauce",
+      "station": "Sauces & More",
+      "category": "dressing"
+    },
+    {
+      "item": "panda-express-sweet-sour-sauce",
+      "station": "Sauces & More",
+      "category": "dressing"
+    },
+    {
+      "item": "panda-express-chili-sauce",
+      "station": "Sauces & More",
+      "category": "dressing"
+    },
+    {
+      "item": "panda-express-soy-sauce",
+      "station": "Sauces & More",
+      "category": "dressing"
+    },
+    {
+      "item": "panda-express-potsticker-sauce",
+      "station": "Sauces & More",
+      "category": "dressing",
+      "regional": true
+    },
+    {
+      "item": "panda-express-hot-mustard",
+      "station": "Sauces & More",
+      "category": "dressing"
+    },
+    {
+      "item": "panda-express-fortune-cookies",
+      "station": "Sauces & More",
+      "category": "dessert"
+    },
+    {
+      "item": "panda-express-tree-top-apple-crisps",
+      "station": "Sauces & More",
+      "category": "snack"
+    }
+  ]
+}

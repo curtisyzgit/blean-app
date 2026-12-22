@@ -1,0 +1,44 @@
+{
+  "item": "recipe-469",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=469",
+  "collected_at": "2026-12-22T21:27:26.816Z",
+  "kind": "dish",
+  "name": "Brewed Coffee",
+  "badges": [
+    "Vegan",
+    "Low-Carbon-Footprint"
+  ],
+  "published": {
+    "serving_size": "17.38oz",
+    "calories": 70,
+    "protein_g": 2.36,
+    "carbs_g": 14.73,
+    "fat_g": 0.1,
+    "allergens": [
+      "None"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "0.1g",
+    "Saturated Fat": "0.05g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "26.16mg",
+    "Total Carbohydrate": "14.73g",
+    "Dietary Fiber": "0g",
+    "Sugars": "0g",
+    "Includes Added Sugars": "0g",
+    "Protein": "2.36g",
+    "Calcium": "41.77mg",
+    "Iron": "0.89mg",
+    "Potassium": "691.31mg",
+    "Vitamin A": "0µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0µg",
+    "Calories": "70",
+    "Serving Size": "17.38oz",
+    "Allergens": "None"
+  }
+}

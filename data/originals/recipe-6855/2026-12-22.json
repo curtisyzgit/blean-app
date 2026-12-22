@@ -1,0 +1,44 @@
+{
+  "item": "recipe-6855",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=6855",
+  "collected_at": "2026-12-22T22:09:08.743Z",
+  "kind": "dish",
+  "name": "Corn & Lima Bean Succotash",
+  "badges": [
+    "Vegan",
+    "Low-Carbon-Footprint"
+  ],
+  "published": {
+    "serving_size": "2.09oz",
+    "calories": 63,
+    "protein_g": 2.21,
+    "carbs_g": 10.24,
+    "fat_g": 1.41,
+    "allergens": [
+      "None"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "1.41g",
+    "Saturated Fat": "0.21g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "73.78mg",
+    "Total Carbohydrate": "10.24g",
+    "Dietary Fiber": "2.19g",
+    "Sugars": "3.58g",
+    "Includes Added Sugars": "0g",
+    "Protein": "2.21g",
+    "Calcium": "14.71mg",
+    "Iron": "0.92mg",
+    "Potassium": "153.76mg",
+    "Vitamin A": "12.14µg",
+    "Vitamin B6": "0.05mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "11.17mg",
+    "Vitamin D": "0µg",
+    "Calories": "63",
+    "Serving Size": "2.09oz",
+    "Allergens": "None"
+  }
+}

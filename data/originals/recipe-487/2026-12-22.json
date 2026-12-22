@@ -1,0 +1,47 @@
+{
+  "item": "recipe-487",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=487",
+  "collected_at": "2026-12-22T21:29:51.311Z",
+  "kind": "dish",
+  "name": "Apple Turnover",
+  "badges": [
+    "Vegetarian",
+    "Halal",
+    "Contains Gluten",
+    "Contains Wheat"
+  ],
+  "published": {
+    "serving_size": "4oz",
+    "calories": 342,
+    "protein_g": 5.01,
+    "carbs_g": 35.09,
+    "fat_g": 21.05,
+    "allergens": [
+      "Gluten",
+      "Wheat"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "21.05g",
+    "Saturated Fat": "10.03g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "270.72mg",
+    "Total Carbohydrate": "35.09g",
+    "Dietary Fiber": "1g",
+    "Sugars": "11.02g",
+    "Includes Added Sugars": "7.01g",
+    "Protein": "5.01g",
+    "Calcium": "10.03mg",
+    "Iron": "1.61mg",
+    "Potassium": "70.19mg",
+    "Vitamin A": "0µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0µg",
+    "Calories": "342",
+    "Serving Size": "4oz",
+    "Allergens": "Gluten, Wheat"
+  }
+}

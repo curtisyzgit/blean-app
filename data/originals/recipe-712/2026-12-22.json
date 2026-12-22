@@ -1,0 +1,45 @@
+{
+  "item": "recipe-712",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=712",
+  "collected_at": "2026-12-22T21:46:33.708Z",
+  "kind": "dish",
+  "name": "Balsamic Dressing",
+  "badges": [
+    "Vegan",
+    "Low-Carbon-Footprint",
+    "Contains Alcohol"
+  ],
+  "published": {
+    "serving_size": "1.94oz",
+    "calories": 145,
+    "protein_g": 0.02,
+    "carbs_g": 1.37,
+    "fat_g": 15.95,
+    "allergens": [
+      "Alcohol"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "15.95g",
+    "Saturated Fat": "1.14g",
+    "Trans Fat": "0.07g",
+    "Cholesterol": "0mg",
+    "Sodium": "61.81mg",
+    "Total Carbohydrate": "1.37g",
+    "Dietary Fiber": "0.04g",
+    "Sugars": "1.27g",
+    "Includes Added Sugars": "0g",
+    "Protein": "0.02g",
+    "Calcium": "0.54mg",
+    "Iron": "0.02mg",
+    "Potassium": "3.04mg",
+    "Vitamin A": "0.02µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0.05mg",
+    "Vitamin D": "0µg",
+    "Calories": "145",
+    "Serving Size": "1.94oz",
+    "Allergens": "Alcohol"
+  }
+}

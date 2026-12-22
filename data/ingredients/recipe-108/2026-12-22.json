@@ -1,0 +1,32 @@
+{
+  "item": "recipe-108",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=108",
+  "collected_at": "2026-12-22T22:14:49.118Z",
+  "name": "Boston Clam Chowder",
+  "ingredients": [
+    "Clam Broth: [ Water, Clam Base (COOKED CLAMS WITH CLAM JUICE AND CLAM EXTRACT, SALT, BUTTER OIL, HYDROLYZED CORN PROTEIN, MALTODEXTRIN, YEAST EXTRACT, SUGAR, ONION POWDER, DEHYDRATED POTATO FLAKES, NATURAL FLAVOR [WITH TORULA YEAST, GUM ARABIC, CITRIC ACID]. CONTAINS: MILK.) (Dairy) ]",
+    "Clams Chopped Ocean (Clams, Clam Juice, Sugar, Salt, Sodium Tripolyphosphate (to Retain Natural Juices), Calcium Disodium EDTA (to Preserve Color).)",
+    "Potato Diced 1/2\"",
+    "Heavy Whipping Cream (Heavy Cream (Milk), Contains less Than 0.5% Of : Carrageenan, Mono and Diglycerides, Polysorbate 80. Contains: Milk) (Dairy)",
+    "White Sauce Bechamel Mix (WHEAT flour 41%, maltodextrin, modified starch, skimmed MILK powder 10%, iodized salt (salt, potassium iodide), WHEY powder, potato starch, yeast extract, dehydrated onions, rapeseed oil, thickener (guar gum), white wine extract, flavours. May contain traces of celery, mustard, crustaceans, eggs, fish, soybeans.) (Fish,Soy,Crustacean-Shellfish,Gluten,Wheat,Dairy,Eggs,Alcohol)",
+    "Yellow Onion Diced 3/8\"",
+    "Celery Diced",
+    "Unsalted Butter 55# (Dairy)",
+    "Bacon Italian Pancetta (Pork Belly, Salt, Sugar, Spices, Sodium Erythobate, Sodium Nitrite, Garlic)",
+    "Ground SP White Pepper",
+    "SP Kosher Salt",
+    "SP Dried Oregano Leaf (Oregano)",
+    "SP Bay Leaf Dry Whole",
+    "SP Thyme Whole Leaf Dried"
+  ],
+  "tagged_allergens": [
+    "Alcohol",
+    "Crustacean-Shellfish",
+    "Dairy",
+    "Eggs",
+    "Fish",
+    "Gluten",
+    "Soy",
+    "Wheat"
+  ]
+}

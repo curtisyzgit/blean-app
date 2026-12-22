@@ -1,0 +1,48 @@
+{
+  "item": "recipe-5896",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=5896",
+  "collected_at": "2026-12-22T21:24:10.770Z",
+  "kind": "dish",
+  "name": "Formaggi",
+  "badges": [
+    "Vegetarian",
+    "Contains Gluten",
+    "Contains Wheat",
+    "Contains Dairy"
+  ],
+  "published": {
+    "serving_size": "10.75oz",
+    "calories": 800,
+    "protein_g": 36.44,
+    "carbs_g": 70.96,
+    "fat_g": 42.87,
+    "allergens": [
+      "Gluten",
+      "Wheat",
+      "Dairy"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "42.87g",
+    "Saturated Fat": "13.8g",
+    "Trans Fat": "0.12g",
+    "Cholesterol": "64.78mg",
+    "Sodium": "977.45mg",
+    "Total Carbohydrate": "70.96g",
+    "Dietary Fiber": "3.96g",
+    "Sugars": "2.1g",
+    "Includes Added Sugars": "0.58g",
+    "Protein": "36.44g",
+    "Calcium": "469.21mg",
+    "Iron": "6.03mg",
+    "Potassium": "170.88mg",
+    "Vitamin A": "56.8µg",
+    "Vitamin B6": "0.09mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "10.82mg",
+    "Vitamin D": "0.21µg",
+    "Calories": "800",
+    "Serving Size": "10.75oz",
+    "Allergens": "Gluten, Wheat, Dairy"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "item": "recipe-825",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=825",
+  "collected_at": "2026-12-22T21:46:49.158Z",
+  "kind": "dish",
+  "name": "Pizza Dough",
+  "badges": [
+    "Vegan",
+    "Low-Carbon-Footprint",
+    "Halal",
+    "Contains Gluten",
+    "Contains Wheat"
+  ],
+  "published": {
+    "serving_size": "5oz",
+    "calories": 323,
+    "protein_g": 11.87,
+    "carbs_g": 64.51,
+    "fat_g": 0.61,
+    "allergens": [
+      "Gluten",
+      "Wheat"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "0.61g",
+    "Saturated Fat": "0.04g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "316.41mg",
+    "Total Carbohydrate": "64.51g",
+    "Dietary Fiber": "3.04g",
+    "Sugars": "0.58g",
+    "Includes Added Sugars": "0.58g",
+    "Protein": "11.87g",
+    "Calcium": "1.59mg",
+    "Iron": "4.36mg",
+    "Potassium": "0mg",
+    "Vitamin A": "0µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0µg",
+    "Calories": "323",
+    "Serving Size": "5oz",
+    "Allergens": "Gluten, Wheat"
+  }
+}

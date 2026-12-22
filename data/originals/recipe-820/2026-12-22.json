@@ -1,0 +1,48 @@
+{
+  "item": "recipe-820",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=820",
+  "collected_at": "2026-12-22T21:48:06.554Z",
+  "kind": "dish",
+  "name": "White Sourdough Bread",
+  "badges": [
+    "Vegan",
+    "Low-Carbon-Footprint",
+    "Halal",
+    "Contains Gluten",
+    "Contains Wheat"
+  ],
+  "published": {
+    "serving_size": "2.07oz",
+    "calories": 124,
+    "protein_g": 4.61,
+    "carbs_g": 24.92,
+    "fat_g": 0.09,
+    "allergens": [
+      "Gluten",
+      "Wheat"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "0.09g",
+    "Saturated Fat": "0g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "369.1mg",
+    "Total Carbohydrate": "24.92g",
+    "Dietary Fiber": "1.49g",
+    "Sugars": "0g",
+    "Includes Added Sugars": "0g",
+    "Protein": "4.61g",
+    "Calcium": "0.71mg",
+    "Iron": "1.56mg",
+    "Potassium": "17.86mg",
+    "Vitamin A": "0µg",
+    "Vitamin B6": "0.02mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0µg",
+    "Calories": "124",
+    "Serving Size": "2.07oz",
+    "Allergens": "Gluten, Wheat"
+  }
+}

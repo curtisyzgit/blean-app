@@ -1,0 +1,167 @@
+{
+  "item": "recipe-3897",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=3897",
+  "collected_at": "2026-12-22T21:27:06.184Z",
+  "kind": "build-your-own",
+  "name": "Craft Your Own Breakfast Sandwich",
+  "badges": [],
+  "options": [
+    {
+      "name": "Plain Bagel",
+      "item": "recipe-6677",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6677"
+    },
+    {
+      "name": "Onion Bagel",
+      "item": "recipe-6787",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6787"
+    },
+    {
+      "name": "Whole Wheat Bagel",
+      "item": "recipe-6791",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6791"
+    },
+    {
+      "name": "Everything Bagels",
+      "item": "recipe-6472",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6472"
+    },
+    {
+      "name": "Cinnamon Raisin Bagel",
+      "item": "recipe-6981",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6981"
+    },
+    {
+      "name": "Cream Cheese",
+      "item": "recipe-6582",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6582"
+    },
+    {
+      "name": "Cheese Whipped Creamy Spread",
+      "item": "recipe-6514",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6514"
+    },
+    {
+      "name": "Herb Cream Cheese",
+      "item": "recipe-3829",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=3829"
+    },
+    {
+      "name": "Avocado Cream Cheese",
+      "item": "recipe-1393",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=1393"
+    },
+    {
+      "name": "Sun-dried Tomato Cream Cheese",
+      "item": "recipe-1390",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=1390"
+    },
+    {
+      "name": "Chocolate Chip Cream Cheese",
+      "item": "recipe-3900",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=3900"
+    },
+    {
+      "name": "Sliced Cheddar Cheese",
+      "item": "recipe-7366",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7366"
+    },
+    {
+      "name": "Sharp Cheddar-style",
+      "item": "recipe-7379",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7379"
+    },
+    {
+      "name": "Bacon 13-17 Ct",
+      "item": "recipe-7381",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7381"
+    },
+    {
+      "name": "Smoked Steelhead Salmon Trout",
+      "item": "recipe-7380",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7380"
+    },
+    {
+      "name": "Avocado Pulp",
+      "item": "recipe-1737",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=1737"
+    },
+    {
+      "name": "Fried Eggs",
+      "item": "recipe-1431",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=1431"
+    },
+    {
+      "name": "Egg Salad",
+      "item": "recipe-685",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=685"
+    },
+    {
+      "name": "Just Egg™ (made From Plants)",
+      "item": "recipe-508",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=508"
+    },
+    {
+      "name": "Black Forest Ham",
+      "item": "recipe-138",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=138"
+    },
+    {
+      "name": "Turkey",
+      "item": "recipe-196",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=196"
+    },
+    {
+      "name": "Arugula",
+      "item": "recipe-6199",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6199"
+    },
+    {
+      "name": "Baby Spinach",
+      "item": "recipe-7382",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7382"
+    },
+    {
+      "name": "Cucumber",
+      "item": "recipe-1667",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=1667"
+    },
+    {
+      "name": "Sliced Red Onion",
+      "item": "recipe-2558",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=2558"
+    },
+    {
+      "name": "Tri-color Bell Pepper Sliced",
+      "item": "recipe-5617",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=5617"
+    },
+    {
+      "name": "Sliced Tomatoes",
+      "item": "recipe-395",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=395"
+    },
+    {
+      "name": "Capers",
+      "item": "recipe-7126",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7126"
+    },
+    {
+      "name": "Jalapenos",
+      "item": "recipe-8049",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=8049"
+    },
+    {
+      "name": "Sliced Black Olives",
+      "item": "recipe-1670",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=1670"
+    },
+    {
+      "name": "Sliced Pickles",
+      "item": "recipe-7385",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7385"
+    }
+  ],
+  "published": null,
+  "as_printed": null
+}

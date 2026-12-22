@@ -1,0 +1,48 @@
+{
+  "item": "recipe-5907",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=5907",
+  "collected_at": "2026-12-22T21:24:05.618Z",
+  "kind": "dish",
+  "name": "Pepperoni",
+  "badges": [
+    "High-Carbon-Footprint",
+    "Contains Gluten",
+    "Contains Wheat",
+    "Contains Dairy"
+  ],
+  "published": {
+    "serving_size": "12oz",
+    "calories": 1011,
+    "protein_g": 43.8,
+    "carbs_g": 70.77,
+    "fat_g": 61.05,
+    "allergens": [
+      "Gluten",
+      "Wheat",
+      "Dairy"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "61.05g",
+    "Saturated Fat": "22.92g",
+    "Trans Fat": "0.1g",
+    "Cholesterol": "117.91mg",
+    "Sodium": "1690.67mg",
+    "Total Carbohydrate": "70.77g",
+    "Dietary Fiber": "3.84g",
+    "Sugars": "2.07g",
+    "Includes Added Sugars": "0.58g",
+    "Protein": "43.8g",
+    "Calcium": "456.62mg",
+    "Iron": "6.39mg",
+    "Potassium": "575.11mg",
+    "Vitamin A": "38.09µg",
+    "Vitamin B6": "0.07mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "9.52mg",
+    "Vitamin D": "0.2µg",
+    "Calories": "1011",
+    "Serving Size": "12oz",
+    "Allergens": "Gluten, Wheat, Dairy"
+  }
+}

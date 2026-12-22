@@ -1,0 +1,21 @@
+{
+  "item": "recipe-1011",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=1011",
+  "collected_at": "2026-12-22T21:33:12.694Z",
+  "name": "Ham & Swiss Croissant Sandwich",
+  "ingredients": [
+    "Croissant: [ High-Gluten Bread Flour (WHEAT FLOUR, MALTED BARLEY FLOUR, NIACIN, IRON, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID.) (Gluten, Wheat), Milk Whole GAL (Dairy), SP Granulated Sugar (Sugar), Unsalted Butter 36/1# (Pasteurized Cream, Natural Flavoring) (Dairy), Butter Sheets (Dairy), SP Sea Salt (Sodium Chloride), Yeast Gold SAF ]",
+    "Black Forest Ham: [ Black Forest Ham ]",
+    "Swiss Cheese Sliced 0.75 oz (Pasteurized part-skim milk, cheese culture, salt and enzymes Contains: Milk) (Dairy)",
+    "1/8\" Shredded Iceberg Lettuce",
+    "Tomato 5x6",
+    "Mayonnaise (Soybean Oil, Distilled Vinegar, Egg Yolk, High Fructose Corn Syrup, Contains Less Than 2% Of Salt, Water, Mustard Seed, Calcium Disodium Edta (To Protect Flavor)) (Soy,Eggs)"
+  ],
+  "tagged_allergens": [
+    "Dairy",
+    "Eggs",
+    "Gluten",
+    "Soy",
+    "Wheat"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "item": "recipe-4152",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=4152",
+  "collected_at": "2026-12-22T21:45:52.453Z",
+  "kind": "dish",
+  "name": "Farro",
+  "badges": [
+    "Vegan",
+    "Low-Carbon-Footprint",
+    "Contains Gluten",
+    "Contains Wheat"
+  ],
+  "published": {
+    "serving_size": "1.87oz",
+    "calories": 300,
+    "protein_g": 13.07,
+    "carbs_g": 59.8,
+    "fat_g": 1.86,
+    "allergens": [
+      "Gluten",
+      "Wheat"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "1.86g",
+    "Saturated Fat": "0g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "50.32mg",
+    "Total Carbohydrate": "59.8g",
+    "Dietary Fiber": "5.61g",
+    "Sugars": "0.01g",
+    "Includes Added Sugars": "0g",
+    "Protein": "13.07g",
+    "Calcium": "20.76mg",
+    "Iron": "3.75mg",
+    "Potassium": "445.59mg",
+    "Vitamin A": "0.12µg",
+    "Vitamin B6": "0.02mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0.34mg",
+    "Vitamin D": "0µg",
+    "Calories": "300",
+    "Serving Size": "1.87oz",
+    "Allergens": "Gluten, Wheat"
+  }
+}

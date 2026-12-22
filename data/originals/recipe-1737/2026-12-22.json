@@ -1,0 +1,44 @@
+{
+  "item": "recipe-1737",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=1737",
+  "collected_at": "2026-12-22T21:42:27.661Z",
+  "kind": "dish",
+  "name": "Avocado Pulp",
+  "badges": [
+    "Vegan",
+    "Low-Carbon-Footprint"
+  ],
+  "published": {
+    "serving_size": "1oz",
+    "calories": 91,
+    "protein_g": 1.13,
+    "carbs_g": 4.81,
+    "fat_g": 8.27,
+    "allergens": [
+      "None"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "8.27g",
+    "Saturated Fat": "1.2g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "3.95mg",
+    "Total Carbohydrate": "4.81g",
+    "Dietary Fiber": "3.78g",
+    "Sugars": "0.37g",
+    "Includes Added Sugars": "0g",
+    "Protein": "1.13g",
+    "Calcium": "6.77mg",
+    "Iron": "0.31mg",
+    "Potassium": "273.54mg",
+    "Vitamin A": "3.95µg",
+    "Vitamin B6": "0.15mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "5.64mg",
+    "Vitamin D": "0µg",
+    "Calories": "91",
+    "Serving Size": "1oz",
+    "Allergens": "None"
+  }
+}

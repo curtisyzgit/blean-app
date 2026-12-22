@@ -1,0 +1,52 @@
+{
+  "item": "recipe-9599",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=9599",
+  "collected_at": "2026-12-22T21:22:01.688Z",
+  "kind": "build-your-own",
+  "name": "Yogurt Bar",
+  "badges": [],
+  "options": [
+    {
+      "name": "Plain Greek Yogurt",
+      "item": "recipe-9555",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=9555"
+    },
+    {
+      "name": "Granola Clusters",
+      "item": "recipe-7228",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7228"
+    },
+    {
+      "name": "Vanilla Yogurt",
+      "item": "recipe-9554",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=9554"
+    },
+    {
+      "name": "Lowfat Cottage Cheese",
+      "item": "recipe-6515",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6515"
+    },
+    {
+      "name": "Strawberry Yogurt",
+      "item": "recipe-6520",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6520"
+    },
+    {
+      "name": "Mango",
+      "item": "recipe-6519",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6519"
+    },
+    {
+      "name": "Wild Blueberries",
+      "item": "recipe-6518",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6518"
+    },
+    {
+      "name": "Strawberries",
+      "item": "recipe-8836",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=8836"
+    }
+  ],
+  "published": null,
+  "as_printed": null
+}

@@ -1,0 +1,44 @@
+{
+  "item": "recipe-6560",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=6560",
+  "collected_at": "2026-12-22T21:25:59.129Z",
+  "kind": "dish",
+  "name": "Jalapeno Kettle Chips",
+  "badges": [
+    "Vegetarian",
+    "Contains Dairy"
+  ],
+  "published": {
+    "serving_size": "1.5oz",
+    "calories": 213,
+    "protein_g": 3.03,
+    "carbs_g": 25.24,
+    "fat_g": 13.12,
+    "allergens": [
+      "Dairy"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "13.12g",
+    "Saturated Fat": "1.51g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "333.14mg",
+    "Total Carbohydrate": "25.24g",
+    "Dietary Fiber": "2.02g",
+    "Sugars": "1.01g",
+    "Includes Added Sugars": "0g",
+    "Protein": "3.03g",
+    "Calcium": "7.07mg",
+    "Iron": "0.71mg",
+    "Potassium": "575.42mg",
+    "Vitamin A": "0µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "13.63mg",
+    "Vitamin D": "0µg",
+    "Calories": "213",
+    "Serving Size": "1.5oz",
+    "Allergens": "Dairy"
+  }
+}

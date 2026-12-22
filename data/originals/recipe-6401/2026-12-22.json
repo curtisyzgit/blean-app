@@ -1,0 +1,45 @@
+{
+  "item": "recipe-6401",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=6401",
+  "collected_at": "2026-12-22T22:12:14.106Z",
+  "kind": "dish",
+  "name": "Smoked Chicken w/ Alabama White Sauce",
+  "badges": [
+    "Contains Soy",
+    "Contains Eggs"
+  ],
+  "published": {
+    "serving_size": "2.99oz",
+    "calories": 226,
+    "protein_g": 12.48,
+    "carbs_g": 3.12,
+    "fat_g": 17.63,
+    "allergens": [
+      "Soy",
+      "Eggs"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "17.63g",
+    "Saturated Fat": "3.9g",
+    "Trans Fat": "0.07g",
+    "Cholesterol": "56.34mg",
+    "Sodium": "737.48mg",
+    "Total Carbohydrate": "3.12g",
+    "Dietary Fiber": "0.3g",
+    "Sugars": "1.75g",
+    "Includes Added Sugars": "0.31g",
+    "Protein": "12.48g",
+    "Calcium": "12.75mg",
+    "Iron": "0.73mg",
+    "Potassium": "146.77mg",
+    "Vitamin A": "28.21µg",
+    "Vitamin B6": "0.25mg",
+    "Vitamin B12": "0.2µg",
+    "Vitamin C": "1.3mg",
+    "Vitamin D": "0.14µg",
+    "Calories": "226",
+    "Serving Size": "2.99oz",
+    "Allergens": "Soy, Eggs"
+  }
+}

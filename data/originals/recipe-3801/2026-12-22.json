@@ -1,0 +1,48 @@
+{
+  "item": "recipe-3801",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=3801",
+  "collected_at": "2026-12-22T22:16:21.942Z",
+  "kind": "dish",
+  "name": "Pepperoni Pizza",
+  "badges": [
+    "High-Carbon-Footprint",
+    "Contains Dairy",
+    "Contains Gluten",
+    "Contains Wheat"
+  ],
+  "published": {
+    "serving_size": "3.55oz",
+    "calories": 315,
+    "protein_g": 9.46,
+    "carbs_g": 23.54,
+    "fat_g": 20.02,
+    "allergens": [
+      "Dairy",
+      "Gluten",
+      "Wheat"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "20.02g",
+    "Saturated Fat": "5.45g",
+    "Trans Fat": "0.05g",
+    "Cholesterol": "25.95mg",
+    "Sodium": "642.31mg",
+    "Total Carbohydrate": "23.54g",
+    "Dietary Fiber": "1.2g",
+    "Sugars": "0.29g",
+    "Includes Added Sugars": "0g",
+    "Protein": "9.46g",
+    "Calcium": "98.39mg",
+    "Iron": "1.78mg",
+    "Potassium": "105.94mg",
+    "Vitamin A": "6.4µg",
+    "Vitamin B6": "0.01mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "1.66mg",
+    "Vitamin D": "0.06µg",
+    "Calories": "315",
+    "Serving Size": "3.55oz",
+    "Allergens": "Dairy, Gluten, Wheat"
+  }
+}

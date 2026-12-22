@@ -1,0 +1,52 @@
+{
+  "item": "recipe-7774",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=7774",
+  "collected_at": "2026-12-22T21:19:11.573Z",
+  "kind": "dish",
+  "name": "Meatless Choripan Sandwich",
+  "badges": [
+    "Vegetarian",
+    "Contains Soy",
+    "Contains Gluten",
+    "Contains Wheat",
+    "Contains Dairy",
+    "Contains Eggs"
+  ],
+  "published": {
+    "serving_size": "8.62oz",
+    "calories": 429,
+    "protein_g": 4.64,
+    "carbs_g": 26.31,
+    "fat_g": 33.52,
+    "allergens": [
+      "Soy",
+      "Gluten",
+      "Wheat",
+      "Dairy",
+      "Eggs"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "33.52g",
+    "Saturated Fat": "4.86g",
+    "Trans Fat": "0g",
+    "Cholesterol": "18.47mg",
+    "Sodium": "899.54mg",
+    "Total Carbohydrate": "26.31g",
+    "Dietary Fiber": "1.59g",
+    "Sugars": "3.27g",
+    "Includes Added Sugars": "0.61g",
+    "Protein": "4.64g",
+    "Calcium": "31.37mg",
+    "Iron": "0.71mg",
+    "Potassium": "152.71mg",
+    "Vitamin A": "25.65µg",
+    "Vitamin B6": "0.12mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "7.94mg",
+    "Vitamin D": "0µg",
+    "Calories": "429",
+    "Serving Size": "8.62oz",
+    "Allergens": "Soy, Gluten, Wheat, Dairy, Eggs"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "item": "recipe-255",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=255",
+  "collected_at": "2026-12-22T22:11:38.046Z",
+  "kind": "dish",
+  "name": "Blondie w/ Walnuts",
+  "badges": [
+    "Vegetarian",
+    "Contains Tree-Nuts",
+    "Contains Dairy",
+    "Contains Gluten",
+    "Contains Eggs",
+    "Contains Wheat",
+    "Contains Alcohol"
+  ],
+  "published": {
+    "serving_size": "1.6oz",
+    "calories": 139,
+    "protein_g": 2.12,
+    "carbs_g": 24.48,
+    "fat_g": 7,
+    "allergens": [
+      "Tree-Nuts",
+      "Dairy",
+      "Gluten",
+      "Eggs",
+      "Wheat",
+      "Alcohol"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "7g",
+    "Saturated Fat": "6.12g",
+    "Trans Fat": "0g",
+    "Cholesterol": "38.72mg",
+    "Sodium": "60.58mg",
+    "Total Carbohydrate": "24.48g",
+    "Dietary Fiber": "0.35g",
+    "Sugars": "17.09g",
+    "Includes Added Sugars": "16.51g",
+    "Protein": "2.12g",
+    "Calcium": "15.65mg",
+    "Iron": "0.53mg",
+    "Potassium": "32.1mg",
+    "Vitamin A": "0.04µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0.13µg",
+    "Calories": "139",
+    "Serving Size": "1.6oz",
+    "Allergens": "Tree-Nuts, Dairy, Gluten, Eggs, Wheat, Alcohol"
+  }
+}

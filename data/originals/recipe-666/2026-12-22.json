@@ -1,0 +1,51 @@
+{
+  "item": "recipe-666",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=666",
+  "collected_at": "2026-12-22T21:23:44.994Z",
+  "kind": "dish",
+  "name": "Florentino",
+  "badges": [
+    "Contains Soy",
+    "Contains Gluten",
+    "Contains Wheat",
+    "Contains Dairy",
+    "Contains Eggs"
+  ],
+  "published": {
+    "serving_size": "12.25oz",
+    "calories": 860,
+    "protein_g": 42.01,
+    "carbs_g": 46.63,
+    "fat_g": 55.93,
+    "allergens": [
+      "Soy",
+      "Gluten",
+      "Wheat",
+      "Dairy",
+      "Eggs"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "55.93g",
+    "Saturated Fat": "12.5g",
+    "Trans Fat": "0g",
+    "Cholesterol": "31473.23mg",
+    "Sodium": "784.92mg",
+    "Total Carbohydrate": "46.63g",
+    "Dietary Fiber": "2.81g",
+    "Sugars": "1.56g",
+    "Includes Added Sugars": "0.38g",
+    "Protein": "42.01g",
+    "Calcium": "334.87mg",
+    "Iron": "3.51mg",
+    "Potassium": "273.98mg",
+    "Vitamin A": "84.47µg",
+    "Vitamin B6": "0.07mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "9.96mg",
+    "Vitamin D": "0.21µg",
+    "Calories": "860",
+    "Serving Size": "12.25oz",
+    "Allergens": "Soy, Gluten, Wheat, Dairy, Eggs"
+  }
+}

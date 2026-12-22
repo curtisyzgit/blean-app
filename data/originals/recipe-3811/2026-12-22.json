@@ -1,0 +1,48 @@
+{
+  "item": "recipe-3811",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=3811",
+  "collected_at": "2026-12-22T22:14:12.819Z",
+  "kind": "dish",
+  "name": "Three Cheese & Tomato Pizza",
+  "badges": [
+    "Vegetarian",
+    "Contains Gluten",
+    "Contains Wheat",
+    "Contains Dairy"
+  ],
+  "published": {
+    "serving_size": "3.34oz",
+    "calories": 276,
+    "protein_g": 8.12,
+    "carbs_g": 23.06,
+    "fat_g": 16.55,
+    "allergens": [
+      "Gluten",
+      "Wheat",
+      "Dairy"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "16.55g",
+    "Saturated Fat": "3.84g",
+    "Trans Fat": "0.05g",
+    "Cholesterol": "14.59mg",
+    "Sodium": "387.61mg",
+    "Total Carbohydrate": "23.06g",
+    "Dietary Fiber": "0.94g",
+    "Sugars": "0.49g",
+    "Includes Added Sugars": "0g",
+    "Protein": "8.12g",
+    "Calcium": "90.03mg",
+    "Iron": "0.38mg",
+    "Potassium": "83.7mg",
+    "Vitamin A": "44.73µg",
+    "Vitamin B6": "0.03mg",
+    "Vitamin B12": "0.08µg",
+    "Vitamin C": "1.95mg",
+    "Vitamin D": "0.97µg",
+    "Calories": "276",
+    "Serving Size": "3.34oz",
+    "Allergens": "Gluten, Wheat, Dairy"
+  }
+}

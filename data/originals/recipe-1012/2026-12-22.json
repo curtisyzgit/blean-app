@@ -1,0 +1,49 @@
+{
+  "item": "recipe-1012",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=1012",
+  "collected_at": "2026-12-22T21:33:02.385Z",
+  "kind": "dish",
+  "name": "The Study Sandwich",
+  "badges": [
+    "Contains Gluten",
+    "Contains Wheat",
+    "Contains Dairy",
+    "Contains Alcohol"
+  ],
+  "published": {
+    "serving_size": "13.48oz",
+    "calories": 818,
+    "protein_g": 44.17,
+    "carbs_g": 105.73,
+    "fat_g": 22.39,
+    "allergens": [
+      "Gluten",
+      "Wheat",
+      "Dairy",
+      "Alcohol"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "22.39g",
+    "Saturated Fat": "8.02g",
+    "Trans Fat": "0g",
+    "Cholesterol": "79.55mg",
+    "Sodium": "3362.67mg",
+    "Total Carbohydrate": "105.73g",
+    "Dietary Fiber": "6.57g",
+    "Sugars": "5.81g",
+    "Includes Added Sugars": "3.97g",
+    "Protein": "44.17g",
+    "Calcium": "288.41mg",
+    "Iron": "6.46mg",
+    "Potassium": "359.14mg",
+    "Vitamin A": "42.49µg",
+    "Vitamin B6": "0.23mg",
+    "Vitamin B12": "0.23µg",
+    "Vitamin C": "7.99mg",
+    "Vitamin D": "0.38µg",
+    "Calories": "818",
+    "Serving Size": "13.48oz",
+    "Allergens": "Gluten, Wheat, Dairy, Alcohol"
+  }
+}

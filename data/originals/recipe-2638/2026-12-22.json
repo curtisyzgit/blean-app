@@ -1,0 +1,44 @@
+{
+  "item": "recipe-2638",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=2638",
+  "collected_at": "2026-12-22T22:08:27.504Z",
+  "kind": "dish",
+  "name": "Santa Cruz Spicy Lentil & Avocado Crema Tacos",
+  "badges": [
+    "Vegetarian",
+    "Contains Dairy"
+  ],
+  "published": {
+    "serving_size": "4.4oz",
+    "calories": 271,
+    "protein_g": 9.51,
+    "carbs_g": 38.02,
+    "fat_g": 10.39,
+    "allergens": [
+      "Dairy"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "10.39g",
+    "Saturated Fat": "2.87g",
+    "Trans Fat": "0g",
+    "Cholesterol": "11.35mg",
+    "Sodium": "106.51mg",
+    "Total Carbohydrate": "38.02g",
+    "Dietary Fiber": "7.04g",
+    "Sugars": "2.7g",
+    "Includes Added Sugars": "0g",
+    "Protein": "9.51g",
+    "Calcium": "50.7mg",
+    "Iron": "2.32mg",
+    "Potassium": "412.53mg",
+    "Vitamin A": "6.13µg",
+    "Vitamin B6": "0.3mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "6.62mg",
+    "Vitamin D": "0µg",
+    "Calories": "271",
+    "Serving Size": "4.4oz",
+    "Allergens": "Dairy"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "item": "recipe-10147",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=10147",
+  "collected_at": "2026-12-22T21:21:30.713Z",
+  "name": "Chocoflan",
+  "ingredients": [
+    "Chocolate Cake Batter: [ Chocolate Muffin Mix (Sugar, Bleached Enriched Wheat Flour (Niacin, Reduced Iron, Thiamine Mononitrate, Riboflavin, Folic Acid), Cocoa (Processed With Alkali), Modified Food Starch, Dried Whey (Milk), Contains 2% Or Less Of The Following: Soybean Oil, Leavening (Sodium Bicarbonate, Sodium Aluminum Phosphate), Palm Oil, Wheat Gluten, Emulsifier Blend (Propylene Glycol Monoesters, Mono- And Diglycerides, Soy Lecithin, Citric Acid), Salt, Caramel Color, Artificial Flavor, Sodium Stearoyl Lactylate, Red 40 (Color).) (Dairy, Eggs, Gluten, Sesame, Soy, Tree-Nuts, Wheat), Canola Oil (Canola Oil), Egg Liquid (Cage Free Whole Eggs, Citric Acid (citric Acid Added To Preserve Color)) (Eggs), Water ]",
+    "Condensed Milk (MILK, SUGAR. CONTAINS MILK INGREDIENTS.) (Dairy)",
+    "Evaporated Milk (INGREDIENTS: MILK, DIPOTASSIUM PHOSPHATE, CARRAGEENAN, AND VITAMIN D3. CONTAINS: MILK. INGREDIENTES: LECHE, FOSFATO DIPOTASICO, CARRAGENINA Y VITAMINA D3. CONTIENE: LECHE) (Dairy)",
+    "Egg Liquid (Eggs)",
+    "SP Granulated Sugar (Sugar)"
+  ],
+  "tagged_allergens": [
+    "Dairy",
+    "Eggs",
+    "Gluten",
+    "Sesame",
+    "Soy",
+    "Tree-Nuts",
+    "Wheat"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "item": "recipe-1847",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=1847",
+  "collected_at": "2026-12-22T21:19:52.819Z",
+  "kind": "dish",
+  "name": "Pancetta & Provolone Burger",
+  "badges": [
+    "High-Carbon-Footprint",
+    "Contains Soy",
+    "Contains Gluten",
+    "Contains Wheat",
+    "Contains Sesame",
+    "Contains Dairy"
+  ],
+  "published": {
+    "serving_size": "9.16oz",
+    "calories": 537,
+    "protein_g": 39.36,
+    "carbs_g": 37.1,
+    "fat_g": 25.86,
+    "allergens": [
+      "Soy",
+      "Gluten",
+      "Wheat",
+      "Sesame",
+      "Dairy"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "25.86g",
+    "Saturated Fat": "9.29g",
+    "Trans Fat": "0g",
+    "Cholesterol": "95.12mg",
+    "Sodium": "879.06mg",
+    "Total Carbohydrate": "37.1g",
+    "Dietary Fiber": "2.18g",
+    "Sugars": "6.93g",
+    "Includes Added Sugars": "3.97g",
+    "Protein": "39.36g",
+    "Calcium": "194.08mg",
+    "Iron": "5.97mg",
+    "Potassium": "643.24mg",
+    "Vitamin A": "49.09µg",
+    "Vitamin B6": "0.44mg",
+    "Vitamin B12": "2.8µg",
+    "Vitamin C": "2.05mg",
+    "Vitamin D": "0.65µg",
+    "Calories": "537",
+    "Serving Size": "9.16oz",
+    "Allergens": "Soy, Gluten, Wheat, Sesame, Dairy"
+  }
+}

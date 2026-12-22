@@ -1,0 +1,43 @@
+{
+  "item": "ingredient-7800",
+  "source_url": "https://dining.ucla.edu/menu-item/?ingredient=7800",
+  "collected_at": "2026-12-22T21:29:04.841Z",
+  "kind": "dish",
+  "name": "Cinnamon Raisin Bagel",
+  "badges": [
+    "Contains Soy",
+    "Contains Gluten",
+    "Contains Wheat"
+  ],
+  "published": {
+    "serving_size": "1",
+    "calories": 271,
+    "protein_g": 9.4,
+    "carbs_g": 57.7,
+    "fat_g": 1.2,
+    "allergens": [
+      "Soy",
+      "Gluten",
+      "Wheat"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "1.2g",
+    "Saturated Fat": "0g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "376.5mg",
+    "Total Carbohydrate": "57.7g",
+    "Dietary Fiber": "2.4g",
+    "Sugars": "8.2g",
+    "Includes Added Sugars": "8.2g",
+    "Protein": "9.4g",
+    "Calcium": "82.4mg",
+    "Iron": "3.1mg",
+    "Potassium": "129.4mg",
+    "Vitamin D": "0µg",
+    "Calories": "271",
+    "Serving Size": "1",
+    "Allergens": "Soy, Gluten, Wheat"
+  }
+}

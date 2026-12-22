@@ -1,0 +1,22 @@
+{
+  "item": "panda-express-white-steamed-rice",
+  "kind": "dish",
+  "name": "White Steamed Rice",
+  "source_url": "https://www.pandaexpress.com/nutritioninformation",
+  "collected_on": "2026-12-22",
+  "published": {
+    "serving_size": "12 oz",
+    "calories": 570,
+    "calories_from_fat": 0,
+    "fat_g": 0,
+    "saturated_fat_g": 0,
+    "trans_fat_g": 0,
+    "cholesterol_mg": 0,
+    "sodium_mg": 0,
+    "carbs_g": 129,
+    "fiber_g": 0,
+    "sugars_g": 0,
+    "protein_g": 11,
+    "allergens": null
+  }
+}

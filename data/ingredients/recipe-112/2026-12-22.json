@@ -1,0 +1,23 @@
+{
+  "item": "recipe-112",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=112",
+  "collected_at": "2026-12-22T21:20:59.801Z",
+  "name": "Caesar Salad Dressing",
+  "ingredients": [
+    "Mayonnaise (Soybean Oil, Distilled Vinegar, Egg Yolk, High Fructose Corn Syrup, Contains Less Than 2% Of Salt, Water, Mustard Seed, Calcium Disodium Edta (To Protect Flavor)) (Soy,Eggs)",
+    "Water",
+    "Olive Oil Blend (75 CANOLA OIL 25 EVOO)",
+    "Parmesan Cheese Grated (Cultured Milk, Salt, Enzymes, Cellulose to Prevent Caking, Natamycin to Protect Flavor) (Dairy)",
+    "Garlic Chopped (GARLIC, WATER, PHOSPHORIC ACID, SODIUM BENZOATE, POTASSIUM SORBATE (PRESERVATIVES). CONTAINS: NATURALLY OCCURRING SULFITES.)",
+    "Lemon Juice",
+    "Worcestershire Sauce (DISTILLED WHITE VINEGAR, MOLASSES, SUGAR, WATER, SALT, ONIONS, ANCHOVIES, GARLIC, CLOVES, TAMARIND EXTRACT, NATURAL FLAVORINGS, CHILI PEPPER EXTRACT) (Fish)",
+    "Anchovy Paste (ANCHOVIES, OLIVE OIL, SALT, VINEGAR) (Fish)",
+    "Table Grind Black Pepper"
+  ],
+  "tagged_allergens": [
+    "Dairy",
+    "Eggs",
+    "Fish",
+    "Soy"
+  ]
+}

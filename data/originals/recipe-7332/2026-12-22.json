@@ -1,0 +1,44 @@
+{
+  "item": "recipe-7332",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=7332",
+  "collected_at": "2026-12-22T22:12:50.240Z",
+  "kind": "dish",
+  "name": "BBQ Baked Beans",
+  "badges": [
+    "Vegan",
+    "Low-Carbon-Footprint"
+  ],
+  "published": {
+    "serving_size": "3oz",
+    "calories": 98,
+    "protein_g": 4.69,
+    "carbs_g": 19.54,
+    "fat_g": 0.65,
+    "allergens": [
+      "None"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "0.65g",
+    "Saturated Fat": "0.03g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "299.13mg",
+    "Total Carbohydrate": "19.54g",
+    "Dietary Fiber": "2.99g",
+    "Sugars": "8.14g",
+    "Includes Added Sugars": "4.41g",
+    "Protein": "4.69g",
+    "Calcium": "34.45mg",
+    "Iron": "1.21mg",
+    "Potassium": "268.96mg",
+    "Vitamin A": "0.55µg",
+    "Vitamin B6": "0.01mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0.48mg",
+    "Vitamin D": "0µg",
+    "Calories": "98",
+    "Serving Size": "3oz",
+    "Allergens": "None"
+  }
+}

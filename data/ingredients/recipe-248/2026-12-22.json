@@ -1,0 +1,23 @@
+{
+  "item": "recipe-248",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=248",
+  "collected_at": "2026-12-22T22:14:54.281Z",
+  "name": "Twinkie Cake",
+  "ingredients": [
+    "White Velvet Cake: [ SP Granulated Sugar (Sugar), Cake Flour (BLEACHED WHEAT FLOUR, NIACIN, IRON, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID.) (Gluten, Wheat), Canola Oil, Buttermilk (Dairy), Egg Liquid (Eggs), Baking Soda, SP Sea Salt, Vanilla Extract Pure (Water, Ethyl Alcohol, Glycerin, Extractives of Vanilla) (Alcohol), 5% White Vinegar (Distilled White Vinegar with Water Added to 5% (50 Grains) Acidity.) ]",
+    "American Buttercream: [ Powdered Sugar Bulk (SUGAR, CORNSTARCH), Unsalted Butter 36/1# (Dairy), Shortening Crisco All Purpose (Soybean Oil, Fully Hydrogenated Palm Oil, Palm Oil, Mono And Diglycerides, TBHQ And Citric Acid (Antioxidants).) (Soy), Vanilla Bean Paste (Water, Alcohol (35%), Vanilla Bean Extractives, Glycerin.) (Alcohol) ]",
+    "Whipped Topping Non-Dairy (WATER, HYDROGENATED PALM KERNEL OIL, HIGH FRUCTOSE CORN SYRUP, CORN SYRUP, SUGAR, CONTAINS LESS THAN 2% OF THE FOLLOWING: *SODIUM CASEINATE (A MILK DERIVATIVE), ARTIFICIAL FLAVOR, POLYSORBATE 60, SORBITAN MONOSTEARATE, SALT, SOY LECITHIN, MONO AND DIGLYCERIDES, CARRAGEENAN, COLORED WITH BETA CAROTENE. *NOT A SOURCE OF LACTOSE)",
+    "Chocolate Wafer Dark 65% (Contains:Tree Nuts|Soy May Contain:Tree Nuts | SoyIngredients: Cocoa liquor (cocoa mass) from Ecuador, sugar, cocoa butter, whole sugar cane (panela), emulsifier (soy lecithin), natural vanilla extract. This product may contain traces of nuts (almonds, halzenuts, pistachio, pecan nuts), peanut, gluten, sesame, milk and egg proteins) (Soy,Gluten,Peanut,Tree-Nuts,Sesame,Dairy,Eggs)"
+  ],
+  "tagged_allergens": [
+    "Alcohol",
+    "Dairy",
+    "Eggs",
+    "Gluten",
+    "Peanut",
+    "Sesame",
+    "Soy",
+    "Tree-Nuts",
+    "Wheat"
+  ]
+}

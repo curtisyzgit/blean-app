@@ -1,0 +1,44 @@
+{
+  "item": "recipe-6519",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=6519",
+  "collected_at": "2026-12-22T21:37:51.149Z",
+  "kind": "dish",
+  "name": "Mango",
+  "badges": [
+    "Vegan",
+    "Low-Carbon-Footprint"
+  ],
+  "published": {
+    "serving_size": "1oz",
+    "calories": 18,
+    "protein_g": 0.19,
+    "carbs_g": 4.14,
+    "fat_g": 0.09,
+    "allergens": [
+      "None"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "0.09g",
+    "Saturated Fat": "0g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "0mg",
+    "Total Carbohydrate": "4.14g",
+    "Dietary Fiber": "0.38g",
+    "Sugars": "3.95g",
+    "Includes Added Sugars": "0g",
+    "Protein": "0.19g",
+    "Calcium": "3.76mg",
+    "Iron": "0.04mg",
+    "Potassium": "47mg",
+    "Vitamin A": "0µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0µg",
+    "Calories": "18",
+    "Serving Size": "1oz",
+    "Allergens": "None"
+  }
+}

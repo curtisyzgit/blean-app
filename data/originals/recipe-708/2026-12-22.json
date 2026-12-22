@@ -1,0 +1,48 @@
+{
+  "item": "recipe-708",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=708",
+  "collected_at": "2026-12-22T21:32:36.531Z",
+  "kind": "dish",
+  "name": "Caprese Sandwich",
+  "badges": [
+    "Vegetarian",
+    "Contains Gluten",
+    "Contains Wheat",
+    "Contains Dairy"
+  ],
+  "published": {
+    "serving_size": "14.14oz",
+    "calories": 848,
+    "protein_g": 39.36,
+    "carbs_g": 107.01,
+    "fat_g": 27.94,
+    "allergens": [
+      "Gluten",
+      "Wheat",
+      "Dairy"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "27.94g",
+    "Saturated Fat": "15.15g",
+    "Trans Fat": "0g",
+    "Cholesterol": "60.72mg",
+    "Sodium": "2171.21mg",
+    "Total Carbohydrate": "107.01g",
+    "Dietary Fiber": "6.05g",
+    "Sugars": "6.97g",
+    "Includes Added Sugars": "3.97g",
+    "Protein": "39.36g",
+    "Calcium": "465.53mg",
+    "Iron": "6.01mg",
+    "Potassium": "376.35mg",
+    "Vitamin A": "59.56µg",
+    "Vitamin B6": "0.08mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "16.35mg",
+    "Vitamin D": "0µg",
+    "Calories": "848",
+    "Serving Size": "14.14oz",
+    "Allergens": "Gluten, Wheat, Dairy"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "item": "recipe-4910",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=4910",
+  "collected_at": "2026-12-22T22:13:36.709Z",
+  "kind": "dish",
+  "name": "Peach Cobbler",
+  "badges": [
+    "Vegetarian",
+    "Contains Dairy",
+    "Contains Gluten",
+    "Contains Wheat"
+  ],
+  "published": {
+    "serving_size": "5.55oz",
+    "calories": 189,
+    "protein_g": 3.38,
+    "carbs_g": 51.17,
+    "fat_g": 7.03,
+    "allergens": [
+      "Dairy",
+      "Gluten",
+      "Wheat"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "7.03g",
+    "Saturated Fat": "6.93g",
+    "Trans Fat": "0g",
+    "Cholesterol": "29.65mg",
+    "Sodium": "35.97mg",
+    "Total Carbohydrate": "51.17g",
+    "Dietary Fiber": "1.79g",
+    "Sugars": "31.66g",
+    "Includes Added Sugars": "24.96g",
+    "Protein": "3.38g",
+    "Calcium": "2.72mg",
+    "Iron": "1.1mg",
+    "Potassium": "171.13mg",
+    "Vitamin A": "7.25µg",
+    "Vitamin B6": "0.02mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "2.99mg",
+    "Vitamin D": "0µg",
+    "Calories": "189",
+    "Serving Size": "5.55oz",
+    "Allergens": "Dairy, Gluten, Wheat"
+  }
+}

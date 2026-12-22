@@ -1,0 +1,22 @@
+{
+  "item": "panda-express-the-original-orange-chicken",
+  "kind": "dish",
+  "name": "The Original Orange Chicken®",
+  "source_url": "https://www.pandaexpress.com/nutritioninformation",
+  "collected_on": "2026-12-22",
+  "published": {
+    "serving_size": "6.2 oz",
+    "calories": 560,
+    "calories_from_fat": 230,
+    "fat_g": 25,
+    "saturated_fat_g": 5,
+    "trans_fat_g": 0,
+    "cholesterol_mg": 65,
+    "sodium_mg": 1000,
+    "carbs_g": 63,
+    "fiber_g": 1,
+    "sugars_g": 24,
+    "protein_g": 19,
+    "allergens": null
+  }
+}

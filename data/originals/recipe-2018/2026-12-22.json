@@ -1,0 +1,44 @@
+{
+  "item": "recipe-2018",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=2018",
+  "collected_at": "2026-12-22T21:36:33.805Z",
+  "kind": "dish",
+  "name": "Hard Cooked Eggs",
+  "badges": [
+    "Vegetarian",
+    "Contains Eggs"
+  ],
+  "published": {
+    "serving_size": "1oz",
+    "calories": 76,
+    "protein_g": 7.49,
+    "carbs_g": 0,
+    "fat_g": 5,
+    "allergens": [
+      "Eggs"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "5g",
+    "Saturated Fat": "1.87g",
+    "Trans Fat": "0g",
+    "Cholesterol": "224.8mg",
+    "Sodium": "81.18mg",
+    "Total Carbohydrate": "0g",
+    "Dietary Fiber": "0g",
+    "Sugars": "0g",
+    "Includes Added Sugars": "0g",
+    "Protein": "7.49g",
+    "Calcium": "24.97mg",
+    "Iron": "0.88mg",
+    "Potassium": "62.44mg",
+    "Vitamin A": "0µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "1.25µg",
+    "Calories": "76",
+    "Serving Size": "1oz",
+    "Allergens": "Eggs"
+  }
+}

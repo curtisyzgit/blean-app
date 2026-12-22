@@ -1,0 +1,20 @@
+{
+  "item": "recipe-280",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=280",
+  "collected_at": "2026-12-22T22:11:22.633Z",
+  "name": "Chocolate Cupcake",
+  "ingredients": [
+    "Chocolate Muffin Mix: [ Chocolate Muffin Mix (Sugar, Bleached Enriched Wheat Flour (Niacin, Reduced Iron, Thiamine Mononitrate, Riboflavin, Folic Acid), Cocoa (Processed With Alkali), Modified Food Starch, Dried Whey (Milk), Contains 2% Or Less Of The Following: Soybean Oil, Leavening (Sodium Bicarbonate, Sodium Aluminum Phosphate), Palm Oil, Wheat Gluten, Emulsifier Blend (Propylene Glycol Monoesters, Mono- And Diglycerides, Soy Lecithin, Citric Acid), Salt, Caramel Color, Artificial Flavor, Sodium Stearoyl Lactylate, Red 40 (Color).) (Dairy, Eggs, Gluten, Sesame, Soy, Tree-Nuts, Wheat), Egg Liquid (Cage Free Whole Eggs, Citric Acid (citric Acid Added To Preserve Color)) (Eggs), Canola Oil (Canola Oil), Water ]",
+    "Whipped Topping Non-Dairy (WATER, HYDROGENATED PALM KERNEL OIL, HIGH FRUCTOSE CORN SYRUP, CORN SYRUP, SUGAR, CONTAINS LESS THAN 2% OF THE FOLLOWING: *SODIUM CASEINATE (A MILK DERIVATIVE), ARTIFICIAL FLAVOR, POLYSORBATE 60, SORBITAN MONOSTEARATE, SALT, SOY LECITHIN, MONO AND DIGLYCERIDES, CARRAGEENAN, COLORED WITH BETA CAROTENE. *NOT A SOURCE OF LACTOSE)",
+    "Cocoa Powder Republica del Cacao (cocoa)"
+  ],
+  "tagged_allergens": [
+    "Dairy",
+    "Eggs",
+    "Gluten",
+    "Sesame",
+    "Soy",
+    "Tree-Nuts",
+    "Wheat"
+  ]
+}

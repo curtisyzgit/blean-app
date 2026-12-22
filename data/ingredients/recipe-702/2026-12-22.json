@@ -1,0 +1,27 @@
+{
+  "item": "recipe-702",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=702",
+  "collected_at": "2026-12-22T21:33:38.451Z",
+  "name": "Louie Shrimp & Avocado Salad",
+  "ingredients": [
+    "Louie Dressing: [ Mayonnaise Bag in Box (SOYBEAN OIL, DISTILLED VINEGAR, EGG YOLK, HIGH FRUCTOSE CORN SYRUP, CONTAINS LESS THAN 2% OF SALT, WATER, CALCIUM DISODIUM EDTA (TO PROTECT FLAVOR). CONTAINS EGG.) (Eggs, Soy), Chili Hot Sauce (GREEN CHILES, WATER, SALT, CITRIC ACID, CALCIUM CHLORIDE), Yellow Onion Fresh, Horseradish Pure, Worcestershire Sauce (Distilled White Vinegar, Molasses, Sugar, Water, Salt, Onions, Anchovies, Garlic, Cloves, Tamarind Extract, Natural Flavorings, Chili Pepper Extract) (Fish), SP Kosher Salt, SP Paprika ]",
+    "Avocado",
+    "Tomato Grape Red",
+    "Eggs Hard Cooked (EGGS) (Eggs)",
+    "Shrimp Bay (Crustacean-Shellfish)",
+    "Hot House Cucumber",
+    "Everything Flatbread Cracker (Unbleached Wheat Flour, Whole Wheat Flour, Canola Oil, Sesame Seeds, Sugar, Dehydrated Onion, Poppy Seeds, Sugar, Soy Flour, Salt, Yeast, Vinegar, Food Starch-Modified Yeast, Vinegar, Modified Corn Starch) (Soy,Gluten,Wheat,Sesame)",
+    "Baby Spinach",
+    "Chopped Romaine Lettuce",
+    "Frisee Lettuce"
+  ],
+  "tagged_allergens": [
+    "Crustacean-Shellfish",
+    "Eggs",
+    "Fish",
+    "Gluten",
+    "Sesame",
+    "Soy",
+    "Wheat"
+  ]
+}

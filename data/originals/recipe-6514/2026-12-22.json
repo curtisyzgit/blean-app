@@ -1,0 +1,44 @@
+{
+  "item": "recipe-6514",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=6514",
+  "collected_at": "2026-12-22T21:41:46.431Z",
+  "kind": "dish",
+  "name": "Cheese Whipped Creamy Spread",
+  "badges": [
+    "Vegan",
+    "Low-Carbon-Footprint"
+  ],
+  "published": {
+    "serving_size": "1oz",
+    "calories": 92,
+    "protein_g": 0,
+    "carbs_g": 3.64,
+    "fat_g": 8.19,
+    "allergens": [
+      "None"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "8.19g",
+    "Saturated Fat": "5.46g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "181.94mg",
+    "Total Carbohydrate": "3.64g",
+    "Dietary Fiber": "0g",
+    "Sugars": "0.91g",
+    "Includes Added Sugars": "0.91g",
+    "Protein": "0g",
+    "Calcium": "47.3mg",
+    "Iron": "0mg",
+    "Potassium": "0mg",
+    "Vitamin A": "0µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0.47µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0µg",
+    "Calories": "92",
+    "Serving Size": "1oz",
+    "Allergens": "None"
+  }
+}

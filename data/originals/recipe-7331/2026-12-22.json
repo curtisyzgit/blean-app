@@ -1,0 +1,44 @@
+{
+  "item": "recipe-7331",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=7331",
+  "collected_at": "2026-12-22T22:12:55.429Z",
+  "kind": "dish",
+  "name": "Herbed Rice Pilaf",
+  "badges": [
+    "Vegan",
+    "Low-Carbon-Footprint"
+  ],
+  "published": {
+    "serving_size": "3.01oz",
+    "calories": 174,
+    "protein_g": 3.43,
+    "carbs_g": 36.4,
+    "fat_g": 1.04,
+    "allergens": [
+      "None"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "1.04g",
+    "Saturated Fat": "0.18g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "101.89mg",
+    "Total Carbohydrate": "36.4g",
+    "Dietary Fiber": "0.98g",
+    "Sugars": "0.37g",
+    "Includes Added Sugars": "0g",
+    "Protein": "3.43g",
+    "Calcium": "36.79mg",
+    "Iron": "1.64mg",
+    "Potassium": "91.39mg",
+    "Vitamin A": "0.6µg",
+    "Vitamin B6": "0.21mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0.68mg",
+    "Vitamin D": "0µg",
+    "Calories": "174",
+    "Serving Size": "3.01oz",
+    "Allergens": "None"
+  }
+}

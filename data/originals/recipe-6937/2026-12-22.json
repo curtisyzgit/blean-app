@@ -1,0 +1,51 @@
+{
+  "item": "recipe-6937",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=6937",
+  "collected_at": "2026-12-22T21:22:48.151Z",
+  "kind": "dish",
+  "name": "Italian Sandwich",
+  "badges": [
+    "Contains Gluten",
+    "Contains Tree-Nuts",
+    "Contains Wheat",
+    "Contains Dairy",
+    "Contains Alcohol"
+  ],
+  "published": {
+    "serving_size": "15oz",
+    "calories": 1164,
+    "protein_g": 51.1,
+    "carbs_g": 52.29,
+    "fat_g": 81.11,
+    "allergens": [
+      "Gluten",
+      "Tree-Nuts",
+      "Wheat",
+      "Dairy",
+      "Alcohol"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "81.11g",
+    "Saturated Fat": "28.44g",
+    "Trans Fat": "0.43g",
+    "Cholesterol": "15851.3mg",
+    "Sodium": "3611.18mg",
+    "Total Carbohydrate": "52.29g",
+    "Dietary Fiber": "2.76g",
+    "Sugars": "2.3g",
+    "Includes Added Sugars": "0g",
+    "Protein": "51.1g",
+    "Calcium": "363.72mg",
+    "Iron": "5.87mg",
+    "Potassium": "811.77mg",
+    "Vitamin A": "23.81µg",
+    "Vitamin B6": "0.3mg",
+    "Vitamin B12": "0.85µg",
+    "Vitamin C": "7.86mg",
+    "Vitamin D": "0.68µg",
+    "Calories": "1164",
+    "Serving Size": "15oz",
+    "Allergens": "Gluten, Tree-Nuts, Wheat, Dairy, Alcohol"
+  }
+}

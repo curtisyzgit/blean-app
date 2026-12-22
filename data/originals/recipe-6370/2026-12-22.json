@@ -1,0 +1,52 @@
+{
+  "item": "recipe-6370",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=6370",
+  "collected_at": "2026-12-22T22:13:57.331Z",
+  "kind": "dish",
+  "name": "Jackfruit Torta Ahogada",
+  "badges": [
+    "Vegetarian",
+    "Contains Soy",
+    "Contains Gluten",
+    "Contains Wheat",
+    "Contains Dairy",
+    "Contains Eggs"
+  ],
+  "published": {
+    "serving_size": "9oz",
+    "calories": 285,
+    "protein_g": 8.64,
+    "carbs_g": 45.95,
+    "fat_g": 7.24,
+    "allergens": [
+      "Soy",
+      "Gluten",
+      "Wheat",
+      "Dairy",
+      "Eggs"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "7.24g",
+    "Saturated Fat": "2.24g",
+    "Trans Fat": "0.03g",
+    "Cholesterol": "8.03mg",
+    "Sodium": "831.56mg",
+    "Total Carbohydrate": "45.95g",
+    "Dietary Fiber": "3.06g",
+    "Sugars": "10.38g",
+    "Includes Added Sugars": "1.1g",
+    "Protein": "8.64g",
+    "Calcium": "97.92mg",
+    "Iron": "1.35mg",
+    "Potassium": "408.89mg",
+    "Vitamin A": "26.34µg",
+    "Vitamin B6": "0.2mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "14.2mg",
+    "Vitamin D": "0µg",
+    "Calories": "285",
+    "Serving Size": "9oz",
+    "Allergens": "Soy, Gluten, Wheat, Dairy, Eggs"
+  }
+}

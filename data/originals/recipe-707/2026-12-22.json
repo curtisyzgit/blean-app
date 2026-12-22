@@ -1,0 +1,48 @@
+{
+  "item": "recipe-707",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=707",
+  "collected_at": "2026-12-22T21:43:30.035Z",
+  "kind": "dish",
+  "name": "Oat Crumble",
+  "badges": [
+    "Vegetarian",
+    "Contains Gluten",
+    "Contains Wheat",
+    "Contains Dairy"
+  ],
+  "published": {
+    "serving_size": "16.02oz",
+    "calories": 2037,
+    "protein_g": 33.42,
+    "carbs_g": 278.73,
+    "fat_g": 91.18,
+    "allergens": [
+      "Gluten",
+      "Wheat",
+      "Dairy"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "91.18g",
+    "Saturated Fat": "52.45g",
+    "Trans Fat": "0g",
+    "Cholesterol": "216.65mg",
+    "Sodium": "11.17mg",
+    "Total Carbohydrate": "278.73g",
+    "Dietary Fiber": "17.16g",
+    "Sugars": "103.99g",
+    "Includes Added Sugars": "100.76g",
+    "Protein": "33.42g",
+    "Calcium": "93.91mg",
+    "Iron": "10.26mg",
+    "Potassium": "499.42mg",
+    "Vitamin A": "689.32µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0.18µg",
+    "Vitamin C": "0.05mg",
+    "Vitamin D": "0µg",
+    "Calories": "2037",
+    "Serving Size": "16.02oz",
+    "Allergens": "Gluten, Wheat, Dairy"
+  }
+}

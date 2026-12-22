@@ -1,0 +1,7 @@
+node_modules/
+.next/
+.env*
+.DS_Store
+# Downloaded UCLA pages: kept on this computer as evidence, not shared
+data/raw/
+data/.collecting

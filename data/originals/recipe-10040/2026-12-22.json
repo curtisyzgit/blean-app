@@ -1,0 +1,50 @@
+{
+  "item": "recipe-10040",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=10040",
+  "collected_at": "2026-12-22T21:20:34.007Z",
+  "kind": "dish",
+  "name": "Potato Dumpling Soup",
+  "badges": [
+    "Vegetarian",
+    "Contains Gluten",
+    "Contains Wheat",
+    "Contains Dairy",
+    "Contains Eggs"
+  ],
+  "published": {
+    "serving_size": "6oz",
+    "calories": 149,
+    "protein_g": 3.11,
+    "carbs_g": 13.19,
+    "fat_g": 9.49,
+    "allergens": [
+      "Gluten",
+      "Wheat",
+      "Dairy",
+      "Eggs"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "9.49g",
+    "Saturated Fat": "5.95g",
+    "Trans Fat": "0.14g",
+    "Cholesterol": "27.73mg",
+    "Sodium": "284.21mg",
+    "Total Carbohydrate": "13.19g",
+    "Dietary Fiber": "1.46g",
+    "Sugars": "3.23g",
+    "Includes Added Sugars": "0g",
+    "Protein": "3.11g",
+    "Calcium": "68.87mg",
+    "Iron": "1mg",
+    "Potassium": "206.57mg",
+    "Vitamin A": "200.33µg",
+    "Vitamin B6": "0.09mg",
+    "Vitamin B12": "0.1µg",
+    "Vitamin C": "5.3mg",
+    "Vitamin D": "0.1µg",
+    "Calories": "149",
+    "Serving Size": "6oz",
+    "Allergens": "Gluten, Wheat, Dairy, Eggs"
+  }
+}

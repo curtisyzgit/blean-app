@@ -1,0 +1,39 @@
+{
+  "item": "ingredient-7136",
+  "source_url": "https://dining.ucla.edu/menu-item/?ingredient=7136",
+  "collected_at": "2026-12-22T21:39:58.131Z",
+  "kind": "dish",
+  "name": "Provolone Cheese",
+  "badges": [
+    "Contains Dairy"
+  ],
+  "published": {
+    "serving_size": "1",
+    "calories": 333,
+    "protein_g": 23.8,
+    "carbs_g": 0,
+    "fat_g": 28.6,
+    "allergens": [
+      "Dairy"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "28.6g",
+    "Saturated Fat": "16.7g",
+    "Trans Fat": "0g",
+    "Cholesterol": "71.4mg",
+    "Sodium": "857.1mg",
+    "Total Carbohydrate": "0g",
+    "Dietary Fiber": "0g",
+    "Sugars": "0g",
+    "Includes Added Sugars": "0g",
+    "Protein": "23.8g",
+    "Calcium": "928.6mg",
+    "Iron": "0mg",
+    "Potassium": "0mg",
+    "Vitamin D": "0µg",
+    "Calories": "333",
+    "Serving Size": "1",
+    "Allergens": "Dairy"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "item": "recipe-284",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=284",
+  "collected_at": "2026-12-22T21:21:56.527Z",
+  "name": "Tres Leches Cake",
+  "ingredients": [
+    "Tres Leches Soak: [ Condensed Milk (MILK, SUGAR. CONTAINS MILK INGREDIENTS.) (Dairy), Evaporated Milk (INGREDIENTS: MILK, DIPOTASSIUM PHOSPHATE, CARRAGEENAN, AND VITAMIN D3. CONTAINS: MILK. INGREDIENTES: LECHE, FOSFATO DIPOTASICO, CARRAGENINA Y VITAMINA D3. CONTIENE: LECHE) (Dairy), Heavy Whipping Cream (Heavy Cream (Milk), Contains less Than 0.5% Of : Carrageenan, Mono and Diglycerides, Polysorbate 80. Contains: Milk) (Dairy), Bourbon Vanilla Extract Bulk (Water, Ethyl Alcohol, Glycerin, Extractives of Vanilla) (Alcohol) ]",
+    "Tres Leches Cake Base: [ Creme Cake Mix (Gluten, Wheat), Egg Liquid (Eggs), Canola Oil, SP Granulated Sugar (Sugar), Baking Powder (Corn Starch, Sodium Bicarbonate, Sodium Aluminum Sulfate, Monocalcium Phosphate.) ]",
+    "Whipped Topping Non-Dairy (WATER, HYDROGENATED PALM KERNEL OIL, HIGH FRUCTOSE CORN SYRUP, CORN SYRUP, SUGAR, CONTAINS LESS THAN 2% OF THE FOLLOWING: *SODIUM CASEINATE (A MILK DERIVATIVE), ARTIFICIAL FLAVOR, POLYSORBATE 60, SORBITAN MONOSTEARATE, SALT, SOY LECITHIN, MONO AND DIGLYCERIDES, CARRAGEENAN, COLORED WITH BETA CAROTENE. *NOT A SOURCE OF LACTOSE)"
+  ],
+  "tagged_allergens": [
+    "Alcohol",
+    "Dairy",
+    "Eggs",
+    "Gluten",
+    "Wheat"
+  ]
+}

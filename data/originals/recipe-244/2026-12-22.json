@@ -1,0 +1,58 @@
+{
+  "item": "recipe-244",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=244",
+  "collected_at": "2026-12-22T22:17:03.194Z",
+  "kind": "dish",
+  "name": "Banana Cream Pie",
+  "badges": [
+    "Vegetarian",
+    "Contains Tree-Nuts",
+    "Contains Dairy",
+    "Contains Gluten",
+    "Contains Eggs",
+    "Contains Wheat",
+    "Contains Soy",
+    "Contains Peanut",
+    "Contains Alcohol"
+  ],
+  "published": {
+    "serving_size": "4.04oz",
+    "calories": 256,
+    "protein_g": 3.21,
+    "carbs_g": 31.59,
+    "fat_g": 13.63,
+    "allergens": [
+      "Tree-Nuts",
+      "Dairy",
+      "Gluten",
+      "Eggs",
+      "Wheat",
+      "Soy",
+      "Peanut",
+      "Alcohol"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "13.63g",
+    "Saturated Fat": "9.75g",
+    "Trans Fat": "0g",
+    "Cholesterol": "42.19mg",
+    "Sodium": "169.21mg",
+    "Total Carbohydrate": "31.59g",
+    "Dietary Fiber": "0.27g",
+    "Sugars": "16.44g",
+    "Includes Added Sugars": "13.25g",
+    "Protein": "3.21g",
+    "Calcium": "47.24mg",
+    "Iron": "0.19mg",
+    "Potassium": "98.13mg",
+    "Vitamin A": "17.17µg",
+    "Vitamin B6": "0.05mg",
+    "Vitamin B12": "0.16µg",
+    "Vitamin C": "0.88mg",
+    "Vitamin D": "0.7µg",
+    "Calories": "256",
+    "Serving Size": "4.04oz",
+    "Allergens": "Tree-Nuts, Dairy, Gluten, Eggs, Wheat, Soy, Peanut, Alcohol"
+  }
+}

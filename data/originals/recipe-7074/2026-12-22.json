@@ -1,0 +1,44 @@
+{
+  "item": "recipe-7074",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=7074",
+  "collected_at": "2026-12-22T21:45:06.035Z",
+  "kind": "dish",
+  "name": "Mesclun Lettuce Mix",
+  "badges": [
+    "Vegan",
+    "Low-Carbon-Footprint"
+  ],
+  "published": {
+    "serving_size": "0.25oz",
+    "calories": 2,
+    "protein_g": 0.1,
+    "carbs_g": 0.2,
+    "fat_g": 0.01,
+    "allergens": [
+      "None"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "0.01g",
+    "Saturated Fat": "0g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "1.96mg",
+    "Total Carbohydrate": "0.2g",
+    "Dietary Fiber": "0.09g",
+    "Sugars": "0.05g",
+    "Includes Added Sugars": "0g",
+    "Protein": "0.1g",
+    "Calcium": "2.52mg",
+    "Iron": "0.06mg",
+    "Potassium": "13.58mg",
+    "Vitamin A": "25.9µg",
+    "Vitamin B6": "0.01mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0.64mg",
+    "Vitamin D": "0µg",
+    "Calories": "2",
+    "Serving Size": "0.25oz",
+    "Allergens": "None"
+  }
+}

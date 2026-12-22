@@ -1,0 +1,48 @@
+{
+  "item": "recipe-4136",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=4136",
+  "collected_at": "2026-12-22T21:29:35.840Z",
+  "kind": "dish",
+  "name": "Lemon Muffin",
+  "badges": [
+    "Vegetarian",
+    "Contains Gluten",
+    "Contains Wheat",
+    "Contains Eggs"
+  ],
+  "published": {
+    "serving_size": "7.03oz",
+    "calories": 708,
+    "protein_g": 10.56,
+    "carbs_g": 62.73,
+    "fat_g": 48.03,
+    "allergens": [
+      "Gluten",
+      "Wheat",
+      "Eggs"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "48.03g",
+    "Saturated Fat": "6.81g",
+    "Trans Fat": "0.14g",
+    "Cholesterol": "137.03mg",
+    "Sodium": "510.69mg",
+    "Total Carbohydrate": "62.73g",
+    "Dietary Fiber": "1.22g",
+    "Sugars": "38.51g",
+    "Includes Added Sugars": "0.08g",
+    "Protein": "10.56g",
+    "Calcium": "181.47mg",
+    "Iron": "2.35mg",
+    "Potassium": "174.18mg",
+    "Vitamin A": "15.76µg",
+    "Vitamin B6": "0.02mg",
+    "Vitamin B12": "0.08µg",
+    "Vitamin C": "2.05mg",
+    "Vitamin D": "0.92µg",
+    "Calories": "708",
+    "Serving Size": "7.03oz",
+    "Allergens": "Gluten, Wheat, Eggs"
+  }
+}

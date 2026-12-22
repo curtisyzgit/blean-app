@@ -1,0 +1,67 @@
+{
+  "item": "recipe-628",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=628",
+  "collected_at": "2026-12-22T21:22:17.180Z",
+  "kind": "build-your-own",
+  "name": "Roasted Turkey & Provolone Sandwich",
+  "badges": [],
+  "options": [
+    {
+      "name": "White Hoagie Torpedo Roll",
+      "item": "recipe-251",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=251"
+    },
+    {
+      "name": "Ciabatta Roll",
+      "item": "recipe-832",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=832"
+    },
+    {
+      "name": "White Pita Bread",
+      "item": "ingredient-7391",
+      "source_url": "https://dining.ucla.edu/menu-item/?ingredient=7391"
+    },
+    {
+      "name": "Whole Wheat Sourdough Bread",
+      "item": "recipe-176",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=176"
+    },
+    {
+      "name": "Artisan Rye Bread",
+      "item": "recipe-405",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=405"
+    },
+    {
+      "name": "Turkey",
+      "item": "recipe-196",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=196"
+    },
+    {
+      "name": "Tomato",
+      "item": "ingredient-7075",
+      "source_url": "https://dining.ucla.edu/menu-item/?ingredient=7075"
+    },
+    {
+      "name": "Mayonnaise",
+      "item": "ingredient-7130",
+      "source_url": "https://dining.ucla.edu/menu-item/?ingredient=7130"
+    },
+    {
+      "name": "Lettuce",
+      "item": "ingredient-5999",
+      "source_url": "https://dining.ucla.edu/menu-item/?ingredient=5999"
+    },
+    {
+      "name": "Red Wine Vinaigrette",
+      "item": "recipe-2215",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=2215"
+    },
+    {
+      "name": "Provolone Cheese",
+      "item": "ingredient-7136",
+      "source_url": "https://dining.ucla.edu/menu-item/?ingredient=7136"
+    }
+  ],
+  "published": null,
+  "as_printed": null
+}

@@ -1,0 +1,48 @@
+{
+  "item": "recipe-685",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=685",
+  "collected_at": "2026-12-22T21:42:32.812Z",
+  "kind": "dish",
+  "name": "Egg Salad",
+  "badges": [
+    "Vegetarian",
+    "Contains Soy",
+    "Contains Eggs",
+    "Contains Alcohol"
+  ],
+  "published": {
+    "serving_size": "2.18oz",
+    "calories": 127,
+    "protein_g": 5.47,
+    "carbs_g": 0.23,
+    "fat_g": 11.89,
+    "allergens": [
+      "Soy",
+      "Eggs",
+      "Alcohol"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "11.89g",
+    "Saturated Fat": "2.73g",
+    "Trans Fat": "0g",
+    "Cholesterol": "170mg",
+    "Sodium": "252.2mg",
+    "Total Carbohydrate": "0.23g",
+    "Dietary Fiber": "0.07g",
+    "Sugars": "0.12g",
+    "Includes Added Sugars": "0g",
+    "Protein": "5.47g",
+    "Calcium": "18.51mg",
+    "Iron": "0.65mg",
+    "Potassium": "51.62mg",
+    "Vitamin A": "4.66µg",
+    "Vitamin B6": "0.01mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "3.73mg",
+    "Vitamin D": "0.91µg",
+    "Calories": "127",
+    "Serving Size": "2.18oz",
+    "Allergens": "Soy, Eggs, Alcohol"
+  }
+}

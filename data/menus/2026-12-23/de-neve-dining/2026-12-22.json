@@ -1,0 +1,288 @@
+{
+  "location": "De Neve Dining",
+  "menu_date": "2026-12-23",
+  "source_url": "https://dining.ucla.edu/de-neve-dining/?date=2026-12-23",
+  "collected_at": "2026-12-22T22:02:26.298Z",
+  "hours": {
+    "Breakfast": "Closed",
+    "Lunch": "Closed",
+    "Dinner": "Closed",
+    "Extended Dinner": "Closed"
+  },
+  "shown_date": "December 23, 2026",
+  "items": [
+    {
+      "meal": "LUNCH",
+      "station": "Theme of the Day",
+      "name": "Delta Wetlands",
+      "item": "recipe-1228",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=1228"
+    },
+    {
+      "meal": "LUNCH",
+      "station": "The Front Burner",
+      "name": "Avery Island Pasta",
+      "item": "recipe-6356",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6356"
+    },
+    {
+      "meal": "LUNCH",
+      "station": "The Front Burner",
+      "name": "Mushroom & Spinach Penne Pasta",
+      "item": "recipe-6357",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6357"
+    },
+    {
+      "meal": "LUNCH",
+      "station": "The Kitchen",
+      "name": "Cajun Chicken Wings",
+      "item": "recipe-6477",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6477"
+    },
+    {
+      "meal": "LUNCH",
+      "station": "The Kitchen",
+      "name": "Hush Puppy",
+      "item": "recipe-6495",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6495"
+    },
+    {
+      "meal": "LUNCH",
+      "station": "The Kitchen",
+      "name": "Ranch Dressing",
+      "item": "recipe-113",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=113"
+    },
+    {
+      "meal": "LUNCH",
+      "station": "The Pizzeria",
+      "name": "Blackened BBQ Chicken Pizza",
+      "item": "recipe-6636",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6636"
+    },
+    {
+      "meal": "LUNCH",
+      "station": "The Pizzeria",
+      "name": "Mushroom Pizza",
+      "item": "recipe-1256",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=1256"
+    },
+    {
+      "meal": "LUNCH",
+      "station": "The Pizzeria",
+      "name": "Detroit-Style Pepperoni Pizza",
+      "item": "recipe-995",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=995"
+    },
+    {
+      "meal": "LUNCH",
+      "station": "The Grill",
+      "name": "Bruin Burger",
+      "item": "recipe-6204",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6204"
+    },
+    {
+      "meal": "LUNCH",
+      "station": "The Grill",
+      "name": "Bruin Cheeseburger",
+      "item": "recipe-6205",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6205"
+    },
+    {
+      "meal": "LUNCH",
+      "station": "The Grill",
+      "name": "LA Hot Chicken Sandwich",
+      "item": "recipe-1922",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=1922"
+    },
+    {
+      "meal": "LUNCH",
+      "station": "The Grill",
+      "name": "Tabasco Beef Burger",
+      "item": "recipe-1287",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=1287"
+    },
+    {
+      "meal": "LUNCH",
+      "station": "The Grill",
+      "name": "Shrimp Po Boy Sandwich",
+      "item": "recipe-1296",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=1296"
+    },
+    {
+      "meal": "LUNCH",
+      "station": "The Grill",
+      "name": "Beyond Burger",
+      "item": "recipe-8468",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=8468"
+    },
+    {
+      "meal": "LUNCH",
+      "station": "The Grill",
+      "name": "French Fries",
+      "item": "recipe-744",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=744"
+    },
+    {
+      "meal": "LUNCH",
+      "station": "Harvest Kitchen",
+      "name": "Spicy Shrimp and Okra Stew",
+      "item": "recipe-6334",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6334"
+    },
+    {
+      "meal": "LUNCH",
+      "station": "Harvest Kitchen",
+      "name": "Cajun Red Beans & Rice",
+      "item": "recipe-7330",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7330"
+    },
+    {
+      "meal": "LUNCH",
+      "station": "Harvest Kitchen",
+      "name": "Spicy Braised Lentils with Potato",
+      "item": "recipe-6914",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6914"
+    },
+    {
+      "meal": "LUNCH",
+      "station": "Harvest Kitchen",
+      "name": "Chicken Tortilla Soup",
+      "item": "recipe-1976",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=1976"
+    },
+    {
+      "meal": "LUNCH",
+      "station": "Harvest Kitchen",
+      "name": "Broccoli Cheddar Soup",
+      "item": "recipe-116",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=116"
+    },
+    {
+      "meal": "LUNCH",
+      "station": "Seasonal Sides",
+      "name": "Roasted Fingerling Potato",
+      "item": "recipe-7338",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=7338"
+    },
+    {
+      "meal": "LUNCH",
+      "station": "Seasonal Sides",
+      "name": "Roasted Brussels Sprouts",
+      "item": "recipe-6905",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6905"
+    },
+    {
+      "meal": "LUNCH",
+      "station": "Seasonal Sides",
+      "name": "Pan Roasted Mushrooms with Onions",
+      "item": "recipe-6903",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=6903"
+    },
+    {
+      "meal": "LUNCH",
+      "station": "Field Greens Bar",
+      "name": "Ranch Dressing",
+      "item": "recipe-3210",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=3210"
+    },
+    {
+      "meal": "LUNCH",
+      "station": "Field Greens Bar",
+      "name": "Caesar Salad Dressing",
+      "item": "recipe-112",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=112"
+    },
+    {
+      "meal": "LUNCH",
+      "station": "Field Greens Bar",
+      "name": "Grilled Rosemary Chicken Breast",
+      "item": "recipe-142",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=142"
+    },
+    {
+      "meal": "LUNCH",
+      "station": "Field Greens Bar",
+      "name": "Salad Bar",
+      "item": "recipe-5939",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=5939"
+    },
+    {
+      "meal": "LUNCH",
+      "station": "Market Salads & Fruit",
+      "name": "Watermelon",
+      "item": "recipe-465",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=465"
+    },
+    {
+      "meal": "LUNCH",
+      "station": "Market Salads & Fruit",
+      "name": "Pineapple",
+      "item": "recipe-813",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=813"
+    },
+    {
+      "meal": "LUNCH",
+      "station": "Market Salads & Fruit",
+      "name": "Cantaloupe",
+      "item": "recipe-463",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=463"
+    },
+    {
+      "meal": "LUNCH",
+      "station": "The Sweet Stop",
+      "name": "Chocolate Cupcake",
+      "item": "recipe-280",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=280"
+    },
+    {
+      "meal": "LUNCH",
+      "station": "The Sweet Stop",
+      "name": "Classic Chocolate Chip Cookie",
+      "item": "recipe-5479",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=5479"
+    },
+    {
+      "meal": "LUNCH",
+      "station": "The Sweet Stop",
+      "name": "Coconut Cream Pie",
+      "item": "recipe-4825",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=4825"
+    },
+    {
+      "meal": "LUNCH",
+      "station": "The Sweet Stop",
+      "name": "Blondie w/ Walnuts",
+      "item": "recipe-255",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=255"
+    },
+    {
+      "meal": "LUNCH",
+      "station": "The Sweet Stop",
+      "name": "Pumpkin Mousse",
+      "item": "recipe-4923",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=4923"
+    },
+    {
+      "meal": "LUNCH",
+      "station": "The Sweet Stop",
+      "name": "Deep Dish Blackout Cake",
+      "item": "recipe-229",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=229"
+    },
+    {
+      "meal": "LUNCH",
+      "station": "The Sweet Stop",
+      "name": "Yogurt Bar",
+      "item": "recipe-9599",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=9599"
+    },
+    {
+      "meal": "LUNCH",
+      "station": "The Sweet Stop",
+      "name": "Ice Cream & Frozen Yogurt Bar",
+      "item": "recipe-9600",
+      "source_url": "https://dining.ucla.edu/menu-item/?recipe=9600"
+    }
+  ]
+}

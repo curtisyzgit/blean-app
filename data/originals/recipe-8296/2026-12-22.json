@@ -1,0 +1,53 @@
+{
+  "item": "recipe-8296",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=8296",
+  "collected_at": "2026-12-22T21:33:22.990Z",
+  "kind": "dish",
+  "name": "Vegan Chicken Caesar Wrap",
+  "badges": [
+    "Vegan",
+    "Low-Carbon-Footprint",
+    "Contains Fish",
+    "Contains Soy",
+    "Contains Gluten",
+    "Contains Wheat",
+    "Contains Alcohol"
+  ],
+  "published": {
+    "serving_size": "11.18oz",
+    "calories": 801,
+    "protein_g": 23.57,
+    "carbs_g": 68.4,
+    "fat_g": 49.04,
+    "allergens": [
+      "Fish",
+      "Soy",
+      "Gluten",
+      "Wheat",
+      "Alcohol"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "49.04g",
+    "Saturated Fat": "6.56g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "1392.3mg",
+    "Total Carbohydrate": "68.4g",
+    "Dietary Fiber": "3.04g",
+    "Sugars": "1.9g",
+    "Includes Added Sugars": "0.22g",
+    "Protein": "23.57g",
+    "Calcium": "208.33mg",
+    "Iron": "4.78mg",
+    "Potassium": "389.09mg",
+    "Vitamin A": "247.26µg",
+    "Vitamin B6": "0.1mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "4.69mg",
+    "Vitamin D": "0µg",
+    "Calories": "801",
+    "Serving Size": "11.18oz",
+    "Allergens": "Fish, Soy, Gluten, Wheat, Alcohol"
+  }
+}

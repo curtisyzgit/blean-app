@@ -1,0 +1,45 @@
+{
+  "item": "recipe-7560",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=7560",
+  "collected_at": "2026-12-22T21:35:11.283Z",
+  "kind": "dish",
+  "name": "Diced Tofu",
+  "badges": [
+    "Vegan",
+    "Low-Carbon-Footprint",
+    "Contains Soy"
+  ],
+  "published": {
+    "serving_size": "1oz",
+    "calories": 34,
+    "protein_g": 2.99,
+    "carbs_g": 1.33,
+    "fat_g": 1.99,
+    "allergens": [
+      "Soy"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "1.99g",
+    "Saturated Fat": "0.33g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "1.66mg",
+    "Total Carbohydrate": "1.33g",
+    "Dietary Fiber": "0g",
+    "Sugars": "0g",
+    "Includes Added Sugars": "0g",
+    "Protein": "2.99g",
+    "Calcium": "49.76mg",
+    "Iron": "0.33mg",
+    "Potassium": "56.4mg",
+    "Vitamin A": "0µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0µg",
+    "Calories": "34",
+    "Serving Size": "1oz",
+    "Allergens": "Soy"
+  }
+}

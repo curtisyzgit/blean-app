@@ -1,0 +1,44 @@
+{
+  "item": "recipe-6570",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=6570",
+  "collected_at": "2026-12-22T21:34:30.048Z",
+  "kind": "dish",
+  "name": "Lowfat Milk",
+  "badges": [
+    "Vegetarian",
+    "Contains Dairy"
+  ],
+  "published": {
+    "serving_size": "8oz",
+    "calories": 96,
+    "protein_g": 7.35,
+    "carbs_g": 11.74,
+    "fat_g": 1.84,
+    "allergens": [
+      "Dairy"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "1.84g",
+    "Saturated Fat": "1.11g",
+    "Trans Fat": "0g",
+    "Cholesterol": "10.99mg",
+    "Sodium": "117.39mg",
+    "Total Carbohydrate": "11.74g",
+    "Dietary Fiber": "0g",
+    "Sugars": "10.99g",
+    "Includes Added Sugars": "0g",
+    "Protein": "7.35g",
+    "Calcium": "278.8mg",
+    "Iron": "0mg",
+    "Potassium": "374.17mg",
+    "Vitamin A": "0µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "1.84µg",
+    "Calories": "96",
+    "Serving Size": "8oz",
+    "Allergens": "Dairy"
+  }
+}

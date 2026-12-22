@@ -1,0 +1,44 @@
+{
+  "item": "recipe-8475",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=8475",
+  "collected_at": "2026-12-22T21:30:12.048Z",
+  "kind": "dish",
+  "name": "Mango Mint",
+  "badges": [
+    "Vegan",
+    "Low-Carbon-Footprint"
+  ],
+  "published": {
+    "serving_size": "18.29oz",
+    "calories": 350,
+    "protein_g": 3.21,
+    "carbs_g": 89.68,
+    "fat_g": 0.98,
+    "allergens": [
+      "None"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "0.98g",
+    "Saturated Fat": "0.26g",
+    "Trans Fat": "0g",
+    "Cholesterol": "0mg",
+    "Sodium": "31.1mg",
+    "Total Carbohydrate": "89.68g",
+    "Dietary Fiber": "6.48g",
+    "Sugars": "82.53g",
+    "Includes Added Sugars": "64.8g",
+    "Protein": "3.21g",
+    "Calcium": "150.96mg",
+    "Iron": "7.88mg",
+    "Potassium": "514.51mg",
+    "Vitamin A": "201.5µg",
+    "Vitamin B6": "0.26mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "55.78mg",
+    "Vitamin D": "0µg",
+    "Calories": "350",
+    "Serving Size": "18.29oz",
+    "Allergens": "None"
+  }
+}

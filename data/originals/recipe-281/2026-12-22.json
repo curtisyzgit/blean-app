@@ -1,0 +1,53 @@
+{
+  "item": "recipe-281",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=281",
+  "collected_at": "2026-12-22T22:09:34.481Z",
+  "kind": "dish",
+  "name": "White Cupcake",
+  "badges": [
+    "Vegetarian",
+    "Halal",
+    "Contains Dairy",
+    "Contains Gluten",
+    "Contains Eggs",
+    "Contains Wheat",
+    "Contains Soy"
+  ],
+  "published": {
+    "serving_size": "3.51oz",
+    "calories": 336,
+    "protein_g": 2.99,
+    "carbs_g": 28.21,
+    "fat_g": 24.51,
+    "allergens": [
+      "Dairy",
+      "Gluten",
+      "Eggs",
+      "Wheat",
+      "Soy"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "24.51g",
+    "Saturated Fat": "12.61g",
+    "Trans Fat": "0.04g",
+    "Cholesterol": "40.13mg",
+    "Sodium": "140.71mg",
+    "Total Carbohydrate": "28.21g",
+    "Dietary Fiber": "0.24g",
+    "Sugars": "16.08g",
+    "Includes Added Sugars": "5.32g",
+    "Protein": "2.99g",
+    "Calcium": "46.41mg",
+    "Iron": "0.65mg",
+    "Potassium": "43.5mg",
+    "Vitamin A": "4.55µg",
+    "Vitamin B6": "0.01mg",
+    "Vitamin B12": "0.02µg",
+    "Vitamin C": "0.06mg",
+    "Vitamin D": "0.27µg",
+    "Calories": "336",
+    "Serving Size": "3.51oz",
+    "Allergens": "Dairy, Gluten, Eggs, Wheat, Soy"
+  }
+}

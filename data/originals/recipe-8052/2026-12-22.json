@@ -1,0 +1,43 @@
+{
+  "item": "recipe-8052",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=8052",
+  "collected_at": "2026-12-22T21:35:06.131Z",
+  "kind": "dish",
+  "name": "Tuna",
+  "badges": [
+    "Contains Fish"
+  ],
+  "published": {
+    "serving_size": "1oz",
+    "calories": 31,
+    "protein_g": 6.64,
+    "carbs_g": 0,
+    "fat_g": 0.33,
+    "allergens": [
+      "Fish"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "0.33g",
+    "Saturated Fat": "0.17g",
+    "Trans Fat": "0g",
+    "Cholesterol": "11.61mg",
+    "Sodium": "92.9mg",
+    "Total Carbohydrate": "0g",
+    "Dietary Fiber": "0g",
+    "Sugars": "0g",
+    "Includes Added Sugars": "0g",
+    "Protein": "6.64g",
+    "Calcium": "0mg",
+    "Iron": "0.43mg",
+    "Potassium": "46.45mg",
+    "Vitamin A": "0µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0.76µg",
+    "Calories": "31",
+    "Serving Size": "1oz",
+    "Allergens": "Fish"
+  }
+}

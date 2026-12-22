@@ -1,0 +1,53 @@
+{
+  "item": "recipe-1088",
+  "source_url": "https://dining.ucla.edu/menu-item/?recipe=1088",
+  "collected_at": "2026-12-22T21:21:41.039Z",
+  "kind": "dish",
+  "name": "Pecan Pie",
+  "badges": [
+    "Vegetarian",
+    "Halal",
+    "Contains Tree-Nuts",
+    "Contains Gluten",
+    "Contains Eggs",
+    "Contains Wheat",
+    "Contains Soy"
+  ],
+  "published": {
+    "serving_size": "4.5oz",
+    "calories": 529,
+    "protein_g": 4.99,
+    "carbs_g": 62.76,
+    "fat_g": 29.89,
+    "allergens": [
+      "Tree-Nuts",
+      "Gluten",
+      "Eggs",
+      "Wheat",
+      "Soy"
+    ]
+  },
+  "as_printed": {
+    "Total Fat": "29.89g",
+    "Saturated Fat": "8.96g",
+    "Trans Fat": "0g",
+    "Cholesterol": "54.79mg",
+    "Sodium": "637.5mg",
+    "Total Carbohydrate": "62.76g",
+    "Dietary Fiber": "1.99g",
+    "Sugars": "22.91g",
+    "Includes Added Sugars": "22.91g",
+    "Protein": "4.99g",
+    "Calcium": "24.9mg",
+    "Iron": "0.99mg",
+    "Potassium": "104.59mg",
+    "Vitamin A": "0µg",
+    "Vitamin B6": "0mg",
+    "Vitamin B12": "0µg",
+    "Vitamin C": "0mg",
+    "Vitamin D": "0µg",
+    "Calories": "529",
+    "Serving Size": "4.5oz",
+    "Allergens": "Tree-Nuts, Gluten, Eggs, Wheat, Soy"
+  }
+}
