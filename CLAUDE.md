@@ -1,14 +1,35 @@
-# Blean
+# Bruin Lean
 
-Blean is a mobile-first website that plans a full day of eating at UCLA to hit a
+Bruin Lean is a mobile-first website that plans a full day of eating at UCLA to hit a
 calorie and protein target. It gives 3 different options for the day based on
 food preferences, which meals the user is having, and where each one is (the Hill or
-Ackerman), with swap buttons on each item. On screen, say "options", not "plans". Later, students can optionally upload photos of their food
+Ackerman), with swap buttons on each item. On screen, say "options", not "plans". Students can optionally upload photos of their food
 to help improve accuracy.
 
+The name on screen is always "Bruin Lean". The folder, the GitHub project, the web address and names inside
+the code still say `blean`, its short form. Leave those alone.
+
 **The main selling point is the Claude box:** one text box where a user can say anything,
-and Claude makes really good options for their day from it. It isn't built yet (see
-`IDEAS.md`). Design everything else to support it.
+and Claude makes really good options for their day from it. Design everything else to support it.
+
+## Where things stand (December 23, 2026)
+
+**Done, on the `full-site` branch:** the Claude box, food photos, UCLA sign-in, limits, calendar, guides, food editor and
+the full redesign. All of it works in practice mode on this computer. The live site (blean.vercel.app) still runs the
+first version from `main`.
+
+**Left, for the owner:**
+- Create the database, Google sign-in and Claude accounts (`SETUP.md`). Real Claude, real sign-in and a real iPhone are untested,
+  and we don't know yet if UCLA lets student accounts sign in to outside apps.
+- Write the words for `app/story.jsx`.
+- Paste in Taco Bell's official nutrition page, so its foods can be added.
+- Before sharing widely, ask UCLA about the name "Bruin", and UCLA Dining and Panda about using their numbers.
+
+**Left, for Claude:**
+- Get new menus onto the live site daily. They're only saved on the owner's Mac, and the live ones end December 27.
+- Once the Claude key exists, compare the three models and let the owner pick (costs up to about $4, so ask first).
+- Collect the full dining hall menus when they return around January 4 (a one-time task is scheduled for that morning).
+- Merge `full-site` into `main` when the owner says so. That changes the live site.
 
 ## Rules
 
@@ -18,6 +39,38 @@ and Claude makes really good options for their day from it. It isn't built yet (
   correction separately. Never overwrite the original.
 
 - For every meal at Panda Express or Taco Bell, show "No meal swipes".
+
+## Design
+
+The owner picked all of this and cares a lot about it. Look at real screens, on a phone and a computer, before calling
+any change done, and ask about new design choices.
+
+- **Look: "orange sunrise".** A blue sky that blends ultramarine `#2E4AD1`, aqua `#8CEAEF` and white in OKLCH, with eased
+  steps and light grain. A curved white horizon, with a painted orange rising behind it like the sun. Real pictures, not icons.
+- **Type:** Pathway Extreme for headings, Work Sans for text, Azeret Mono for labels and main buttons. Headings stay small.
+- **No boxes or thin lines around things.** See-through borders, blue-tinted shadows, lots of space, one strong blue button
+  at a time. Button words never wrap.
+- **Motion:** smooth, with a few big moments: the sunrise, the calorie and protein digits popping in, the gooey plus menu, and
+  fruit gliding between pages. Never under 24 frames a second, and everything still works with "reduce motion" on.
+- **Home page:** goal, meals, diet and day live inside the text box. No calorie or protein numbers until there are options.
+  An empty box shows options right away with no sign-in. A typed message goes straight to UCLA sign-in, then carries on by itself.
+- **Pictures:** free-to-use files only, credited at `/credits` with their license. Ask before downloading any.
+- The words under the home page (`app/story.jsx`) are placeholders until the owner writes their own.
+
+## The Claude box and photos
+
+- Claude only fills in a fixed form (`lib/box.mjs`, `lib/photos.mjs`). Our code checks it,
+  does all the math and writes every sentence on screen. Never show Claude's own words.
+- Only signed-in UCLA Google accounts can use them. Menus, settings, options and swaps are open to everyone.
+- Limits are in `lib/settings.mjs`: 10 a day per person (messages and photos together), $2 a day
+  and $25 a month for the whole site. Don't raise them without asking.
+- Photos are never saved, only the numbers. Messages are never saved either.
+- Bruin Lean counts plain UCLA meats 25% higher (`lib/estimates.mjs`). Photos from 5 or more people can
+  replace that. Always show the published number next to our estimate.
+- Keys live only in Vercel's settings or `.env.local`. Setup steps are in `SETUP.md`.
+- On this computer, without keys, it runs in practice mode: pretend sign-in, pretend Claude, and a
+  database in `.data/`.
+- After changing the rules or form Claude gets, run `npm run compare-models -- --spend`. It costs money, so ask first.
 
 ## Working with the owner
 
@@ -43,14 +96,22 @@ and Claude makes really good options for their day from it. It isn't built yet (
 
 ## Where things are
 
-- `npm run dev` opens Blean at http://127.0.0.1:3100 (`/` options, `/foods` editor, `/learn` links).
+- `npm run dev` opens Bruin Lean at http://127.0.0.1:3100: `/` box and options, `/calendar` saved days and account,
+  `/numbers` guides ("Know your numbers"), `/foods` list and editor, `/privacy`, `/credits`.
+- Home page: `app/planner.jsx` runs it, `app/box.jsx` is the text box, `app/panels.jsx` its settings, `app/option.jsx` the
+  results, `app/scene.jsx` and `app/sky.js` the sky, `app/story.jsx` what's below.
+- `app/numbers/topics.js` has every guide's words and links. Styles are in `app/globals.css` (shared), `app/home.css` and `app/pages.css`.
+- `lib/days.mjs` saves days to the calendar and adds them up again from the menu, never from what the browser sends.
+- `app/proof.js` is Vercel's bot check. It only covers requests that use Claude, and never blocks one if it can't load.
+- Every choice, from the box, a tag, settings or a photo, becomes one request (`lib/request.mjs`). `app/actions.js` handles them.
+- `lib/tastes.mjs` says what each craving means, `lib/tags.mjs` has the tags, questions and fixed messages.
+- `lib/limits.mjs` counts uses and money, `lib/person.mjs` handles sign-in, `lib/db.mjs` is the database.
 - `lib/goals.mjs` lists the optional goals (carbs, fat, fiber, added sugar, saturated fat).
 - `lib/planner.mjs` makes the options, `lib/classify.mjs` sorts foods into types,
   `lib/dislikes.mjs` matches dislikes, `lib/foods.mjs` reads and saves food data.
 - `data/README.md` explains the data files. Changes go in `corrections.json`, added
   foods in `custom-foods.json`. Never edit `originals`, `ingredients` or `menus`.
-- The food editor only works in `npm run dev`. A published site needs logins and a
-  database before it can be edited there.
+- The food editor only works in `npm run dev`. Signing in on the live site doesn't unlock it.
 - `npm run collect-all` saves every date UCLA offers. It runs daily as a scheduled task.
 - Run `npm test` after changing any code.
 

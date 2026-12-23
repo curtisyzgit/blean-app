@@ -11,7 +11,7 @@
     "checked_on": "2026-12-22",
     "says": "Listed as not accepting the meal swipe exchange."
   },
-  "note": "Blean doesn't have Panda's ingredients, so dislikes are matched by dish name only. Panda says any dish may contain any major allergen.",
+  "note": "We don't have Panda's ingredients, so dislikes are matched by dish name only. Panda says any dish may contain any major allergen.",
   "closed": [
     {
       "from": "2026-12-22",

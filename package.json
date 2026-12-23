@@ -8,19 +8,31 @@
   },
   "scripts": {
     "dev": "next dev -H 127.0.0.1 -p 3100",
-    "build": "next build",
+    "build": "node scripts/setup-db.mjs && next build",
     "start": "next start -H 127.0.0.1 -p 3100",
     "collect": "node scripts/collect-menus.mjs",
     "collect-all": "node scripts/collect-menus.mjs --all-days",
     "check-data": "node scripts/check-data.mjs",
+    "compare-models": "node --env-file-if-exists=.env.local scripts/compare-models.mjs",
     "test": "node --test"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0",
+    "better-auth": "^1.7.31",
+    "botid": "^1.5.17",
     "next": "^16.5.3",
+    "pg": "^8.23.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
+    "@electric-sql/pglite": "^0.6.4",
     "cheerio": "^1.0.0"
-  }
+  },
+  "browserslist": [
+    "chrome 111",
+    "edge 111",
+    "firefox 128",
+    "safari 16.4"
+  ]
 }
