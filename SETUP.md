@@ -1,7 +1,8 @@
 # Turning on the Claude box
 
 The site already works without any of this. Until these steps are done, the live site
-shows menus, settings, options and swaps, and the box says it isn't set up yet.
+shows menus, settings, options and swaps, and hides sign-in, typing, photos and the calendar.
+Sign-in and the calendar appear after steps 1 and 2, and typing and photos after step 3.
 
 You need three accounts. Make them yourself, and **never paste a key or password into a
 chat, the code or GitHub**. Keys only go in Vercel: your project → Settings →

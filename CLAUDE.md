@@ -14,9 +14,11 @@ and Claude makes really good options for their day from it. Design everything el
 
 ## Where things stand (December 23, 2026)
 
-**Done, on the `full-site` branch:** the Claude box, food photos, UCLA sign-in, limits, calendar, guides, food editor and
-the full redesign. All of it works in practice mode on this computer. The live site (blean.vercel.app) still runs the
-first version from `main`.
+**Live at blean.vercel.app, from `main`:** the full redesign, with menus, settings, options, swaps, guides and the food list.
+Pushing to `main` changes the live site.
+
+**Built, but hidden on the live site until its keys exist:** the Claude box, food photos, UCLA sign-in, limits and calendar.
+They work in practice mode on this computer.
 
 **Left, for the owner:**
 - Create the database, Google sign-in and Claude accounts (`SETUP.md`). Real Claude, real sign-in and a real iPhone are untested,
@@ -29,7 +31,7 @@ first version from `main`.
 - Get new menus onto the live site daily. They're only saved on the owner's Mac, and the live ones end December 27.
 - Once the Claude key exists, compare the three models and let the owner pick (costs up to about $4, so ask first).
 - Collect the full dining hall menus when they return around January 4 (a one-time task is scheduled for that morning).
-- Merge `full-site` into `main` when the owner says so. That changes the live site.
+- Merge to `main` only when the owner says so. That changes the live site.
 
 ## Rules
 
@@ -72,7 +74,11 @@ any change done, and ask about new design choices.
 - Bruin Lean counts plain UCLA meats 25% higher (`lib/estimates.mjs`). Photos from 5 or more people can
   replace that. Always show the published number next to our estimate.
 - Keys live only in Vercel's settings or `.env.local`. Setup steps are in `SETUP.md`.
-- On this computer, without keys, it runs in practice mode: pretend sign-in, pretend Claude, and a
+- `lib/ready.mjs` decides what's switched on. Without the database, Google and secret keys, nothing about accounts shows. Without
+  those and the Claude key, there's no typing or photos, just the settings. Everything returns by itself once the keys are added
+  and the site is redeployed. Never show a feature that can't work.
+- To check the site without keys, run `npm run build`, then start `blean-built` from `.claude/launch.json` (port 3101).
+- On this computer, without keys, it run in practice mode: pretend sign-in, pretend Claude, and a
   database in `.data/`.
 - After changing the rules or form Claude gets, run `npm run compare-models -- --spend`. It costs money, so ask first.
 

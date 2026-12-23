@@ -233,7 +233,7 @@ export default function Planner({ dishes, dates, today, restaurants, who, box, s
   const clearReply = useCallback(() => setReply(null), []);
 
   const docked = stage === 'options' && Boolean(answer);
-  const mode = busy ? 'busy' : !docked ? 'get' : message.trim() || changed || !signInWith ? 'update' : saving ? 'saving' : saved === signature ? 'saved' : 'save';
+  const mode = busy ? 'busy' : !docked ? 'get' : message.trim() || changed ? 'update' : !signInWith ? 'none' : saving ? 'saving' : saved === signature ? 'saved' : 'save';
   const again = (change) => plansFor({ ...nextRequest(), picks: [], skip: [], ...change });
   const photo = box !== 'off' && date === today && {
     date, signedIn: who.signedIn, practice: box === 'practice',
@@ -253,7 +253,7 @@ export default function Planner({ dishes, dates, today, restaurants, who, box, s
       )}
       <div className="middle">
         <h1 inert={docked}><Words text="What do you feel like eating?" from={100} /></h1>
-        <Box handle={boxHandle} docked={docked} away={away} mode={mode} message={message} setMessage={setMessage} onSend={send} onSave={save} asked={asked}
+        <Box handle={boxHandle} typing={box !== 'off'} docked={docked} away={away} mode={mode} message={message} setMessage={setMessage} onSend={send} onSave={save} asked={asked}
           reply={reply} clearReply={clearReply} onAnswer={(question, n) => plansFor(answerQuestion(nextRequest(), question, n))}
           form={form} edit={edit} dates={dates} today={today} restaurants={restaurants} open={open} />
       </div>
@@ -268,7 +268,7 @@ export default function Planner({ dishes, dates, today, restaurants, who, box, s
       </div>
       <SwapSheet swap={swap} request={request} onChoose={choose} onClose={closeSwap} />
     </section>
-    <Story dishes={dishes}><Sliders form={form} edit={edit} busy={busy} onGo={sendFromBelow} /></Story>
+    <Story dishes={dishes} typing={box !== 'off'} calendar={Boolean(signInWith)}><Sliders form={form} edit={edit} busy={busy} onGo={sendFromBelow} /></Story>
     </>
   );
 }

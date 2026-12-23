@@ -3,6 +3,7 @@ import { claudeStatus } from '../lib/claude.mjs';
 import { loadRestaurants, savedDates } from '../lib/foods.mjs';
 import { today as todayInLA } from '../lib/limits.mjs';
 import { signInWith } from '../lib/person.mjs';
+import { accountsOn, typingOn } from '../lib/ready.mjs';
 import { menuOn } from '../lib/today.mjs';
 import Planner from './planner';
 import { whoIsHere } from './who';
@@ -25,13 +26,13 @@ export default async function Page({ searchParams }) {
   const upcoming = all.filter((d) => d >= today);
   const dates = upcoming.length ? upcoming : all.slice(-1);
   if (!dates.length) return <p>No menus saved yet.</p>;
-  const box = !signInWith() || claudeStatus() === 'off' ? 'off' : claudeStatus();
+  const box = typingOn() ? claudeStatus() : 'off';
   // Quiet days have very few dishes, so look a few days ahead for more.
   let dishes = [];
   for (const d of dates) { dishes = await dishesOn(d); if (dishes.length >= 5) break; }
   return (
-    <Planner dishes={dishes} dates={dates} today={today} who={{ signedIn, profile }} box={box} signInWith={signInWith()} deleted={Boolean(search.deleted)} day={dates.includes(search.day) ? search.day : dates[0]} open={search.open === 'goal' ? 'goal' : null}
-      problem={search.error ? { error: String(search.error), error_description: String(search.error_description ?? '') } : null}
+    <Planner dishes={dishes} dates={dates} today={today} who={{ signedIn, profile }} box={box} signInWith={signInWith()} deleted={accountsOn() && Boolean(search.deleted)} day={dates.includes(search.day) ? search.day : dates[0]} open={search.open === 'goal' ? 'goal' : null}
+      problem={accountsOn() && search.error ? { error: String(search.error), error_description: String(search.error_description ?? '') } : null}
       restaurants={restaurants.map((r) => ({ name: r.name, area: r.area, noMealSwipes: r.acceptsMealSwipes === false, hasFoods: r.items.length > 0 }))} />
   );
 }

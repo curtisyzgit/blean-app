@@ -78,7 +78,9 @@
 [data-docked] .box-line { display: flex; align-items: flex-end; gap: 4px; }
 [data-docked] .box-field { flex: 1; min-width: 0; min-height: 0; padding: 0 8px; font-size: 17px; } [data-docked] textarea { min-height: 0; max-height: 118px; padding: 12.5px 0; }
 [data-docked] :is(.ghost, .dissolve, .thinking) { inset: 12.5px 8px auto; } [data-docked] .ghost { overflow: hidden; mask-image: linear-gradient(90deg, #000 calc(100% - 28px), transparent); } [data-docked] .ghost :is(.change, .change-in, .change-out) { white-space: nowrap; }
-[data-docked] .cta { height: 48px; padding: 0 20px; } [data-docked] .tune { width: 48px; height: 48px; background: none; }
+[data-docked] .cta { height: 48px; padding: 0 20px; }
+/* Until sign-in and Claude are set up there's nothing to type in, only the settings. */
+.box-change { flex: 1; display: flex; align-items: center; gap: 13px; height: 48px; padding: 0 14px; border-radius: 99px; font-size: 17px; font-weight: 500; color: var(--ultra); } .box[data-plain][data-docked]:not(:has(.cta, .box-panel, .box-field)) { width: fit-content; } .box[data-plain][data-docked]:not(:has(.cta)) .box-change { padding-right: 24px; } [data-docked] .tune { width: 48px; height: 48px; background: none; }
 [data-docked] .box-panel { padding: 8px 8px 16px; } [data-docked] .tabs { justify-content: center; margin-bottom: 16px; } [data-docked] .reply { padding-top: 10px; }
 @media (max-width: 640px) { [data-docked] .cta { padding: 0 17px; } [data-docked] .cta:not([data-mode=saved]) .icon-swap { display: none; } }
 

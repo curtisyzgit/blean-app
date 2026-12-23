@@ -2,6 +2,7 @@ import { Suspense } from 'react';
 import { Azeret_Mono, Pathway_Extreme, Work_Sans } from 'next/font/google';
 import { claudeStatus } from '../lib/claude.mjs';
 import { signInWith } from '../lib/person.mjs';
+import { accountsOn, typingOn } from '../lib/ready.mjs';
 import Footer from './footer';
 import Top from './top';
 import { whoIsHere } from './who';
@@ -16,7 +17,7 @@ const mono = Azeret_Mono({ subsets: ['latin'], weight: '400', variable: '--font-
 
 export const metadata = {
   title: { default: 'Bruin Lean', template: '%s · Bruin Lean' },
-  description: 'Say what you feel like eating at UCLA and get three options for your day that hit your calories and protein.',
+  description: typingOn() ? 'Say what you feel like eating at UCLA and get three options for your day that hit your calories and protein.' : 'Get three options for a day of eating at UCLA that hit your calories and protein.',
   applicationName: 'Bruin Lean',
   openGraph: { siteName: 'Bruin Lean', type: 'website', locale: 'en_US' },
 };
@@ -24,14 +25,14 @@ export const viewport = { width: 'device-width', initialScale: 1, viewportFit: '
 
 async function TopForYou() {
   const { signedIn, name, left } = await whoIsHere();
-  return <Top who={{ signedIn, name, left }} signInWith={signInWith()} practice={signInWith() === 'practice' || claudeStatus() === 'practice'} />;
+  return <Top who={{ signedIn, name, left }} signInWith={signInWith()} calendar={accountsOn()} practice={signInWith() === 'practice' || claudeStatus() === 'practice'} />;
 }
 
 export default function Layout({ children }) {
   return (
     <html lang="en" data-scroll-behavior="smooth" className={`${head.variable} ${body.variable} ${mono.variable}`}>
       <body>
-        <Suspense fallback={<Top />}><TopForYou /></Suspense>
+        <Suspense fallback={<Top calendar={accountsOn()} />}><TopForYou /></Suspense>
         <main>{children}</main>
         <Footer />
       </body>

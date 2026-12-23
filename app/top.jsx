@@ -41,7 +41,7 @@ function useScroll(path) {
 }
 
 /** A plus that drips open into a menu. The liquid effect is only on while it moves. */
-function Menu({ who, signInWith, path, practice }) {
+function Menu({ who, signInWith, path, calendar, practice }) {
   const [open, setOpen] = useState(false);
   const [moving, setMoving] = useState(false);
   const [tall, setTall] = useState(0);
@@ -76,7 +76,7 @@ function Menu({ who, signInWith, path, practice }) {
       <button type="button" className="plus" aria-expanded={open} aria-controls="menu" aria-label={open ? 'Close menu' : 'Menu'} onClick={() => turn(!open)}><Icon name="more" size={20} /></button>
       <div className="menu-list" id="menu" ref={list} inert={!open}>
         <nav aria-label="Main">
-          {PAGES.map(([href, name, fruit], i) => (
+          {PAGES.filter(([href]) => calendar || href !== '/calendar').map(([href, name, fruit], i) => (
             <Link key={href} href={href} style={{ '--i': i }} aria-current={path === href ? 'page' : undefined} onClick={() => turn(false)}>
               <img src={`/art/${fruit}-small.webp`} alt="" width="34" height="34" loading="lazy" />{name}
             </Link>
@@ -93,7 +93,8 @@ function Menu({ who, signInWith, path, practice }) {
   );
 }
 
-export default function Top({ who, signInWith, practice }) {
+/** calendar: whether to link to it. It needs accounts to be set up. */
+export default function Top({ who, signInWith, calendar, practice }) {
   const path = usePathname();
   const { tone, solid, reading } = useScroll(path);
   return (
@@ -102,7 +103,7 @@ export default function Top({ who, signInWith, practice }) {
       <div className="top-group">
         {who?.signedIn && <Link href="/calendar" className="avatar" aria-label={`${who.name}, open your calendar`}>{who.name.trim()[0]?.toUpperCase() ?? 'B'}</Link>}
         {who && !who.signedIn && signInWith && <SignInButton way={signInWith} back={path} className="top-in">Sign in</SignInButton>}
-        <Menu who={who} signInWith={signInWith} path={path} practice={practice} />
+        <Menu who={who} signInWith={signInWith} path={path} calendar={calendar} practice={practice} />
       </div>
       <svg width="0" height="0" style={{ position: 'absolute' }} aria-hidden="true"><filter id="goo" colorInterpolationFilters="sRGB" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="8" /><feColorMatrix values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 26 -11" /></filter></svg>
     </header>

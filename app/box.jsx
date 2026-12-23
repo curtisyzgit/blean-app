@@ -49,9 +49,10 @@ function Support() {
 
 /**
  * The one box for everything. Big in the middle at first, then it settles at the bottom.
- * mode: what the main button does now: 'get' | 'busy' | 'update' | 'save' | 'saving' | 'saved'.
+ * mode: what the main button does now: 'get' | 'busy' | 'update' | 'save' | 'saving' | 'saved', or 'none' to hide it.
+ * typing: false until sign-in and Claude are set up. Then there's nothing to type in, only the settings.
  */
-export default function Box({ handle, docked, away, mode, message, setMessage, onSend, onSave, onAnswer, reply, clearReply, form, edit, dates, today, restaurants, asked, open = null }) {
+export default function Box({ handle, typing, docked, away, mode, message, setMessage, onSend, onSave, onAnswer, reply, clearReply, form, edit, dates, today, restaurants, asked, open = null }) {
   const [tab, setTab] = useState(open);
   const [focused, setFocused] = useState(false);
   const [gone, setGone] = useState(null);
@@ -64,8 +65,8 @@ export default function Box({ handle, docked, away, mode, message, setMessage, o
     /** Remembers where the box is, so it can glide from there after it moves. */
     leave() { before.current = box.current.getBoundingClientRect(); },
     /** Puts the panel away and, if there were words, lets them dissolve. */
-    sent(text) { setTab(null); if (text) setGone({ text, at: Date.now() }); field.current.blur(); },
-    focus: () => field.current.focus(),
+    sent(text) { setTab(null); if (text) setGone({ text, at: Date.now() }); field.current?.blur(); },
+    focus: () => field.current?.focus(),
   }));
   useLayoutEffect(() => {
     const was = before.current;
@@ -80,6 +81,7 @@ export default function Box({ handle, docked, away, mode, message, setMessage, o
     for (const part of box.current.children) part.animate([{ opacity: 0, filter: 'blur(4px)' }, { opacity: 0, filter: 'blur(4px)', offset: 0.35 }, { opacity: 1, filter: 'blur(0)' }], { duration: 620, easing: 'ease-out' });
   }, [docked]);
   useLayoutEffect(() => {
+    if (!field.current) return;
     field.current.style.height = 'auto';
     field.current.style.height = `${field.current.scrollHeight}px`;
   }, [message, docked]);
@@ -126,29 +128,33 @@ export default function Box({ handle, docked, away, mode, message, setMessage, o
     </div>
   ) : null;
   const label = { get: 'Get options', busy: 'One moment', update: 'Update', save: 'Save this day', saving: 'Saving', saved: 'Saved' }[mode];
-  const main = (
+  const main = mode !== 'none' && (
     <button className="cta" disabled={busy || mode === 'saving'} data-mode={mode}>
       {docked && ['save', 'saving', 'saved'].includes(mode) && <IconSwap names={['save', 'check']} show={mode === 'saved' ? 'check' : 'save'} />}
       <Change id={label} fit>{label}</Change>
     </button>
   );
+  const toggle = () => (tab || reply ? (setTab(null), clearReply()) : setTab('goal'));
+  const tune = <IconSwap names={['tune', 'close']} show={tab || reply ? 'close' : 'tune'} />;
   const empty = !message && !gone && !busy;
 
   return (
-    <form ref={box} className="box" data-docked={docked || undefined} data-away={away || undefined} onSubmit={send} aria-label="Plan your day">
+    <form ref={box} className="box" data-docked={docked || undefined} data-away={away || undefined} data-plain={!typing || undefined} onSubmit={send} aria-label="Plan your day">
       {docked && <Grow>{more}</Grow>}
-      <div className="box-line">
-        {docked && <button type="button" className="round tune" aria-expanded={Boolean(tab)} aria-label="Goal, meals, diet and day" disabled={busy} onClick={() => (tab || reply ? (setTab(null), clearReply()) : setTab('goal'))}><IconSwap names={['tune', 'close']} show={tab || reply ? 'close' : 'tune'} /></button>}
-        <div className="box-field" data-focused={focused || undefined}>
+      {(typing || docked) && <div className="box-line">
+        {docked && typing && <button type="button" className="round tune" aria-expanded={Boolean(tab)} aria-label="Goal, meals, diet and day" disabled={busy} onClick={toggle}>{tune}</button>}
+        {!typing && !busy && <button type="button" className="box-change" aria-expanded={Boolean(tab)} onClick={toggle}>{tune}Change your day</button>}
+        {!typing && busy && <div className="box-field"><Thinking /></div>}
+        {typing && <div className="box-field" data-focused={focused || undefined}>
           {empty && <div className="ghost" aria-hidden="true">{docked ? <Examples key="after" list={FOLLOW_UPS} turning={!focused} /> : <Examples key="first" list={EXAMPLES} turning={!focused} />}</div>}
           <textarea ref={field} rows={docked ? 1 : 2} maxLength={MAX_MESSAGE} value={message} readOnly={busy} enterKeyHint="go" onFocus={() => setFocused(true)} onBlur={() => setFocused(false)} onChange={(e) => setMessage(e.target.value)}
             aria-label={docked ? 'Change anything about these options' : 'Say anything about what you want to eat'}
             onKeyDown={(e) => { if (e.key === 'Enter' && !e.shiftKey && !e.nativeEvent.isComposing) { e.preventDefault(); if (message.trim() || !docked) box.current.requestSubmit(); } }} />
           {gone && <Dissolve key={gone.at} text={gone.text} />}
           {busy && <Thinking asked={asked} />}
-        </div>
+        </div>}
         {docked && main}
-      </div>
+      </div>}
       {!docked && <div className="box-row">{tabs}{main}</div>}
       {!docked && <Grow>{more}</Grow>}
     </form>

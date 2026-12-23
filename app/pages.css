@@ -58,7 +58,7 @@
 .slide input { position: absolute; inset: -4px 0; width: 100%; height: calc(100% + 8px); margin: 0; opacity: 0; cursor: grab; appearance: none; -webkit-appearance: none; touch-action: pan-y; } .slide input:active { cursor: grabbing; }
 .slide input::-webkit-slider-thumb { -webkit-appearance: none; width: 56px; height: 56px; } .slide input::-moz-range-thumb { width: 56px; height: 56px; border: 0; }
 .slide:has(input:active) img { scale: 1.1; } .slide:has(input:focus-visible) .slide-orange { border-radius: 50%; outline: 2.5px solid var(--ultra); outline-offset: 3px; }
-.how { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 88px 32px; max-width: 1180px; margin: 132px auto 0; text-align: center; }
+.how { display: grid; grid-template-columns: repeat(var(--n, 3), minmax(0, 1fr)); gap: 88px 32px; max-width: 1180px; margin: 132px auto 0; text-align: center; }
 .how article { opacity: 0; translate: 0 44px; } .how[data-seen] article { opacity: 1; translate: 0; transition: opacity .7s calc(var(--i) * .12s), translate 1.1s calc(var(--i) * .12s) var(--out); }
 .how h2 { margin-top: 38px; font-size: 24px; } .how article > p { text-wrap: balance; max-width: 292px; margin: 10px auto 0; line-height: 1.5; color: var(--soft); }
 .orbit { position: relative; width: min(320px, 100%); aspect-ratio: 1; margin: 0 auto; }
