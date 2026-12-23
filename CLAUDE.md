@@ -47,13 +47,17 @@ any change done, and ask about new design choices.
 
 - **Look: "orange sunrise".** A blue sky that blends ultramarine `#2E4AD1`, aqua `#8CEAEF` and white in OKLCH, with eased
   steps and light grain. A curved white horizon, with a painted orange rising behind it like the sun. Real pictures, not icons.
-- **Type:** Pathway Extreme for headings, Work Sans for text, Azeret Mono for labels and main buttons. Headings stay small.
+- **Type:** Pathway Extreme for headings, Work Sans for text, Azeret Mono for labels and main buttons. Headings stay small, except food names on the options page.
 - **No boxes or thin lines around things.** See-through borders, blue-tinted shadows, lots of space, one strong blue button
   at a time. Button words never wrap.
 - **Motion:** smooth, with a few big moments: the sunrise, the calorie and protein digits popping in, the gooey plus menu, and
   fruit gliding between pages. Never under 24 frames a second, and everything still works with "reduce motion" on.
-- **Home page:** goal, meals, diet and day live inside the text box. No calorie or protein numbers until there are options.
+- **Home page:** goal, meals, diet and day live inside the text box. The only calorie and protein numbers before there are options
+  are the goal sliders under the first screen (`app/sliders.jsx`), which always match Goal in the box.
   An empty box shows options right away with no sign-in. A typed message goes straight to UCLA sign-in, then carries on by itself.
+- **Options page:** food is the star. Big food names in the order you'd eat them, meals on the left (above, on a phone), and
+  small totals on one line. Options have short, true names like "Big lunch", written by `lib/names.mjs`, never by Claude.
+- **Header:** one full-width bar. Clear at the very top, frosted white once you scroll.
 - **Pictures:** free-to-use files only, credited at `/credits` with their license. Ask before downloading any.
 - The words under the home page (`app/story.jsx`) are placeholders until the owner writes their own.
 

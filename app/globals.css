@@ -87,16 +87,19 @@ button:disabled { cursor: default; }
 @keyframes digit-in { from { opacity: 0; translate: 0 .52em; scale: .7; filter: blur(.12em); } 45% { opacity: 1; filter: none; } }
 @keyframes digit-out { to { opacity: 0; translate: 0 -.4em; filter: blur(.08em); } }
 
-/* Top of the page. */
-.top { position: absolute; z-index: 40; inset: 0 0 auto; }
-.wordmark { position: absolute; left: var(--side); top: 27px; display: flex; align-items: center; gap: 9px; font-size: 21px; color: var(--ultra); }
-.top[data-start=sky] .wordmark { color: #fff; }
-.practice { padding: 4px 8px; margin-left: 2px; border-radius: 99px; font: 400 11px/1 var(--font-mono), monospace; letter-spacing: .02em; background: var(--wash-more); } .top[data-start=sky] .practice { background: oklch(1 0 0 / .17); }
-.top-group { position: fixed; right: calc(var(--side) - 6px); top: 18px; display: flex; gap: 4px; padding: 4px; border-radius: 99px; color: var(--ultra); background: oklch(.94 .024 268 / .84); box-shadow: inset 0 1px 3px oklch(.48 .15 268 / .18); -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px); transition: background .35s, color .35s, box-shadow .35s; }
+/* The bar at the top of every page. It's clear at first, then frosts over once something slides under it. */
+.top { position: fixed; z-index: 40; inset: 0 0 auto; display: flex; align-items: center; justify-content: space-between; height: 72px; padding: 0 calc(var(--side) - 6px) 0 var(--side); }
+/* The frost is its own layer, because blurring the bar itself would upset the menu inside it. */
+.top::before { content: ""; position: absolute; z-index: -1; inset: 0; opacity: 0; background: oklch(1 0 0 / .84); box-shadow: 0 1px 2px oklch(.3 .16 268 / .05), 0 10px 30px -10px oklch(.33 .19 268 / .28); -webkit-backdrop-filter: blur(20px) saturate(1.5); backdrop-filter: blur(20px) saturate(1.5); transition: opacity .3s; pointer-events: none; }
+.top[data-solid]::before { opacity: 1; }
+.wordmark { display: flex; align-items: center; gap: 9px; font-size: 21px; color: var(--ultra); transition: color .3s; }
+.top[data-tone=sky] .wordmark { color: #fff; }
+.practice { padding: 4px 8px; margin-left: 2px; border-radius: 99px; font: 400 11px/1 var(--font-mono), monospace; letter-spacing: .02em; background: var(--wash-more); } .top[data-tone=sky] .practice { background: oklch(1 0 0 / .17); }
+.top-group { display: flex; gap: 4px; padding: 4px; border-radius: 99px; color: var(--ultra); background: oklch(.48 .209 268 / .08); box-shadow: inset 0 1px 3px oklch(.48 .15 268 / .18); transition: background .35s, color .35s, box-shadow .35s; }
 .top[data-tone=sky] .top-group { color: #fff; background: oklch(1 0 0 / .13); box-shadow: inset 0 1px 3px oklch(.2 .12 268 / .35), inset 0 0 0 1px oklch(1 0 0 / .07), 0 1px 0 oklch(1 0 0 / .12); }
 .top-in { height: 40px; padding: 0 16px; border-radius: 99px; font: 400 12px/1 var(--font-mono), monospace; letter-spacing: .03em; text-transform: uppercase; }
 /* On a phone it slips away while you read down the page, and comes back when you scroll up. */
-@media (max-width: 760px) { .top-group { transition: background .35s, color .35s, box-shadow .35s, translate .45s var(--out); } .top[data-reading] .top-group:not(:has([data-open])):not(:focus-within) { translate: 0 -84px; } }
+@media (max-width: 760px) { .top { height: 66px; transition: translate .45s var(--out); } .top[data-reading]:not(:has([data-open])):not(:focus-within) { translate: 0 -100px; } }
 @media (max-width: 430px) { .practice { display: none; } }
 @media (hover: hover) { .top-in:hover { background: oklch(.48 .209 268 / .08); } .top[data-tone=sky] .top-in:hover { background: oklch(1 0 0 / .14); } }
 .avatar { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; font: 600 17px/1 var(--font-head), sans-serif; color: #fff; background: radial-gradient(circle at 50% 118% in oklch, #fff, var(--aqua) 34%, var(--ultra) 82%); box-shadow: inset 0 0 0 1px oklch(1 0 0 / .22); }

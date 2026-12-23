@@ -84,23 +84,25 @@
 
 /* The options. */
 .options { position: relative; z-index: 1; padding-bottom: 170px; }
-.sum { display: grid; justify-items: center; padding: 96px var(--side) 66px; color: #fff; text-align: center; animation: fade .5s .1s both; }
-.totals { display: flex; justify-content: center; gap: 76px; margin-top: 42px; } .totals p { display: grid; justify-items: center; gap: 15px; }
-.totals .digits { font-size: clamp(76px, 12.5vw, 184px); line-height: .8; letter-spacing: -.03em; } .totals small { font-size: .5em; letter-spacing: -.01em; margin-left: .05em; }
-/* Tall enough even when it's empty, so the numbers always stand on the deep part of the sky. */
-.sum-more { display: grid; justify-items: center; align-content: start; gap: 9px; max-width: 780px; min-height: 38px; margin-top: 38px; color: var(--ink); font-size: 15px; }
+.sum { display: grid; justify-items: center; padding: 88px var(--side) 84px; color: #fff; text-align: center; animation: fade .5s .1s both; }
+.totals { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 26px; margin-top: 20px; font-size: 18px; font-weight: 500; } .totals .digits { font-size: 32px; line-height: 1.1; } .totals .digits small { font-size: .7em; }
+.sum-more { display: grid; justify-items: center; align-content: start; gap: 9px; max-width: 780px; color: var(--ink); font-size: 15px; }
+.sum-more:not(:empty) { margin-top: 20px; }
 .sum-more > p { padding: 7px 15px; border-radius: 18px; background: oklch(1 0 0 / .74); } .sum-more > .alert { max-width: 600px; padding: 13px 19px; border-radius: 22px; background: #fff; line-height: 1.45; }
 .tags, .watched { display: flex; flex-wrap: wrap; justify-content: center; gap: 7px; }
 .tags button { display: flex; align-items: center; gap: 7px; height: 38px; padding: 0 12px 0 15px; border-radius: 99px; font-weight: 500; color: var(--ultra); background: oklch(1 0 0 / .8); transition: background .2s, scale .15s; } .tags button:active { scale: .96; } .tags .icon { opacity: .7; }
 .watched li { padding: 7px 15px; border-radius: 99px; background: oklch(1 0 0 / .74); } .watched b { font-weight: 600; } .watched li:not([data-ok]) { color: var(--warn); }
 @media (hover: hover) { .tags button:hover:not(:disabled) { background: #fff; } }
-.meals { display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); gap: 0 52px; max-width: 1296px; margin: 0 auto; padding: 0 var(--side); }
-.meal { padding-top: calc(var(--drop, 0px) + 46px); animation: meal-in .8s calc(.55s + var(--i) * 90ms) both var(--out); } @keyframes meal-in { from { opacity: 0; translate: 0 26px; } }
-.meal-slot { display: flex; justify-content: space-between; gap: 10px; font: 400 12px/1.3 var(--font-mono), monospace; letter-spacing: .03em; text-transform: uppercase; color: var(--ultra); } .meal-slot em { font-style: normal; margin-left: 7px; padding: 3px 7px; border-radius: 7px; color: var(--ink); background: oklch(.881 .09 200 / .5); }
-.meal h3 { margin: 7px 0 12px; } .meal > p:not(.meal-slot) { margin-bottom: 10px; } .meal-note { font-size: 14px; line-height: 1.45; color: var(--soft); } .meal-warn, .item-warn { font-size: 14px; color: var(--warn); }
-.item { display: grid; grid-template-columns: 1fr auto; gap: 0 12px; align-items: center; } .item .grow { grid-column: 1 / -1; }
-.item-main { display: grid; gap: 3px; padding: 10px 0; text-align: left; white-space: normal; } .item-main > span { text-wrap: pretty; }
-.item-name { font-size: 17px; font-weight: 500; line-height: 1.28; letter-spacing: -.03em; } .item-facts { font-size: 14px; color: var(--soft); } .item-why { font-size: 14px; color: var(--ultra); }
+/* Food first: meals on the left, big food names on the right, in the order you'd eat them. */
+.meals { display: grid; gap: 40px; max-width: 1000px; margin: 0 auto; padding: calc(var(--drop, 30px) + 4px) var(--side) 0; }
+.meal { display: grid; grid-template-columns: 196px minmax(0, 1fr); gap: 0 40px; }
+.meal-head, .item, .meal-foods > :not(ul) { animation: food-in .55s calc(var(--wait) + var(--i) * var(--step)) both var(--out); } @keyframes food-in { from { opacity: 0; translate: 0 18px; filter: blur(4px); } }
+.meal-head { padding-top: 13px; } .meal h3 { font-size: 21px; } .meal h3 > span { display: block; } .meal h3 .mono { margin-bottom: 7px; color: var(--ultra); }
+.meal-cal { margin-top: 3px; font-size: 15px; color: var(--soft); } .meal-badges { display: flex; flex-wrap: wrap; gap: 5px; } .meal-head > * + :is(.meal-badges, .meal-warn, .meal-note) { margin-top: 9px; }
+.meal-note { font-size: 14px; line-height: 1.45; color: var(--soft); } .meal-foods > .meal-note { padding: 13px 0; font-size: 16px; max-width: 460px; } .meal-warn, .item-warn { font-size: 14px; color: var(--warn); }
+.item { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 18px; align-items: center; } .item .grow { grid-column: 1 / -1; }
+.item-main { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: baseline; gap: 3px 20px; padding: 9px 0; text-align: left; white-space: normal; } .item-main > span { text-wrap: pretty; }
+.item-name { font: 600 30px/1.16 var(--font-head), sans-serif; font-stretch: 86%; letter-spacing: -.012em; } .item-numbers { display: grid; text-align: right; } .item-facts { font-size: 15px; color: var(--soft); } .item-facts b { font-weight: 500; color: var(--ink); } .item-why { font-size: 15px; color: var(--ultra); } .item-main > :is(.item-why, .item-warn) { grid-column: 1 / -1; }
 mark { padding: 2px 7px; margin: 0 -7px; border-radius: 8px; color: inherit; background: oklch(.881 .09 200 / .5); -webkit-box-decoration-break: clone; box-decoration-break: clone; }
 .item-more { display: grid; gap: 6px; padding: 2px 0 14px; font-size: 14px; color: var(--soft); }
 .photo { margin-top: 8px; } .photo > input { position: absolute; width: 1px; height: 1px; opacity: 0; } .photo-add { display: inline-flex; align-items: center; gap: 9px; min-height: 44px; font-size: 15px; font-weight: 500; color: var(--ultra); cursor: pointer; } .photo > input:focus-visible + .photo-add { outline: 2.5px solid var(--ultra); outline-offset: 3px; border-radius: 8px; }
@@ -111,9 +113,13 @@ mark { padding: 2px 7px; margin: 0 -7px; border-radius: 8px; color: inherit; bac
 .totals, .sum-more, .meals { transition: opacity .13s, filter .13s, translate .13s; } [data-leaving] :is(.sum-more, .meals), [data-busy] .meals { opacity: 0; filter: blur(5px); translate: 0 6px; } [data-busy] .meals { opacity: .35; transition-duration: .4s; }
 /* On a computer the photo link follows the orange, so it isn't repeated under every meal. */
 @media (min-width: 900px) and (hover: hover) { .photo-add { transition: opacity .25s; } .meal:not([data-look]) .photo-add { opacity: 0; } }
-@media (max-width: 899px) {
-  .sum { padding-top: 88px; padding-bottom: 72px; } .totals { gap: 8.4vw; margin-top: 36px; } .totals .digits { font-size: min(17.8vw, 132px); } .sum-more { margin-top: 32px; }
-  .meals { grid-template-columns: minmax(0, 560px); justify-content: center; } .meal { padding-top: 46px; } .meal:first-child { padding-top: 40px; }
+@media (max-width: 760px) {
+  .sum { padding: 80px 12px 70px; } .totals .digits { font-size: 28px; } .totals { font-size: 17px; margin-top: 18px; gap: 0 20px; }
+  .segment.on-sky { max-width: 100%; } .segment.on-sky button { padding: 0 13px; font-size: clamp(12.5px, 3.7vw, 15px); }
+  .meals { gap: 34px; } .meal { grid-template-columns: minmax(0, 1fr); } .meal-head { display: grid; grid-template-columns: 1fr auto; align-items: baseline; padding: 0 0 5px; } .meal-head > :is(.meal-badges, .meal-warn, .meal-note) { grid-column: 1 / -1; }
+  .meal h3 { font-size: 16px; } .meal h3 > span { display: inline; } .meal h3 .mono { margin-right: 6px; } .meal-cal { margin: 0; font-size: 14px; }
+  .photo-add { font-size: 14px; font-weight: 400; color: var(--soft); }
+  .item { gap: 0 12px; } .item-main { grid-template-columns: minmax(0, 1fr); padding: 8px 0; } .item-name { font-size: 23px; } .item-numbers { text-align: left; } .item-facts { font-size: 14px; }
 }
 
 .sheet { width: min(540px, 100%); max-width: none; max-height: min(84svh, 740px); margin: auto auto 0; border: 0; border-radius: 32px 32px 0 0; color: var(--ink); background: #fff; box-shadow: var(--lift); overflow: hidden; translate: 0 105%; transition: translate .34s cubic-bezier(.4, 0, .7, .4), overlay .34s allow-discrete, display .34s allow-discrete; }

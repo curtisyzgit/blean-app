@@ -2,16 +2,19 @@
 
 import Link from 'next/link';
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { nameOptions } from '../lib/names.mjs';
 import { PLACE_CHOICES, cleanRequest } from '../lib/request.mjs';
 import { SAY, answerQuestion, tagsFor, withoutTag } from '../lib/tags.mjs';
 import { askBox, planDay, rememberGoals, saveDay, swapsFor } from './actions';
 import Box from './box';
 import { Icon } from './icons';
 import Options from './option';
-import { Words } from './parts';
+import { Words, calm } from './parts';
 import { withProof } from './proof';
 import Scene from './scene';
 import { signIn } from './sign-in';
+import Sliders from './sliders';
+import Story from './story';
 import SwapSheet from './swap';
 import { signInProblem } from './words';
 
@@ -31,7 +34,7 @@ const withEdits = (settings, { date, ...edits }) => ({ ...settings, ...edits, me
 /** The foods and servings on screen, without any numbers: the server adds those up itself. */
 const onScreen = (plan) => plan.meals.filter((m) => !m.gap).map((m) => ({ slot: m.slot, place: m.place, items: m.items.map(({ id, servings }) => ({ id, servings })) }));
 
-export default function Planner({ dates, today, restaurants, who, box, signInWith, problem, deleted, day, open }) {
+export default function Planner({ dishes, dates, today, restaurants, who, box, signInWith, problem, deleted, day, open }) {
   const [usual, setUsual] = useState(() => cleanRequest(who.profile ?? FIRST_TIME)); // everyday goals
   const [edits, setEdits] = useState({}); // what's been changed in the panels but not used yet
   const [date, setDate] = useState(day);
@@ -148,6 +151,13 @@ export default function Planner({ dates, today, restaurants, who, box, signInWit
     goSignIn(next);
   }
 
+  /** From the sliders further down: back up to the box first, so nobody misses the sunrise. */
+  async function sendFromBelow() {
+    window.scrollTo({ top: 0, behavior: calm() ? 'instant' : 'smooth' });
+    for (let waited = 0; window.scrollY > 4 && waited < 1200; waited += 50) await pause(50);
+    send();
+  }
+
   async function keep(option = plan, from = { date, request, signature }) {
     setSaving(true);
     const result = await saveDay(from.date, from.request, onScreen(option)).catch(() => WRONG);
@@ -203,7 +213,9 @@ export default function Planner({ dates, today, restaurants, who, box, signInWit
   const closeSwap = useCallback(() => { latestSwap.current++; setSwap(null); }, []);
   function choose(option) {
     const before = answer.plans;
-    setAnswer({ ...answer, plans: before.map((p, i) => (i === shown ? option.plan : p)) });
+    const after = before.map((p, i) => (i === shown ? option.plan : p));
+    const names = nameOptions(after, request, before.map((p) => p.name));
+    setAnswer({ ...answer, plans: after.map((p, i) => ({ ...p, name: names[i] })) });
     setToast({ text: `${option.item.name} is in`, undo: () => { setAnswer((a) => ({ ...a, plans: before })); setToast(null); } });
     closeSwap();
   }
@@ -230,6 +242,7 @@ export default function Planner({ dates, today, restaurants, who, box, signInWit
   };
 
   return (
+    <>
     <section className="stage" data-stage={docked ? 'options' : stage} data-busy={(busy && docked) || undefined} style={{ '--sum': `${horizon}px` }} aria-label="Plan a day">
       <Scene stage={stage} horizon={horizon} x={sun} busy={busy} />
       {docked && (
@@ -255,5 +268,7 @@ export default function Planner({ dates, today, restaurants, who, box, signInWit
       </div>
       <SwapSheet swap={swap} request={request} onChoose={choose} onClose={closeSwap} />
     </section>
+    <Story dishes={dishes}><Sliders form={form} edit={edit} busy={busy} onGo={sendFromBelow} /></Story>
+    </>
   );
 }

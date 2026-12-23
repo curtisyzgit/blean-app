@@ -10,9 +10,13 @@ import { SignInButton } from './sign-in';
 const PAGES = [['/', 'Plan a day', 'orange-whole'], ['/calendar', 'Calendar', 'pear'], ['/numbers', 'Know your numbers', 'cherries'], ['/foods', 'Foods', 'avocado']];
 const startsBlue = (path) => path === '/' || path.startsWith('/numbers/');
 
-/** tone is 'sky' while something blue is behind the top of the screen. reading is true while scrolling down. */
+/**
+ * solid is true once the page has moved, so the bar needs its own background. Before that, tone is
+ * 'sky' while something blue is behind it. reading is true while scrolling down.
+ */
 function useScroll(path) {
   const [tone, setTone] = useState(startsBlue(path) ? 'sky' : 'page');
+  const [solid, setSolid] = useState(false);
   const [reading, setReading] = useState(false);
   useEffect(() => {
     let frame = 0;
@@ -21,7 +25,9 @@ function useScroll(path) {
     const look = () => {
       frame = 0;
       const blue = [...document.querySelectorAll('[data-sky]')].some((el) => { const r = el.getBoundingClientRect(); return r.top <= 40 && r.bottom >= 40; });
-      setTone(blue ? 'sky' : 'page');
+      const moved = scrollY > 12;
+      setSolid(moved);
+      setTone(blue && !moved ? 'sky' : 'page');
       if (Math.abs(scrollY - last) > 8 || scrollY < 90) { setReading(scrollY > last && scrollY > 90); last = scrollY; }
     };
     const soon = () => { frame ||= requestAnimationFrame(look); };
@@ -31,7 +37,7 @@ function useScroll(path) {
     addEventListener('resize', soon);
     return () => { cancelAnimationFrame(frame); clearTimeout(later); removeEventListener('scroll', soon); removeEventListener('resize', soon); };
   }, [path]);
-  return { tone, reading };
+  return { tone, solid, reading };
 }
 
 /** A plus that drips open into a menu. The liquid effect is only on while it moves. */
@@ -89,16 +95,16 @@ function Menu({ who, signInWith, path, practice }) {
 
 export default function Top({ who, signInWith, practice }) {
   const path = usePathname();
-  const { tone, reading } = useScroll(path);
+  const { tone, solid, reading } = useScroll(path);
   return (
-    <header className="top" data-reading={reading || undefined} data-tone={tone} data-start={startsBlue(path) ? 'sky' : 'page'}>
+    <header className="top" data-reading={reading || undefined} data-solid={solid || undefined} data-tone={tone}>
       <Link href="/" className="wordmark" aria-label="Bruin Lean, home"><Bear />Bruin Lean{practice && <span className="practice">Practice</span>}</Link>
       <div className="top-group">
         {who?.signedIn && <Link href="/calendar" className="avatar" aria-label={`${who.name}, open your calendar`}>{who.name.trim()[0]?.toUpperCase() ?? 'B'}</Link>}
         {who && !who.signedIn && signInWith && <SignInButton way={signInWith} back={path} className="top-in">Sign in</SignInButton>}
         <Menu who={who} signInWith={signInWith} path={path} practice={practice} />
       </div>
-      <svg width="0" height="0" aria-hidden="true"><filter id="goo" colorInterpolationFilters="sRGB" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="8" /><feColorMatrix values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 26 -11" /></filter></svg>
+      <svg width="0" height="0" style={{ position: 'absolute' }} aria-hidden="true"><filter id="goo" colorInterpolationFilters="sRGB" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="8" /><feColorMatrix values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 26 -11" /></filter></svg>
     </header>
   );
 }

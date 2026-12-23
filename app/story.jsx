@@ -9,24 +9,11 @@ import { Digits, calm, useOnScreen, useSeen, useTurns } from './parts';
 import { nice } from './words';
 
 // The words in this file are placeholders for now. Change any of them freely.
-const MISSION = ['Eating', 'well', '@orange-whole', 'at', 'UCLA', 'shouldn’t', 'take', 'a', 'spreadsheet.', 'Say', 'what', 'you', 'feel', 'like,', '@cherries', 'and', 'get', 'a', 'full', 'day', 'of', 'real', 'dining', 'hall', 'food', '@avocado', 'that', 'hits', 'your', 'calories', 'and', 'protein.'];
 const SAID = [
   ['Spicy lunch, light dinner', ['Spicy at lunch', 'Light dinner']],
   ['Craving noodles, no breakfast', ['Pasta or noodles', 'No breakfast']],
   ['Big dinner, no mushrooms', ['No mushrooms', 'Big dinner']],
 ];
-
-function Mission() {
-  const box = useRef(null);
-  const seen = useSeen(box, '0px 0px -22% 0px');
-  return (
-    <p className="mission" ref={box} data-seen={seen || undefined}>
-      {MISSION.map((w, i) => (w[0] === '@'
-        ? <img key={w} className="word-in" style={{ animationDelay: `${i * 38}ms` }} src={`/art/${w.slice(1)}-small.webp`} alt="" loading="lazy" />
-        : <span key={i}><span className="word-in" style={{ animationDelay: `${i * 38}ms` }}>{w}</span>{' '}</span>))}
-    </p>
-  );
-}
 
 /** Types a sentence, sends it, and shows the tags it turns into. The same thing the real box does. */
 function SayIt() {
@@ -92,14 +79,15 @@ function Pick({ topic, i }) {
   );
 }
 
-export default function Story({ dishes }) {
+/** children: the goal sliders, which belong to the planner. */
+export default function Story({ dishes, children }) {
   const how = useRef(null);
   const row = useRef(null);
   const seenHow = useSeen(how, '0px 0px -12% 0px');
   const seenRow = useSeen(row, '0px 0px -12% 0px');
   return (
     <section className="story" id="story" aria-label="What Bruin Lean is for">
-      <Mission />
+      {children}
       <div className="how" ref={how} data-seen={seenHow || undefined}>
         <article style={{ '--i': 0 }}><SayIt /><h2>Say it your way</h2><p>Cravings, a late class, something you already ate. One sentence is plenty.</p></article>
         <article style={{ '--i': 1 }}><Dial dishes={dishes.length < 5 ? Array(5).fill(dishes).flat().slice(0, 9) : dishes} /><h2>Built from today&rsquo;s menu</h2><p>Only food that&rsquo;s being served that day, with the numbers each place publishes.</p></article>
