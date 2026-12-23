@@ -7,6 +7,13 @@
       "runtimeArgs": ["node_modules/next/dist/bin/next", "dev", "-H", "127.0.0.1", "-p", "3100"],
       "port": 3100,
       "url": "http://127.0.0.1:3100"
+    },
+    {
+      "name": "blean-built",
+      "runtimeExecutable": "/usr/local/bin/node",
+      "runtimeArgs": ["node_modules/next/dist/bin/next", "start", "-H", "127.0.0.1", "-p", "3101"],
+      "port": 3101,
+      "url": "http://127.0.0.1:3101"
     }
   ]
 }

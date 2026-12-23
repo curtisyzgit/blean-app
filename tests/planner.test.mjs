@@ -139,6 +139,19 @@ test('swapping away a salad also removes its dressing', async () => {
   assert.equal(salad.plan.meals[0].items.length, 2);
 });
 
+test('Caesar dressing goes on Caesar salads only', async () => {
+  const day = await loadDay(DATE);
+  for (let calories = 2000; calories <= 3200; calories += 200) {
+    for (const plan of makePlans(day, ask({ calories, protein: 110 })).plans) {
+      for (const { items } of plan.meals) {
+        const salad = items.find((i) => i.category === 'salad');
+        const dressing = items.find((i) => i.category === 'dressing');
+        if (salad && dressing) assert.equal(/caesar/i.test(salad.name), /caesar/i.test(dressing.name), `${salad.name} with ${dressing.name}`);
+      }
+    }
+  }
+});
+
 test('dislikes match related foods but not lookalike words', () => {
   const food = (name, ingredients = [], tags = []) => ({ name, ingredients, tagged_allergens: tags, allergens: null, missingAllergens: [] });
   const check = (words, ...f) => makeDislikeCheck(parseDislikes(words))(food(...f));
@@ -257,14 +270,14 @@ test('a Taco Bell food added by hand lands at Taco Bell with its label', async (
 
 test('skipped meals are left out and the other meals make up the calories', async () => {
   const day = await loadDay(DATE);
-  for (const meals of [{ ...HILL, breakfast: null }, { ...HILL, snack: null }, { ...HILL, breakfast: null, snack: null }]) {
+  for (const meals of [{ ...HILL, breakfast: null }, { ...HILL, snack: null }, { ...HILL, lunch: null }, { ...HILL, breakfast: null, snack: null }]) {
     const having = Object.keys(meals).filter((s) => meals[s]);
     for (const p of checkPlans(day, ask({ meals }))) {
       assert.deepEqual(p.meals.map((m) => m.slot), having);
       assert.ok(p.caloriesOk && p.proteinOk);
     }
   }
-  assert.throws(() => makePlans(day, ask({ meals: { ...HILL, lunch: null } })), /having lunch/);
+  assert.throws(() => makePlans(day, ask({ meals: { ...HILL, lunch: null, dinner: null } })), /at least two meals/);
   assert.throws(() => makePlans(day, ask({ meals: { ...HILL, dinner: 'mars' } })), /having dinner/);
 });
 

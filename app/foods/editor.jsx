@@ -2,6 +2,9 @@
 
 import { useMemo, useState, useTransition } from 'react';
 import { createFood, saveFood, undoChanges } from '../actions';
+import { Icon } from '../icons';
+import { Change, Grow, Segment } from '../parts';
+import { nice } from '../words';
 
 const NUMBER_FIELDS = [['calories', 'Calories', ''], ['protein_g', 'Protein', 'g'], ['carbs_g', 'Carbs', 'g'], ['fat_g', 'Fat', 'g']];
 const show = (v) => (v === null || v === undefined || v === '' ? 'not published' : Array.isArray(v) ? v.join(', ') : v);
@@ -20,12 +23,12 @@ function useSaver() {
   });
   return { message, busy, run };
 }
-const Message = ({ m }) => (m ? <p role="status" className={m.bad ? 'note bad' : 'note good'}>{m.text}</p> : null);
+const Message = ({ m }) => (m ? <p role="status" className={m.bad ? 'alert' : 'saved'}>{m.text}</p> : null);
 
 function Published({ food, field, unit = '' }) {
   if (!food.published || !food.corrected[field]) return null;
   const v = food.published[field];
-  return <span className="small">Original: {show(v)}{v === null ? '' : unit}</span>;
+  return <small>Published: {show(v)}{v === null ? '' : unit}</small>;
 }
 
 /** Keeps the "Saved" message on screen while the form below refreshes. */
@@ -54,16 +57,14 @@ function EditForm({ food, categories, busy, run }) {
     for (const [f] of NUMBER_FIELDS) before[f] = food[f] ?? '';
     const { reason, ...values } = form;
     const edits = Object.fromEntries(Object.entries(values).filter(([k, v]) => String(v) !== String(before[k])));
-    run(() => saveFood(food.id, edits, reason), (r) => (r.saved ? 'Saved. Plans will use your version.' : 'Nothing was different, so nothing was saved.'));
+    run(() => saveFood(food.id, edits, reason), (r) => (r.saved ? 'Saved. Options will use your version.' : 'Nothing was different, so nothing was saved.'));
   }
 
   return (
     <form onSubmit={submit} className="form">
-      {food.source_url && <a href={food.source_url} target="_blank" rel="noreferrer">Open the source page</a>}
-      {food.changedSinceCorrection && <p className="note">The original has changed since you made your correction. Check it&rsquo;s still right.</p>}
-      {food.missingAllergens.map((m) => <p className="note" key={m.allergen}>Possible missing allergen: {m.allergen}. {m.because}.</p>)}
+      {food.changedSinceCorrection && <p className="alert">The published number has changed since you fixed this. Check it&rsquo;s still right.</p>}
       <label>Name<input name="name" value={form.name} onChange={set} required /><Published food={food} field="name" /></label>
-      {buildable ? <p className="small">This one has no fixed numbers, because they depend on the ingredients chosen.</p> : (
+      {buildable ? <p className="note">This one has no fixed numbers, because they depend on the ingredients chosen.</p> : (
         <>
           <div className="two">
             {NUMBER_FIELDS.map(([f, label, unit]) => (
@@ -78,12 +79,12 @@ function EditForm({ food, categories, busy, run }) {
         </>
       )}
       <label>Type of food<select name="category" value={form.category} onChange={set}>{Object.entries(categories).map(([k, v]) => <option key={k} value={k}>{v}</option>)}</select></label>
-      <label className="check"><input type="checkbox" name="hidden" checked={form.hidden} onChange={set} /> Never use this in plans</label>
+      <label className="check"><input type="checkbox" name="hidden" checked={form.hidden} onChange={set} /> Never use this in options</label>
       <label>Why are you changing it? (optional)<input name="reason" value={form.reason} onChange={set} maxLength="300" /></label>
-      <div className="buttons">
-        <button disabled={busy}>{busy ? 'Saving…' : 'Save changes'}</button>
+      <div className="form-end">
+        <button className="cta small" disabled={busy}>{busy ? 'Saving' : 'Save changes'}</button>
         {Object.keys(food.corrected).length > 0 && (
-          <button type="button" className="quiet" disabled={busy} onClick={() => run(() => undoChanges(food.id), () => 'Back to the original.')}>Go back to original</button>
+          <button type="button" className="button quiet" disabled={busy} onClick={() => run(() => undoChanges(food.id), () => 'Back to the published numbers.')}>Go back to the published numbers</button>
         )}
       </div>
     </form>
@@ -118,8 +119,8 @@ function AddFood({ categories, places }) {
         </div>
       )}
       <fieldset><legend>Served at</legend>
-        <div className="choice">{['breakfast', 'lunch', 'dinner'].map((m) => (
-          <label key={m}><input type="checkbox" checked={form.meals.includes(m)} onChange={() => toggle(m)} /><span>{m[0].toUpperCase() + m.slice(1)}</span></label>
+        <div className="chips">{['breakfast', 'lunch', 'dinner'].map((m) => (
+          <button type="button" className="chip" key={m} aria-pressed={form.meals.includes(m)} onClick={() => toggle(m)}>{m[0].toUpperCase() + m.slice(1)}</button>
         ))}</div>
       </fieldset>
       <label>Type of food<select name="category" value={form.category} onChange={set}>{Object.entries(categories).map(([k, v]) => <option key={k} value={k}>{v}</option>)}</select></label>
@@ -129,53 +130,85 @@ function AddFood({ categories, places }) {
       ))}</div>
       <label>Allergens<input name="allergens" value={form.allergens} onChange={set} placeholder="Leave blank if you don't know" /></label>
       <label>Link to where you found the numbers<input name="source_url" type="url" value={form.source_url} onChange={set} placeholder="https://" /></label>
-      <button disabled={busy}>{busy ? 'Adding…' : 'Add food'}</button>
+      <div className="form-end"><button className="cta small" disabled={busy}>{busy ? 'Adding' : 'Add food'}</button></div>
       <Message m={message} />
     </form>
   );
 }
 
-const FILTERS = { all: 'All', look: 'Needs a look', changed: 'Changed or added' };
+const KINDS = { main: 'Mains', breakfast: 'Breakfast', salad: 'Salads', side: 'Sides', soup: 'Soups', fruit: 'Fruit', snack: 'Snacks', dessert: 'Desserts', drink: 'Drinks', dressing: 'Sauces' };
 const needsLook = (f) => f.issues.length > 0 || f.missingAllergens.length > 0 || f.changedSinceCorrection;
+const touched = (f) => f.custom || Object.keys(f.corrected).length > 0;
+const FACTS = [['protein_g', 'Protein'], ['carbs_g', 'Carbs'], ['fat_g', 'Fat'], ['fiber_g', 'Fiber'], ['added_sugar_g', 'Added sugar'], ['saturated_fat_g', 'Saturated fat']];
+const has = (v) => v !== null && v !== undefined;
+/** How much of a food's calories come from protein, from 0 to 1. */
+const share = (f) => (f.calories > 0 ? Math.min(1, ((f.protein_g ?? 0) * 4) / f.calories) : 0);
+const PAGE = 40;
+
+function Details({ food, categories, editable }) {
+  const [fixing, setFixing] = useState(false);
+  const { estimate: e } = food;
+  const counted = e && Math.round(e.listed.calories * e.factor);
+  return (
+    <div className="food-more">
+      {food.kind === 'build-your-own' ? <p>The numbers depend on what you choose to put in it.</p> : (
+        <dl>{FACTS.filter(([k]) => has(food[k])).map(([k, label]) => <div key={k}><dt>{label}</dt><dd>{Math.round(food[k] * 10) / 10}g</dd></div>)}</dl>
+      )}
+      {e && <p>Published: {nice(e.listed.calories)} cal. We count {nice(counted)}, {e.why === 'meat' ? 'because we add 25% to plain meats' : `going by photos from ${e.people} students`}.</p>}
+      {touched(food) && food.published && <p>We changed something here. Published: {show(food.published.calories)} cal, {show(food.published.protein_g)}{has(food.published.protein_g) && 'g'} protein.</p>}
+      {food.issues.map((i) => <p className="alert" key={i}>Something looks off: {i}.</p>)}
+      <p>{food.serving_size && `One serving is ${food.serving_size}${/^\d+$/.test(food.serving_size) ? ' item' : ''}. `}{food.allergens?.length ? `Listed allergens: ${food.allergens.join(', ')}.` : 'No allergens are listed.'} Lists can be wrong, so ask the staff if you have an allergy.</p>
+      {food.missingAllergens.map((m) => <p className="alert" key={m.allergen}>{m.allergen} may be missing from that list. {m.because}.</p>)}
+      <div className="food-do">
+        {food.source_url && <a className="link" href={food.source_url} target="_blank" rel="noreferrer">See where the numbers come from<Icon name="out" size={16} /></a>}
+        {editable && <button type="button" className="link" aria-expanded={fixing} onClick={() => setFixing(!fixing)}>{fixing ? 'Close' : 'Fix something'}</button>}
+      </div>
+      {editable && <Grow>{fixing && <EditFood food={food} categories={categories} />}</Grow>}
+    </div>
+  );
+}
 
 export default function Editor({ foods, categories, places, editable }) {
   const [search, setSearch] = useState('');
-  const [filter, setFilter] = useState('all');
+  const [kind, setKind] = useState('all');
+  const [sort, setSort] = useState('name');
   const [open, setOpen] = useState(null);
   const [adding, setAdding] = useState(false);
+  const [most, setMost] = useState(PAGE);
   const found = useMemo(() => {
     const words = plain(search).split(/\s+/).filter(Boolean);
-    return foods.filter((f) => (filter === 'all' || (filter === 'look' ? needsLook(f) : f.custom || Object.keys(f.corrected).length > 0))
+    const list = foods.filter((f) => (kind === 'all' || (kind === 'look' ? needsLook(f) : kind === 'changed' ? touched(f) : f.category === kind))
       && words.every((w) => plain(`${f.name} ${f.places.join(' ')}`).includes(w)));
-  }, [foods, search, filter]);
+    // Tiny foods can look high in protein by accident, so they go last.
+    return sort === 'name' ? list : [...list].sort((a, b) => (b.calories >= 60 ? share(b) : 0) - (a.calories >= 60 ? share(a) : 0));
+  }, [foods, search, kind, sort]);
+  const pick = (set) => (v) => { set(v); setMost(PAGE); setOpen(null); };
+  const chips = [['all', 'All'], ...Object.entries(KINDS), ...(editable ? [['look', 'Needs a look'], ['changed', 'Changed or added']] : [])];
 
   return (
     <>
-      {editable
-        ? <button className={adding ? 'quiet' : ''} onClick={() => setAdding(!adding)} aria-expanded={adding}>{adding ? 'Close' : '+ Add a food'}</button>
-        : <p className="note">Foods can only be changed on your own computer.</p>}
-      {adding && <section className="card"><h2>Add a food</h2><AddFood categories={categories} places={places} /></section>}
-      <label className="search">Search foods<input type="search" value={search} onChange={(e) => setSearch(e.target.value)} placeholder="chicken" /></label>
-      <div className="choice">{Object.entries(FILTERS).map(([k, label]) => (
-        <label key={k}><input type="radio" name="filter" checked={filter === k} onChange={() => setFilter(k)} /><span>{label}</span></label>
-      ))}</div>
-      <p className="small">{found.length} {found.length === 1 ? 'food' : 'foods'}{found.length > 60 && ', showing the first 60. Search to narrow it down.'}</p>
-      <ul className="foods">{found.slice(0, 60).map((f) => (
-        <li key={f.id} className="card">
-          <button className="food-row" onClick={() => setOpen(open === f.id ? null : f.id)} aria-expanded={open === f.id}>
-            <span><strong>{f.name}</strong><span className="small">{f.places.join(', ')} · {categories[f.category]}</span></span>
-            <span className="num">{f.kind === 'build-your-own' ? 'varies' : `${show(f.calories)} cal`}<span className="small">{f.kind === 'build-your-own' ? '' : `${show(f.protein_g)}${f.protein_g === null ? '' : 'g'} protein`}</span></span>
+      <header className="foods-head">
+        <div><h1>Foods</h1><p className="lead">Every food we know, with the numbers each place publishes.</p></div>
+        {editable && <button type="button" className="button" onClick={() => setAdding(!adding)} aria-expanded={adding}><Icon name={adding ? 'close' : 'more'} />{adding ? 'Close' : 'Add a food'}</button>}
+      </header>
+      {editable && <Grow>{adding && <AddFood categories={categories} places={places} />}</Grow>}
+      <label className="foods-search"><Icon name="search" size={22} /><span className="hidden">Search foods</span><input type="search" value={search} onChange={(e) => pick(setSearch)(e.target.value)} placeholder="Try chicken, or Café 1919" autoComplete="off" /></label>
+      <div className="chips foods-kinds" role="group" aria-label="Kind of food">{chips.map(([k, label]) => <button type="button" className="chip" key={k} aria-pressed={kind === k} onClick={() => pick(setKind)(k)}>{label}</button>)}</div>
+      <div className="foods-count"><p role="status"><Change id={String(found.length)}>{nice(found.length)} {found.length === 1 ? 'food' : 'foods'}</Change></p>
+        <Segment label="Order" options={[['name', 'A to Z'], ['protein', 'Most protein']]} value={sort} onPick={pick(setSort)} /></div>
+      {found.length === 0 ? <p className="foods-none">Nothing by that name yet. Try a shorter word.</p> : <p className="note">Fuller circles get more of their calories from protein.</p>}
+      <ul className="foods">{found.slice(0, most).map((f, i) => (
+        <li key={f.id} data-open={open === f.id || undefined}>
+          <button type="button" className="food" onClick={() => setOpen(open === f.id ? null : f.id)} aria-expanded={open === f.id}>
+            <span className="orb" style={{ '--fill': share(f), '--i': Math.min(i, 14) }} aria-hidden="true">{share(f) > 0.02 && <i />}</span>
+            <span className="food-name"><b>{f.name}</b><span>{f.places.join(', ')}{f.issues.length > 0 && <em>Number looks off</em>}{f.hidden && <em>Not used in options</em>}</span></span>
+            {f.kind === 'build-your-own' ? <span className="food-numbers"><b>Varies</b></span> : <span className="food-numbers"><b>{has(f.calories) ? `${nice(f.calories)} cal` : 'Not published'}</b><span>{has(f.protein_g) ? `${nice(f.protein_g)}g protein` : ''}</span></span>}
+            <Icon name="down" />
           </button>
-          <div className="tags">
-            {f.custom && <span>Added by you</span>}
-            {Object.keys(f.corrected).length > 0 && <span>Changed by you</span>}
-            {f.hidden && <span>Not used in plans</span>}
-            {f.issues.map((i) => <span className="warn" key={i}>{i}</span>)}
-            {f.missingAllergens.length > 0 && <span className="warn">allergen may be missing</span>}
-          </div>
-          {open === f.id && editable && <EditFood food={f} categories={categories} />}
+          <Grow>{open === f.id && <Details food={f} categories={categories} editable={editable} />}</Grow>
         </li>
       ))}</ul>
+      {found.length > most && <div className="foods-more"><button type="button" className="button" onClick={() => setMost(most + PAGE)}>Show {Math.min(PAGE, found.length - most)} more</button></div>}
     </>
   );
 }

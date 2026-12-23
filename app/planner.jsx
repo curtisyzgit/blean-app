@@ -1,322 +1,274 @@
 'use client';
 
-import { useEffect, useRef, useState, useTransition } from 'react';
 import Link from 'next/link';
-import { GOALS, HINTS } from '../lib/goals.mjs';
-import { planDay, swapsFor } from './actions';
+import { useCallback, useEffect, useRef, useState } from 'react';
+import { nameOptions } from '../lib/names.mjs';
+import { PLACE_CHOICES, cleanRequest } from '../lib/request.mjs';
+import { SAY, answerQuestion, tagsFor, withoutTag } from '../lib/tags.mjs';
+import { askBox, planDay, rememberGoals, saveDay, swapsFor } from './actions';
+import Box from './box';
+import { Icon } from './icons';
+import Options from './option';
+import { Words, calm } from './parts';
+import { withProof } from './proof';
+import Scene from './scene';
+import { signIn } from './sign-in';
+import Sliders from './sliders';
+import Story from './story';
+import SwapSheet from './swap';
+import { signInProblem } from './words';
 
-const nice = (n) => Math.round(n).toLocaleString('en-US');
-const signed = (n) => (Math.round(n) === 0 ? 'same' : `${n > 0 ? '+' : '−'}${nice(Math.abs(n))}`);
-const AREAS = [['hill', 'The Hill'], ['ackerman', 'Ackerman']];
-const CAN_SKIP = ['breakfast', 'snack'];
-const SLOTS = { breakfast: 'Breakfast', lunch: 'Lunch', dinner: 'Dinner', snack: 'Snack' };
+const FIRST_TIME = { calories: 2800, protein: 140, dislikes: '', goals: {}, diet: null, meals: { breakfast: 'hill', lunch: 'hill', dinner: 'hill', snack: 'hill' } };
+const GOALS_KEY = 'blean-goals';
+const NEXT_KEY = 'blean-next'; // what to carry on with after a trip to Google
+const WRONG = { error: 'Something went wrong. Please try again.' };
 
-function dayName(iso, today) {
-  const text = new Date(`${iso}T12:00:00Z`).toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', timeZone: 'UTC' });
-  return iso === today ? `Today, ${text}` : text;
-}
+const recall = (store, key) => { try { return JSON.parse(store().getItem(key)); } catch { return null; } };
+const remember = (store, key, value) => { try { if (value === null) store().removeItem(key); else store().setItem(key, JSON.stringify(value)); } catch { /* Private browsing: it just won't be remembered. */ } };
+const onDevice = () => window.localStorage;
+const thisVisit = () => window.sessionStorage;
+const pause = (ms) => new Promise((done) => { setTimeout(done, Math.max(0, ms)); });
 
-function amount(i) {
-  const size = i.total_oz !== null ? `${i.total_oz} oz` : `${i.serving_size}${/^\d+$/.test(i.serving_size ?? '') ? ' item' : ''}`;
-  return i.servings > 1 ? `${i.servings} servings (${size} total)` : `1 serving (${size})`;
-}
+const everyday = ({ calories, protein, goals, dislikes, diet, meals }) => ({ calories, protein, goals, dislikes, diet, meals });
+const withEdits = (settings, { date, ...edits }) => ({ ...settings, ...edits, meals: { ...settings.meals, ...edits.meals } });
+/** The foods and servings on screen, without any numbers: the server adds those up itself. */
+const onScreen = (plan) => plan.meals.filter((m) => !m.gap).map((m) => ({ slot: m.slot, place: m.place, items: m.items.map(({ id, servings }) => ({ id, servings })) }));
 
-const AllergenNote = ({ i }) => (i.missingAllergens.length > 0 ? (
-  <p className="warn-text">Ingredients also mention {i.missingAllergens.join(', ').toLowerCase()}, which UCLA&rsquo;s allergen list leaves out.</p>
-) : null);
-
-/** Two or more choices shown side by side, where one is always picked. */
-function Choice({ name, label, options, value, onPick }) {
-  return (
-    <div className="choice" role="radiogroup" aria-label={label}>
-      {options.map(([v, text]) => (
-        <label key={text}><input type="radio" name={name} checked={value === v} onChange={() => onPick(v)} /><span>{text}</span></label>
-      ))}
-    </div>
-  );
-}
-
-function MealPicker({ slot, spot, onPick }) {
-  const name = SLOTS[slot];
-  return (
-    <fieldset className="meal">
-      <legend>{name}</legend>
-      {CAN_SKIP.includes(slot) && (
-        <Choice name={`${slot}-having`} label={`Are you having ${slot}?`} options={[[true, 'Yes'], [false, 'No']]}
-          value={spot !== null} onPick={(yes) => onPick(yes ? spot ?? 'hill' : null)} />
-      )}
-      {spot !== null && <Choice name={`${slot}-spot`} label={`Where are you having ${slot}?`} options={AREAS} value={spot} onPick={onPick} />}
-    </fieldset>
-  );
-}
-
-const goalText = (g) => `${HINTS[GOALS[g.key].kind]} ${nice(g.target)}g`;
-
-/** "Breakfast and lunch on the Hill, dinner at Ackerman, no snack" */
-function describeMeals(meals) {
-  const at = (area) => Object.keys(SLOTS).filter((s) => meals[s] === area);
-  const list = (names) => names.join(', ').replace(/, ([^,]*)$/, ' and $1');
-  const parts = [
-    at('hill').length && `${list(at('hill'))} on the Hill`, at('ackerman').length && `${list(at('ackerman'))} at Ackerman`,
-    at(null).length && `no ${list(at(null)).replace(' and ', ' or ')}`,
-  ].filter(Boolean).join(', ');
-  return parts[0].toUpperCase() + parts.slice(1);
-}
-
-function Item({ i, watching, onSwap }) {
-  return (
-    <li className="item">
-      <div className="item-text">
-        <span className="food">{i.source_url ? <a href={i.source_url} target="_blank" rel="noreferrer">{i.name}</a> : i.name}</span>
-        <span className="small">{amount(i)}{i.corrected && ' · corrected by you'}{i.custom && ' · added by you'}</span>
-        <span className="small numbers">{nice(i.calories)} cal · {nice(i.protein)}g protein{watching.map((k) => ` · ${i.more[k] === null ? 'unknown' : `${nice(i.more[k])}g`} ${GOALS[k].label.toLowerCase()}`)}</span>
-        <AllergenNote i={i} />
-      </div>
-      <button type="button" className="swap" onClick={onSwap} aria-label={`Swap ${i.name}`}>Swap</button>
-    </li>
-  );
-}
-
-function Plan({ plan, n, asked, hidden, onSwap }) {
-  return (
-    <article id={`plan-${n}`} className={`card plan${hidden ? ' not-on-phone' : ''}`} aria-label={`Option ${n}`}>
-      <header className="plan-top">
-        <h2>Option {n}</h2>
-        <div className="totals">
-          <div><strong>{nice(plan.total.calories)}</strong> cal</div>
-          <div><strong>{nice(plan.total.protein)}g</strong> protein</div>
-        </div>
-      </header>
-      {plan.goals.length > 0 && (
-        <ul className="goals">{plan.goals.map((g) => (
-          <li key={g.key} className={g.ok ? 'fits' : 'misses'}>
-            <strong>{nice(g.total)}g</strong> {GOALS[g.key].label.toLowerCase()} <span>({goalText(g)}{g.ok ? '' : ', missed'})</span>
-            {g.unknown > 0 && <span className="small">{g.unknown} {g.unknown === 1 ? "food doesn't" : "foods don't"} list this, so the real total is probably higher.</span>}
-          </li>
-        ))}</ul>
-      )}
-      {!plan.caloriesOk && <p className="note">This option is more than 5% away from your {nice(asked.calories)} calories.</p>}
-      {!plan.proteinOk && <p className="note">This option is short of your {nice(asked.protein)}g of protein.</p>}
-      {plan.meals.map((m) => (
-        <section key={m.slot}>
-          <div className="row meal-head">
-            <h3>{SLOTS[m.slot]} <span>at {m.place}</span></h3>
-            <span className="num">{m.gap ? 'about ' : ''}{nice(m.calories)} cal</span>
-          </div>
-          {m.noMealSwipes && <p className="badge">No meal swipes</p>}
-          {m.status === 'closed' && <p className="warn-text">Listed as closed for {m.slot} on this date.</p>}
-          {m.status === 'unknown' && !m.gap && <p className="small">We don&rsquo;t have hours for this date. Check before you go.</p>}
-          {m.gap
-            ? <p className="small">Aim for about {nice(m.calories)} calories and {nice(m.protein)}g protein. Not included in the totals above.</p>
-            : <ul>{m.items.map((i) => <Item key={i.id} i={i} watching={plan.goals.map((g) => g.key)} onSwap={() => onSwap(m.slot, i)} />)}</ul>}
-          {m.placeNote && <p className="small">{m.placeNote}</p>}
-        </section>
-      ))}
-    </article>
-  );
-}
-
-function SwapSheet({ swap, asked, onChoose, onClose }) {
-  const dialog = useRef(null);
-  useEffect(() => {
-    if (swap) dialog.current?.showModal();
-    else dialog.current?.close();
-  }, [swap]);
-  return (
-    <dialog ref={dialog} className="sheet" aria-labelledby="sheet-title"
-      // Browsers report "closed" a moment late, so ignore it if another swap is already open.
-      onClose={() => { if (!dialog.current?.open) onClose(); }}
-      onClick={(e) => { if (e.target === dialog.current) onClose(); }}>
-      {swap && (
-        <div className="sheet-body">
-          <div className="sheet-top">
-            <div>
-              <h2 id="sheet-title">Swap {swap.item.name}</h2>
-              <p className="small">Now {nice(swap.item.calories)} cal · {nice(swap.item.protein)}g protein</p>
-            </div>
-            <button type="button" className="quiet" onClick={onClose}>Close</button>
-          </div>
-          <div aria-live="polite">
-            {!swap.options && !swap.error && <p className="lead">Finding swaps…</p>}
-            {swap.error && <p className="note bad">{swap.error}</p>}
-            {swap.options?.length === 0 && <p className="note">There&rsquo;s nothing else like this at the same place.</p>}
-          </div>
-          <ul>
-            {swap.options?.map((o) => (
-              <li key={o.item.id}>
-                <button type="button" className="option" onClick={() => onChoose(o)}>
-                  <span className="option-name">{o.item.name}</span>
-                  <span className="small">{amount(o.item)} · {nice(o.item.calories)} cal ({signed(o.change.calories)}) · {nice(o.item.protein)}g protein ({signed(o.change.protein)})</span>
-                  {o.removed.length > 0 && <span className="small">Also takes off {o.removed.join(', ')}</span>}
-                  <span className={o.plan.caloriesOk && o.plan.proteinOk && o.plan.goals.every((g) => g.ok) ? 'fits' : 'misses'}>
-                    Day becomes {nice(o.plan.total.calories)} cal, {nice(o.plan.total.protein)}g protein
-                    {!o.plan.caloriesOk && ` · off your ${nice(asked.calories)} cal`}{!o.plan.proteinOk && ` · under ${nice(asked.protein)}g protein`}
-                    {o.plan.goals.filter((g) => !g.ok).map((g) => ` · ${nice(g.total)}g ${GOALS[g.key].label.toLowerCase()} (${goalText(g)})`)}
-                  </span>
-                  <AllergenNote i={o.item} />
-                </button>
-              </li>
-            ))}
-          </ul>
-        </div>
-      )}
-    </dialog>
-  );
-}
-
-export default function Planner({ dates, today, restaurants }) {
-  const [form, setForm] = useState({
-    calories: '2800', protein: '140', dislikes: '', date: dates[0], goals: {},
-    meals: { breakfast: 'hill', lunch: 'hill', dinner: 'hill', snack: 'hill' },
-  });
-  const [answer, setAnswer] = useState(null);
-  const [editing, setEditing] = useState(true);
+export default function Planner({ dishes, dates, today, restaurants, who, box, signInWith, problem, deleted, day, open }) {
+  const [usual, setUsual] = useState(() => cleanRequest(who.profile ?? FIRST_TIME)); // everyday goals
+  const [edits, setEdits] = useState({}); // what's been changed in the panels but not used yet
+  const [date, setDate] = useState(day);
+  const [answer, setAnswer] = useState(null); // { plans, notes, request, names, excluded }
   const [shown, setShown] = useState(0);
-  const [swap, setSwap] = useState(null); // { plan, item, options | error }
-  const [toast, setToast] = useState(null); // { text, before } after a swap
-  const [busy, start] = useTransition();
+  const [stage, setStage] = useState('ask'); // 'ask' | 'thinking' | 'options'
+  const [busy, setBusy] = useState(false);
+  const [asked, setAsked] = useState(false); // whether words were typed, for the lines shown while thinking
+  const [message, setMessage] = useState('');
+  const [reply, setReply] = useState(null); // { say } | { question } | { support }
+  const [swap, setSwap] = useState(null); // { slot, item, options | error }
+  const [saved, setSaved] = useState(null); // which option is on the calendar now
+  const [saving, setSaving] = useState(false);
+  const [toast, setToast] = useState(null); // { text, undo?, link? }
+  const [horizon, setHorizon] = useState(0);
+  const [sun, setSun] = useState(null);
+  const [away, setAway] = useState(false); // scrolled past the options
+  const boxHandle = useRef(null);
   const latestSwap = useRef(0);
-  const set = (e) => setForm({ ...form, [e.target.name]: e.target.value });
-  const setGoal = (e) => setForm({ ...form, goals: { ...form.goals, [e.target.name]: e.target.value } });
+  const opened = useRef(false);
 
+  const request = answer?.request ?? usual;
+  const form = { ...withEdits(everyday(request), edits), date: edits.date ?? date };
+  const plan = answer?.plans[shown];
+  const signature = plan ? `${date}:${plan.meals.flatMap((m) => m.items.map((i) => `${i.id}x${i.servings}`)).join()}` : null;
+  const changed = Object.keys(edits).length > 0;
+
+  const edit = (change) => setEdits((old) => ({ ...old, ...change, ...(change.meals && { meals: { ...old.meals, ...change.meals } }) }));
+
+  /** Runs one request and moves the page along. The wait has a minimum, so the sunrise never looks like a glitch. */
+  async function run(work, text = '') {
+    const first = !answer;
+    const start = performance.now();
+    setBusy(true);
+    setAsked(Boolean(text));
+    setReply(null);
+    setToast(null);
+    if (first) setStage('thinking');
+    if (text) setMessage('');
+    boxHandle.current.sent(text);
+    const result = await work().catch(() => WRONG);
+    await pause((first ? 1500 : 700) - (performance.now() - start));
+    if (result.plans) {
+      window.scrollTo({ top: 0, behavior: first ? 'instant' : 'smooth' });
+      if (first) boxHandle.current.leave();
+      setAnswer(result);
+      setShown(0);
+      setSwap(null);
+      setStage('options');
+    } else {
+      if (first) setStage('ask');
+      if (text) setMessage(text); // Give the words back so they can be changed.
+      setReply(result.error ? { say: result.error } : result);
+    }
+    setBusy(false);
+    return result;
+  }
+
+  /** The request to send, including anything just changed in the panels. */
+  function nextRequest() {
+    const next = cleanRequest(withEdits(request, edits));
+    if (!changed) return next;
+    // Keep cravings, but not a place that no longer matches where you're eating.
+    next.places = Object.fromEntries(Object.entries(next.places).filter(([s, p]) => PLACE_CHOICES[p].area === next.meals[s]));
+    if (edits.date && edits.date !== date) next.done = {};
+    return { ...next, picks: [], skip: [] };
+  }
+  /** Once new settings have worked, they become your everyday ones. */
+  function keepEdits(next = edits, before = usual) {
+    if (!Object.keys(next).length) return;
+    const everydayNow = cleanRequest(withEdits(before, next));
+    if (next.date) setDate(next.date);
+    setEdits({});
+    setUsual(everydayNow);
+    remember(onDevice, GOALS_KEY, everyday(everydayNow));
+    rememberGoals(everydayNow).catch(() => {}); // Does nothing when signed out.
+  }
+
+  /** Options without Claude: from the panels, a tag, a question button or a photo. */
+  async function plansFor(next) {
+    if ((await run(() => planDay(form.date, next))).plans) keepEdits();
+  }
+  async function ask({ text, request: wanted, date: day, edits: used }) {
+    const result = await run(() => withProof(() => askBox(day, wanted, text)), text);
+    if (result.plans) keepEdits(used);
+    else if (result.stop === 'signIn') goSignIn({ do: 'ask', text, request: wanted, date: day, edits: used });
+  }
+
+  /** Straight to Google, then carry on by itself. On this computer the sign-in is pretend and instant. */
+  async function goSignIn(next) {
+    remember(thisVisit, NEXT_KEY, next);
+    try {
+      if (!(await signIn(signInWith))) return;
+      remember(thisVisit, NEXT_KEY, null);
+      if (next.do === 'ask') await ask(next);
+      if (next.do === 'save') await keep();
+    } catch {
+      setBusy(false);
+      setStage(answer ? 'options' : 'ask');
+      setReply({ say: signInProblem({ error: 'failed' }) });
+    }
+  }
+
+  function send() {
+    const text = message.trim();
+    if (!text) { plansFor(nextRequest()); return; }
+    if (box === 'off') { setReply({ say: SAY.notReady }); return; }
+    const next = { do: 'ask', text, request: nextRequest(), date: form.date, edits };
+    if (who.signedIn || signInWith === 'practice') { if (who.signedIn) ask(next); else goSignIn(next); return; }
+    // No popup in between: the sun starts to rise and Google opens.
+    setBusy(true);
+    setAsked(true);
+    if (!answer) setStage('thinking');
+    goSignIn(next);
+  }
+
+  /** From the sliders further down: back up to the box first, so nobody misses the sunrise. */
+  async function sendFromBelow() {
+    window.scrollTo({ top: 0, behavior: calm() ? 'instant' : 'smooth' });
+    for (let waited = 0; window.scrollY > 4 && waited < 1200; waited += 50) await pause(50);
+    send();
+  }
+
+  async function keep(option = plan, from = { date, request, signature }) {
+    setSaving(true);
+    const result = await saveDay(from.date, from.request, onScreen(option)).catch(() => WRONG);
+    setSaving(false);
+    if (result.saved) {
+      setSaved(from.signature);
+      setToast({ text: 'Saved to your calendar', link: ['/calendar', 'See it'] });
+    } else if (result.stop !== 'signIn') setReply({ say: result.error });
+    return result;
+  }
+  async function save() {
+    if (saved === signature) return;
+    if (!who.signedIn || (await keep()).stop === 'signIn') goSignIn({ do: 'save', date, answer, shown });
+  }
+
+  useEffect(() => {
+    if (opened.current) return;
+    opened.current = true;
+    const mine = who.profile ? null : recall(onDevice, GOALS_KEY);
+    const goals = mine?.calories ? cleanRequest({ ...FIRST_TIME, ...mine }) : usual;
+    setUsual(goals);
+    if (deleted) setToast({ text: 'Your account and everything saved with it are gone' });
+    if (window.location.search) window.history.replaceState(null, '', '/');
+    const next = recall(thisVisit, NEXT_KEY);
+    remember(thisVisit, NEXT_KEY, null);
+    if (problem || (next && !who.signedIn)) setReply({ say: signInProblem(problem ?? { error: 'stopped' }) });
+    // Back from Google: pick up right where they left off.
+    if (next?.answer?.plans?.[next.shown]) {
+      const mark = `back:${next.date}`;
+      setAnswer(next.answer);
+      setShown(next.shown);
+      setDate(next.date);
+      setStage('options');
+      if (next.do === 'save' && who.signedIn) keep(next.answer.plans[next.shown], { date: next.date, request: next.answer.request, signature: mark });
+    } else if (next?.do === 'ask') {
+      if (who.signedIn) ask(next);
+      else { setMessage(next.text); setEdits(next.edits ?? {}); }
+    }
+  }, []); // Only when the page opens.
   useEffect(() => {
     if (!toast) return undefined;
-    const timer = setTimeout(() => setToast(null), 10_000);
+    const timer = setTimeout(() => setToast(null), 7000);
     return () => clearTimeout(timer);
   }, [toast]);
 
-  function submit(e) {
-    e.preventDefault();
-    const asked = form;
-    start(async () => {
-      let result;
-      try {
-        result = await planDay(asked);
-      } catch {
-        result = { error: 'Something went wrong. Please try again.' };
-      }
-      setAnswer({ ...result, asked });
-      setToast(null);
-      setShown(0);
-      if (result.plans) {
-        setEditing(false);
-        window.scrollTo({ top: 0 });
-      }
-    });
-  }
-
-  async function openSwap(planIndex, slot, item) {
+  async function openSwap(slot, item) {
     const id = ++latestSwap.current;
-    const about = { plan: planIndex, item };
-    setSwap(about);
-    const onScreen = answer.plans[planIndex].meals.filter((m) => !m.gap)
-      .map((m) => ({ slot: m.slot, place: m.place, items: m.items.map(({ id: food, servings }) => ({ id: food, servings })) }));
-    let result;
-    try {
-      result = await swapsFor(answer.asked, onScreen, slot, item.id);
-    } catch {
-      result = { error: 'Could not load swaps. Please try again.' };
-    }
+    setSwap({ slot, item });
+    const result = await swapsFor(date, answer.request, onScreen(plan), slot, item.id).catch(() => WRONG);
     // Ignore a slow answer if the sheet was closed or another food was tapped.
-    if (latestSwap.current === id) setSwap({ ...about, ...result });
+    if (latestSwap.current === id) setSwap({ slot, item, ...result });
   }
-  function closeSwap() {
-    latestSwap.current++;
-    setSwap(null);
-  }
+  const closeSwap = useCallback(() => { latestSwap.current++; setSwap(null); }, []);
   function choose(option) {
-    setAnswer({ ...answer, plans: answer.plans.map((p, i) => (i === swap.plan ? option.plan : p)) });
-    setToast({ text: `Swapped ${swap.item.name} for ${option.item.name}.`, before: answer.plans });
+    const before = answer.plans;
+    const after = before.map((p, i) => (i === shown ? option.plan : p));
+    const names = nameOptions(after, request, before.map((p) => p.name));
+    setAnswer({ ...answer, plans: after.map((p, i) => ({ ...p, name: names[i] })) });
+    setToast({ text: `${option.item.name} is in`, undo: () => { setAnswer((a) => ({ ...a, plans: before })); setToast(null); } });
     closeSwap();
   }
+  function startOver() {
+    window.scrollTo({ top: 0, behavior: 'instant' });
+    boxHandle.current.leave();
+    setAnswer(null);
+    setEdits({});
+    setReply(null);
+    setMessage('');
+    setToast(null);
+    setAway(false);
+    setStage('ask');
+  }
+  const clearReply = useCallback(() => setReply(null), []);
 
-  const asked = answer?.asked;
-  const leftOut = Object.entries(answer?.excluded ?? {});
+  const docked = stage === 'options' && Boolean(answer);
+  const mode = busy ? 'busy' : !docked ? 'get' : message.trim() || changed ? 'update' : !signInWith ? 'none' : saving ? 'saving' : saved === signature ? 'saved' : 'save';
+  const again = (change) => plansFor({ ...nextRequest(), picks: [], skip: [], ...change });
+  const photo = box !== 'off' && date === today && {
+    date, signedIn: who.signedIn, practice: box === 'practice',
+    onSignIn: () => goSignIn({ do: 'show', date, answer, shown }),
+    onEaten: (slot, ate) => again({ done: { ...request.done, [slot]: ate } }),
+  };
+
   return (
     <>
-      {editing ? (
-        <>
-          <h1>What are you aiming for?</h1>
-          <p className="lead">Get three ways to hit it with real food at UCLA. Not sure of your numbers? <Link href="/learn">Find them here</Link>.</p>
-          {answer?.error && <p className="note bad" role="alert">{answer.error}</p>}
-          <form className="card form" onSubmit={submit}>
-            <div className="two">
-              <label>Calories<input name="calories" type="number" inputMode="numeric" min="1200" max="6000" required value={form.calories} onChange={set} /></label>
-              <label>Protein (grams)<input name="protein" type="number" inputMode="numeric" min="20" max="400" required value={form.protein} onChange={set} /></label>
-            </div>
-            <details className="more-goals">
-              <summary>More to watch (optional)</summary>
-              <div className="two">
-                {Object.entries(GOALS).map(([k, g]) => (
-                  <label key={k}>{g.label}<span className="small">Grams, {HINTS[g.kind]}</span>
-                    <input name={k} type="number" inputMode="numeric" min="0" max={g.max} value={form.goals[k] ?? ''} onChange={setGoal} /></label>
-                ))}
-              </div>
-            </details>
-            <label>Foods you dislike
-              <input name="dislikes" type="text" maxLength="500" placeholder="mushrooms, fish" value={form.dislikes} onChange={set} />
-              <span className="small">Separate with commas. Don&rsquo;t rely on this for allergies.</span>
-            </label>
-            <div className="meals">
-              {Object.keys(SLOTS).map((slot) => (
-                <MealPicker key={slot} slot={slot} spot={form.meals[slot]}
-                  onPick={(spot) => setForm({ ...form, meals: { ...form.meals, [slot]: spot } })} />
-              ))}
-              {Object.values(form.meals).includes('ackerman') && (
-                <ul className="spots">{restaurants.filter((r) => r.area === 'ackerman').map((r) => (
-                  <li key={r.name}><span>{r.name}{!r.hasFoods && <span className="small"> · nutrition not added yet</span>}</span>
-                    {r.noMealSwipes && <span className="badge">No meal swipes</span>}</li>
-                ))}</ul>
-              )}
-            </div>
-            <label>Day
-              <select name="date" value={form.date} onChange={set}>{dates.map((d) => <option key={d} value={d}>{dayName(d, today)}</option>)}</select>
-            </label>
-            <button disabled={busy}>{busy ? 'Finding options…' : 'Show my options'}</button>
-            {answer?.plans && <button type="button" className="quiet" onClick={() => { setForm(asked); setEditing(false); }}>Back to my options</button>}
-          </form>
-        </>
-      ) : (
-        <div className="asked">
-          <div>
-            <h1>{dayName(asked.date, today)}</h1>
-            <p className="small">{nice(asked.calories)} cal · {nice(asked.protein)}g protein{asked.dislikes.trim() && ` · avoiding ${asked.dislikes.trim()}`}</p>
-            <p className="small">{describeMeals(asked.meals)}</p>
-          </div>
-          <button type="button" className="quiet" onClick={() => setEditing(true)}>Change</button>
-        </div>
+    <section className="stage" data-stage={docked ? 'options' : stage} data-busy={(busy && docked) || undefined} style={{ '--sum': `${horizon}px` }} aria-label="Plan a day">
+      <Scene stage={stage} horizon={horizon} x={sun} busy={busy} />
+      {docked && (
+        <Options answer={answer} shown={shown} setShown={setShown} request={request} tags={tagsFor(request, usual, answer.names)} date={date} today={today} busy={busy} photo={photo}
+          onHorizon={setHorizon} onSun={setSun} onAway={setAway} onSwap={openSwap} onStartOver={startOver}
+          onRemoveTag={(key) => plansFor(withoutTag(nextRequest(), key, usual))}
+          onOthers={() => again({ skip: [...answer.plans.flatMap((p) => p.meals.flatMap((m) => m.items.map((i) => i.id))), ...request.skip].slice(0, 60) })} />
       )}
-
-      {answer?.plans && !editing && (
-        <>
-          {answer.notes.map((n) => <p className="note" key={n}>{n}</p>)}
-          <div className="plan-picker" role="group" aria-label="Choose an option">
-            {answer.plans.map((p, i) => (
-              <button type="button" key={i} aria-pressed={shown === i} onClick={() => setShown(i)}>
-                Option {i + 1}<span>{nice(p.total.calories)} cal</span>
-              </button>
-            ))}
-          </div>
-          <div className="plans">
-            {answer.plans.map((p, i) => <Plan key={i} plan={p} n={i + 1} asked={asked} hidden={shown !== i} onSwap={(slot, item) => openSwap(i, slot, item)} />)}
-          </div>
-          {leftOut.length > 0 && (
-            <details className="small"><summary>Foods left out of these options</summary>
-              <ul>{leftOut.map(([why, n]) => <li key={why}>{n} because: {why}</li>)}</ul>
-            </details>
-          )}
-          <p className="small">Numbers are published estimates from UCLA Dining and each restaurant. If you have an allergy, check with dining staff: allergen lists can be incomplete.</p>
-        </>
-      )}
-      <div className="toast-area" role="status">
-        {toast && !editing && (
-          <div className="toast">
-            <span>{toast.text}</span>
-            <button type="button" onClick={() => { setAnswer({ ...answer, plans: toast.before }); setToast(null); }}>Undo</button>
+      <div className="middle">
+        <h1 inert={docked}><Words text="What do you feel like eating?" from={100} /></h1>
+        <Box handle={boxHandle} typing={box !== 'off'} docked={docked} away={away} mode={mode} message={message} setMessage={setMessage} onSend={send} onSave={save} asked={asked}
+          reply={reply} clearReply={clearReply} onAnswer={(question, n) => plansFor(answerQuestion(nextRequest(), question, n))}
+          form={form} edit={edit} dates={dates} today={today} restaurants={restaurants} open={open} />
+      </div>
+      <a className="stage-foot" href="#story" inert={stage !== 'ask'}>Real menus from the Hill and Ackerman<Icon name="down" size={16} /></a>
+      <div className="toasts" role="status" data-high={(docked && !away) || undefined}>
+        {toast && (
+          <div className="toast" key={toast.text}><span>{toast.text}</span>
+            {toast.undo && <button type="button" onClick={toast.undo}>Undo</button>}
+            {toast.link && <Link href={toast.link[0]}>{toast.link[1]}</Link>}
           </div>
         )}
       </div>
-      <SwapSheet swap={swap} asked={asked} onChoose={choose} onClose={closeSwap} />
+      <SwapSheet swap={swap} request={request} onChoose={choose} onClose={closeSwap} />
+    </section>
+    <Story dishes={dishes} typing={box !== 'off'} calendar={Boolean(signInWith)}><Sliders form={form} edit={edit} busy={busy} onGo={sendFromBelow} /></Story>
     </>
   );
 }
