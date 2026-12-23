@@ -115,7 +115,7 @@ mark { padding: 2px 7px; margin: 0 -7px; border-radius: 8px; color: inherit; bac
 @media (min-width: 900px) and (hover: hover) { .photo-add { transition: opacity .25s; } .meal:not([data-look]) .photo-add { opacity: 0; } }
 @media (max-width: 760px) {
   .sum { padding: 80px 12px 70px; } .totals .digits { font-size: 28px; } .totals { font-size: 17px; margin-top: 18px; gap: 0 20px; }
-  .segment.on-sky { max-width: 100%; } .segment.on-sky button { padding: 0 13px; font-size: clamp(12.5px, 3.7vw, 15px); }
+  .segment.on-sky { max-width: 100%; } .segment.on-sky button { padding: 0 clamp(6px, 2.2vw, 13px); font-size: clamp(11px, 3.5vw, 15px); } /* Three 15-letter names fit across, even at 320px. */
   .meals { gap: 34px; } .meal { grid-template-columns: minmax(0, 1fr); } .meal-head { display: grid; grid-template-columns: 1fr auto; align-items: baseline; padding: 0 0 5px; } .meal-head > :is(.meal-badges, .meal-warn, .meal-note) { grid-column: 1 / -1; }
   .meal h3 { font-size: 16px; } .meal h3 > span { display: inline; } .meal h3 .mono { margin-right: 6px; } .meal-cal { margin: 0; font-size: 14px; }
   .photo-add { font-size: 14px; font-weight: 400; color: var(--soft); }

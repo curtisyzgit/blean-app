@@ -24,6 +24,8 @@ export function isTrue(plans, n) {
   if (name === 'High protein') return others.every((o) => total.protein > o.total.protein);
   if (name === 'With dessert') return meals.some((m) => m.items.some((i) => i.category === 'dessert'));
   if (name === 'One stop') return new Set(meals.filter((m) => !m.gap).map((m) => m.place)).size === 1;
+  const has = (p, food) => p.meals.some((m) => m.items.some((i) => i.name === food));
+  if (name.startsWith('With ')) return has(plans[n], name.slice(5)) && !others.some((o) => has(o, name.slice(5)));
   const food = /^(\w+) (breakfast|lunch|dinner)$/.exec(name);
   const tag = food && { noodle: 'noodles' }[food[1].toLowerCase()] || food?.[1].toLowerCase();
   if (food) return meals.find((m) => m.slot === food[2]).items.slice(0, 1).some((i) => i.tags.includes(tag) || i.name.toLowerCase().includes(tag));

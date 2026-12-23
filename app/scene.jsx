@@ -11,7 +11,7 @@ export const dropAt = (x, wide) => { const r = CURVE * wide; return r - Math.sqr
 const LOOKS = {
   ask: ({ wide, tall }) => { const size = Math.min(276, wide * 0.5, tall * 0.3); return { horizon: tall * 0.765, size, lift: size * 0.12, x: wide / 2, light: 1, reach: tall * 0.62, turn: 3 }; },
   thinking: (s) => { const { size } = LOOKS.ask(s); return { horizon: s.tall * 0.85, size, lift: size * 0.47, x: s.wide / 2, light: 1.3, reach: s.tall * 0.7, turn: 75 }; },
-  options: ({ wide, horizon, x, busy }) => { const size = wide < 760 ? 46 : 58; return { horizon, size, lift: size / 2 - 2, x: x ?? wide / 2, light: 1, reach: horizon * 0.62, turn: busy ? 260 : 0 }; },
+  options: ({ wide, horizon, x, busy }) => { const size = wide < 760 ? 46 : 58; return { horizon, size, lift: size / 2 - 2, x: x ?? wide / 2, light: 1, reach: horizon * 0.54, turn: busy ? 260 : 0 }; },
 };
 // How quickly each thing follows, as [pull, brake]. A little looseness makes it feel like it has weight.
 const FEEL = { horizon: [70, 15], size: [80, 17], lift: [60, 13], x: [46, 11.5], light: [40, 13], reach: [70, 15], turn: [16, 8] };
