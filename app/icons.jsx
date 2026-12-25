@@ -30,16 +30,24 @@ export function IconSwap({ names, show, size }) {
 }
 
 /** The logo: a bear peeking over the horizon. */
-/** The logo: an orange slice, like the sun rising on the home page. It keeps its own colors on any background. */
-export function Orange({ width = 28 }) {
-  const spokes = Array.from({ length: 8 }, (_, i) => i * 45);
+/** The logo: a determined bear in UCLA blue and gold, with a gym sweatband. Our own drawing. */
+export function Logo({ width = 30 }) {
+  const blue = '#2774AE', gold = '#FFD100', dark = '#003B5C';
   return (
-    <svg className="logo-orange" width={width} height={width} viewBox="0 0 32 32" aria-hidden="true">
-      <circle cx="16" cy="16" r="15" fill="#F08A1C" />
-      <circle cx="16" cy="16" r="12.6" fill="#FFF1DC" />
-      <circle cx="16" cy="16" r="11.4" fill="#FFA530" />
-      {spokes.map((deg) => <line key={deg} x1="16" y1="16" x2="16" y2="4.6" stroke="#FFF1DC" strokeWidth="1.5" strokeLinecap="round" transform={`rotate(${deg + 22.5} 16 16)`} />)}
-      <circle cx="16" cy="16" r="1.8" fill="#FFF1DC" />
+    <svg className="logo-bear" width={width} height={width} viewBox="0 0 40 40" aria-hidden="true">
+      <circle cx="9.5" cy="10" r="6" fill={blue} stroke={gold} strokeWidth="2" />
+      <circle cx="30.5" cy="10" r="6" fill={blue} stroke={gold} strokeWidth="2" />
+      <circle cx="9.5" cy="10" r="2.6" fill={gold} />
+      <circle cx="30.5" cy="10" r="2.6" fill={gold} />
+      <ellipse cx="20" cy="22" rx="15" ry="14" fill={blue} stroke={gold} strokeWidth="2.2" />
+      <path d="M6.6 16.2 Q20 11.4 33.4 16.2 L33 19.6 Q20 15 7 19.6 Z" fill={gold} />
+      <path d="M12.6 21.6 L17.2 23" stroke={dark} strokeWidth="1.8" strokeLinecap="round" />
+      <path d="M27.4 21.6 L22.8 23" stroke={dark} strokeWidth="1.8" strokeLinecap="round" />
+      <circle cx="15.3" cy="25" r="1.5" fill={dark} />
+      <circle cx="24.7" cy="25" r="1.5" fill={dark} />
+      <ellipse cx="20" cy="30" rx="6.6" ry="5" fill="#fff" />
+      <path d="M17.6 28.2 Q20 26.8 22.4 28.2 Q20 30.4 17.6 28.2 Z" fill={dark} />
+      <path d="M16.8 31.6 Q20 34.2 23.2 31.6" fill="none" stroke={dark} strokeWidth="1.4" strokeLinecap="round" />
     </svg>
   );
 }
