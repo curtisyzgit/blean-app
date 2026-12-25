@@ -12,7 +12,7 @@ the code still say `blean`, its short form. Leave those alone.
 **The main selling point is the Claude box:** one text box where a user can say anything,
 and Claude makes really good options for their day from it. Design everything else to support it.
 
-## Where things stand (December 23, 2026)
+## Where things stand (December 25, 2026)
 
 **Live at blean.vercel.app, from `main`:** the full redesign, with menus, settings, options, swaps, guides and the food list.
 Pushing to `main` changes the live site.
@@ -28,7 +28,8 @@ They work in practice mode on this computer.
 - Before sharing widely, ask UCLA about the name "Bruin", and UCLA Dining and Panda about using their numbers.
 
 **Left, for Claude:**
-- Get new menus onto the live site daily. They're only saved on the owner's Mac, and the live ones end December 27.
+- Get new menus onto the live site daily, in time for January 4, 2027, when winter break ends and the full menus return. They're only
+  saved on the owner's Mac now. The owner knows the live menus run out during the break, so don't bring it up.
 - Once the Claude key exists, compare the three models and let the owner pick (costs up to about $4, so ask first).
 - Collect the full dining hall menus when they return around January 4 (a one-time task is scheduled for that morning).
 - Merge to `main` only when the owner says so. That changes the live site.
@@ -59,7 +60,7 @@ any change done, and ask about new design choices.
 - **Headline:** one of the lines in `HEADLINES` (`app/words.js`), picked at random per visit, and it never changes while someone is
   looking. The owner approved each one, so ask before adding more. In the Claude box, the suggestions are what blur and change.
 - **Home page:** goal, meals, diet and day live inside the text box. The only calorie and protein numbers before there are options
-  are the goal sliders under the first screen (`app/sliders.jsx`), which always match Goal in the box.
+  are the two small goal sliders on the white horizon (`app/sliders.jsx`), which always match Goal in the box. They stay quieter than the box.
   An empty box shows options right away with no sign-in. A typed message goes straight to UCLA sign-in, then carries on by itself.
 - **Options page:** food is the star. Big food names in the order you'd eat them, meals on the left (above, on a phone), and
   small totals on one line. Options have short, true names like "Big lunch", written by `lib/names.mjs`, never by Claude.

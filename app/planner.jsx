@@ -7,9 +7,8 @@ import { PLACE_CHOICES, cleanRequest } from '../lib/request.mjs';
 import { SAY, answerQuestion, tagsFor, withoutTag } from '../lib/tags.mjs';
 import { askBox, planDay, rememberGoals, saveDay, swapsFor } from './actions';
 import Box from './box';
-import { Icon } from './icons';
 import Options from './option';
-import { Words, calm } from './parts';
+import { Words } from './parts';
 import { withProof } from './proof';
 import Scene from './scene';
 import { signIn } from './sign-in';
@@ -153,12 +152,6 @@ export default function Planner({ headline, dishes, dates, today, restaurants, w
   }
 
   /** From the sliders further down: back up to the box first, so nobody misses the sunrise. */
-  async function sendFromBelow() {
-    window.scrollTo({ top: 0, behavior: calm() ? 'instant' : 'smooth' });
-    for (let waited = 0; window.scrollY > 4 && waited < 1200; waited += 50) await pause(50);
-    send();
-  }
-
   async function keep(option = plan, from = { date, request, signature }) {
     setSaving(true);
     const result = await saveDay(from.date, from.request, onScreen(option)).catch(() => WRONG);
@@ -278,7 +271,7 @@ export default function Planner({ headline, dishes, dates, today, restaurants, w
           reply={reply} clearReply={clearReply} onAnswer={(question, n) => plansFor(answerQuestion(nextRequest(), question, n))}
           form={form} edit={edit} dates={dates} today={today} restaurants={restaurants} open={open} />
       </div>
-      <a className="stage-foot" href="#story" inert={stage !== 'ask'}>Real menus from the Hill and Ackerman<Icon name="down" size={16} /></a>
+      <Sliders form={form} edit={edit} off={stage !== 'ask'} />
       <div className="toasts" role="status" data-high={(docked && !away) || undefined}>
         {toast && (
           <div className="toast" key={toast.text}><span>{toast.text}</span>
@@ -289,7 +282,7 @@ export default function Planner({ headline, dishes, dates, today, restaurants, w
       </div>
       <SwapSheet swap={swap} request={request} onChoose={choose} onClose={closeSwap} />
     </section>
-    <Story dishes={dishes} typing={box !== 'off'} calendar={Boolean(signInWith)}><Sliders form={form} edit={edit} busy={busy} onGo={sendFromBelow} /></Story>
+    <Story dishes={dishes} typing={box !== 'off'} calendar={Boolean(signInWith)} />
     </>
   );
 }

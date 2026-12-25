@@ -15,12 +15,23 @@
 
 .middle { position: relative; z-index: 2; display: grid; grid-template-columns: minmax(0, 1fr); justify-items: center; gap: 24px; padding: max(96px, calc(var(--H) * .41 - 127px)) var(--side) 104px; }
 .stage h1 { color: #fff; text-align: center; transition: opacity .2s; }
-.stage-foot { position: absolute; z-index: 1; left: 50%; bottom: 24px; translate: -50% 0; display: flex; flex-direction: column; align-items: center; gap: 8px; white-space: nowrap; font: 400 12px/1.3 var(--font-mono), monospace; letter-spacing: .03em; text-transform: uppercase; color: var(--ultra); transition: opacity .3s; animation: fade .9s 1.7s both; }
-.stage-foot .icon { animation: nod 2.6s 3s infinite ease-in-out; }
-.stage:not([data-stage=ask]) .stage-foot { opacity: 0; animation: none; }
-@keyframes fade { from { opacity: 0; } } @keyframes nod { 0%, 60%, 100% { translate: 0; } 30% { translate: 0 4px; } }
+/* The goal sliders, resting on the horizon. The real slider is invisible and sits on top, so it works with fingers, keys and screen readers. */
+.goal { position: absolute; z-index: 3; left: 0; right: 0; bottom: 20px; display: grid; grid-template-columns: 1fr 1fr; gap: 0 56px; width: min(860px, 100% - 2 * var(--side)); margin: 0 auto; transition: opacity .3s; animation: fade .9s 1.3s both; }
+.stage:not([data-stage=ask]) .goal { opacity: 0; visibility: hidden; animation: none; transition: opacity .3s, visibility .3s; }
+.slider { display: grid; grid-template-columns: 64px minmax(0, 1fr) 66px; align-items: center; gap: 14px; height: 44px; } .slider .mono { font-size: 12px; color: var(--ultra); } .slider > :last-child { text-align: right; } .slider .digits { font-size: 26px; line-height: 1; } .slider .digits small { font-size: .6em; margin-left: .05em; }
+.slider[data-moved] .digit-in { animation: tick .2s both var(--out); } .slider[data-moved] .digit-out { display: none; } @keyframes tick { from { opacity: .35; translate: 0 .14em; } }
+.slide { --D: 34px; --turns: 700deg; position: relative; height: var(--D); container-type: inline-size; } /* --turns: as far as the orange rolls from one end to the other. */
+.slide-track { position: absolute; left: 0; right: 0; top: 50%; height: 8px; margin-top: -4px; border-radius: 99px; background: var(--wash-more); box-shadow: inset 0 1px 2px oklch(.48 .09 245 / .18); }
+.slide-track i { position: absolute; inset: 0 auto 0 0; width: calc(var(--at) * (100cqw - var(--D)) + var(--D) / 2); border-radius: inherit; background: linear-gradient(90deg in oklch, var(--ultra), oklch(.68 .09 240.8) 62%, var(--aqua)) 0 0 / 100cqw 100%; }
+.slide-orange { position: absolute; left: 0; top: 0; width: var(--D); height: var(--D); transform: translateX(calc(var(--at) * (100cqw - var(--D)))); filter: drop-shadow(0 4px 5px oklch(.4 .16 60 / .32)); }
+.slide-orange img { width: 100%; height: 100%; object-fit: contain; rotate: calc(var(--at) * var(--turns)); transition: scale .25s var(--pop); }
+.slide input { position: absolute; inset: -5px 0; width: 100%; height: calc(100% + 10px); margin: 0; opacity: 0; cursor: grab; appearance: none; -webkit-appearance: none; touch-action: pan-y; } .slide input:active { cursor: grabbing; }
+.slide input::-webkit-slider-thumb { -webkit-appearance: none; width: 34px; height: 44px; } .slide input::-moz-range-thumb { width: 34px; height: 44px; border: 0; }
+.slide:has(input:active) img { scale: 1.16; } .slide:has(input:focus-visible) .slide-orange { border-radius: 50%; outline: 2.5px solid var(--ultra); outline-offset: 3px; }
+@media (max-width: 640px) { .goal { grid-template-columns: minmax(0, 1fr); bottom: max(14px, env(safe-area-inset-bottom)); } .slide { --turns: 510deg; } }
+@keyframes fade { from { opacity: 0; } }
 @media (max-width: 640px) {
-  .stage h1 { font-size: 30px; } .middle { gap: 20px; padding: max(88px, calc(var(--H) * .42 - 158px)) 14px 96px; }
+  .stage h1 { font-size: 30px; } .middle { gap: 20px; padding: max(88px, calc(var(--H) * .42 - 158px)) 14px 118px; }
 }
 .stage[data-stage=options] .middle { position: absolute; z-index: 30; inset: 0 0 auto; height: 0; padding: 0; pointer-events: none; }
 .stage[data-stage=options] h1 { opacity: 0; visibility: hidden; }
@@ -69,6 +80,7 @@
   .tabs { justify-content: space-between; } .tab { gap: 5px; padding: 0 8px 0 6px; font-size: 14px; } .panel .chips { gap: 5px; } .panel .chip { padding: 0 12px; }
   .steppers { grid-template-columns: 1fr; } .stepper { padding: 10px 11px; } .meal-rows li { grid-template-columns: 82px minmax(0, 1fr); padding-left: 5px; } .meal-rows .segment button { padding: 0 6px; font-size: 14px; }
 }
+@media (max-width: 430px) { .tabs { gap: 0; } .tab { gap: 4px; padding: 0 6px 0 4px; } } /* All four tabs fit, even at 6,000 calories and 400g. */
 @media (max-width: 380px) { .tab .icon { display: none; } } /* Small phones: words only, so all four tabs fit. */
 
 /* Once there are options, the box settles at the bottom of the screen. */
