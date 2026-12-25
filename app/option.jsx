@@ -46,7 +46,7 @@ function Item({ i, order, labels, watching, onSwap }) {
       <Grow>{open && (
         <div className="item-more">
           <p>{amount(i)}{i.corrected && ', corrected by us'}{i.custom && ', added by us'}</p>
-          {i.estimate && <p>{i.estimate.why === 'meat' ? 'We count plain meat 25% higher, since it may be weighed raw.' : `Adjusted using photos from ${i.estimate.people} students.`}</p>}
+          {i.estimate && <p>{i.estimate.why === 'meat' ? 'We count this 25% higher: UCLA lists meat by raw weight, but this is scooped after cooking.' : `Adjusted using photos from ${i.estimate.people} students.`}</p>}
           {watching.length > 0 && <p>{watching.map((k) => `${i.more[k] === null ? 'Unknown' : `${nice(i.more[k])}g`} ${GOALS[k].label.toLowerCase()}`).join(', ')}</p>}
           {i.source_url && <a className="link" href={i.source_url} target="_blank" rel="noreferrer">Where this number comes from<Icon name="out" size={15} /></a>}
         </div>
