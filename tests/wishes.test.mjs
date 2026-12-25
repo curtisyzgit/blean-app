@@ -172,3 +172,11 @@ test('food photos only move a number when enough people clearly agree', () => {
   assert.equal(factorFromPhotos(Array(10).fill(1.25), 1.25), null, 'photos agree with the meat rule');
   assert.deepEqual([blendWithPhoto(500, 500, 'high'), blendWithPhoto(500, 700, 'high'), blendWithPhoto(500, 5000, 'high'), blendWithPhoto(500, 700, 'nonsense')], [500, 600, 700, 540]);
 });
+
+test('Kung Pao Chicken is left out for anyone avoiding peanuts or nuts, even if it was asked for', () => {
+  const id = 'panda-express-kung-pao-chicken';
+  const panda = { meals: { ...HILL, dinner: 'ackerman' }, places: { dinner: 'panda-express' }, likes: { dinner: { foods: [id] } }, picks: [[id], [id], [id]] };
+  const shows = (o) => plansFor({ ...panda, ...o }).plans.some((p) => p.meals.some((m) => m.items.some((i) => i.id === id)));
+  assert.ok(shows({}), 'it shows up normally');
+  for (const word of ['peanuts', 'peanut', 'nuts']) assert.ok(!shows({ avoid: [word] }), word);
+});

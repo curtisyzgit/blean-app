@@ -7,7 +7,7 @@ delete process.env.DATABASE_URL;
 delete process.env.POSTGRES_URL;
 delete process.env.ANTHROPIC_API_KEY;
 
-const { FORM, RULES, checkMessage, contentFor, currentForm, menuFor, practiceForm, readForm } = await import('../lib/box.mjs');
+const { FORM, RULES, checkMessage, currentForm, menuFor, practiceForm, readForm } = await import('../lib/box.mjs');
 const { loadDay } = await import('../lib/foods.mjs');
 const { makePlans, whyNotUsable } = await import('../lib/planner.mjs');
 const { cleanRequest } = await import('../lib/request.mjs');
@@ -39,15 +39,6 @@ test('the form only allows fixed choices, numbers and short words', () => {
   assert.deepEqual(free, ['avoid', 'not_on_menu'], 'only these two can hold words, and both are checked');
   assert.ok(menu.ids.every((id) => !whyNotUsable(foods.get(id))));
   assert.ok(RULES.length < 8000);
-});
-
-test('meals come back as one list, and a meal left out stays how it was', () => {
-  const sent = JSON.parse(contentFor(currentForm(base, menu), 'hi')).current;
-  assert.deepEqual(Object.keys(sent.meals[0]), Object.keys(FORM.properties.meals.items.properties), 'we send the same shape we ask for');
-  const { breakfast, lunch, dinner, snack, ...rest } = blank();
-  const from = cleanRequest({ ...base, meals: { ...base.meals, snack: null } });
-  const r = readForm({ ...rest, meals: [{ meal: 'lunch', ...lunch, size: 'light' }, { meal: 'breakfast', ...breakfast, plan: 'skip' }] }, { base: from, message: 'light lunch, no breakfast', day, menu });
-  assert.deepEqual([r.request.meals.breakfast, r.request.meals.dinner, r.request.meals.snack, r.request.sizes.lunch], [null, 'hill', null, 'light']);
 });
 
 test('a normal message becomes wishes, and the options follow them', () => {

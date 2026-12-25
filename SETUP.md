@@ -46,8 +46,8 @@ This is separate from a claude.ai subscription.
 
 ## 4. Which Claude model
 
-Messages use Haiku and photos use Sonnet (`MODEL_FOR` in `lib/settings.mjs`). To use one model for both,
-add `CLAUDE_MODEL` in Vercel, for example `claude-sonnet-5-6`, and redeploy.
+Messages and photos both use Sonnet (`MODEL_FOR` in `lib/settings.mjs`). To use another one, add `CLAUDE_MODEL`
+in Vercel, for example `claude-opus-5-6`, and redeploy. Haiku doesn't work with our form.
 
 `npm run compare-models` shows what a comparison would cost for free. With `-- --spend` it sends 30 student
 messages to all three models and stops around $4. It needs the key in `.env.local` (Git ignores it).

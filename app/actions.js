@@ -3,7 +3,7 @@
 import { checkBotId } from 'botid/server';
 import { revalidatePath } from 'next/cache';
 import { redirect } from 'next/navigation';
-import { FORM, RULES, checkMessage, contentFor, currentForm, menuFor, practiceForm, readForm } from '../lib/box.mjs';
+import { FORM, RULES, checkMessage, currentForm, menuFor, practiceForm, readForm } from '../lib/box.mjs';
 import { askWithinLimits, claudeStatus } from '../lib/claude.mjs';
 import { dayFrom, daysIn, forgetDay, keepDay } from '../lib/days.mjs';
 import { InputError, addFood, resetFood, saveChanges } from '../lib/foods.mjs';
@@ -105,7 +105,7 @@ export async function askBox(date, request, message) {
   const typed = String(message).trim();
   const menu = menuFor(day);
   const current = currentForm(base, menu);
-  const content = contentFor(current, typed);
+  const content = JSON.stringify({ current, message: typed });
   const result = await askWithinLimits(person.code, 'message', { system: [RULES, menu.text], content, form: FORM, length: content.length },
     { practice: () => practiceForm(typed, current, menu, day) });
   if (result.stop) return { say: SAY[result.stop], stop: result.stop, left: result.left };
