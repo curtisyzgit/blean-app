@@ -76,7 +76,8 @@ any change done, and ask about new design choices.
   cooking (diced, shredded, sliced, shrimp) counts 25% higher (`lib/estimates.mjs`). Photos from 5 or more people can
   replace that. Always show the published number next to our estimate.
 - Haiku reads messages (it only fills in a form) and Sonnet judges photos. The owner agreed to skip the paid comparison.
-  The choice is `MODEL_FOR` in `lib/settings.mjs`.
+  The choice is `MODEL_FOR` in `lib/settings.mjs`. Haiku turns down big forms (error 400), so keep `FORM` small. If it turns
+  one down anyway, Sonnet answers instead and the reason is in Vercel's logs. Send a real message on the live site after changing `FORM`.
 - Keys live only in Vercel's settings or `.env.local`. Setup steps are in `SETUP.md`.
 - `lib/ready.mjs` decides what's switched on. Without the database, Google and secret keys, nothing about accounts shows. Without
   those and the Claude key, there's no typing or photos, just the settings. Everything returns by itself once the keys are added

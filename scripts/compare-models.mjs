@@ -4,7 +4,7 @@
 //   npm run compare-models -- --practice  try it with practice replies (free)
 //   npm run compare-models -- --spend     really run it
 import { mkdir, writeFile } from 'node:fs/promises';
-import { FORM, RULES, currentForm, menuFor, practiceForm, readForm } from '../lib/box.mjs';
+import { FORM, RULES, contentFor, currentForm, menuFor, practiceForm, readForm } from '../lib/box.mjs';
 import { askClaude, mostItCouldCost } from '../lib/claude.mjs';
 import { loadDay, savedDates } from '../lib/foods.mjs';
 import { makePlans } from '../lib/planner.mjs';
@@ -29,7 +29,7 @@ async function ask(model, { say, want }) {
   if (total >= STOP_AT) return { say, skipped: true };
   const started = Date.now();
   const answer = practice ? { form: practiceForm(say, current, menu, day), dollars: 0 }
-    : await askClaude({ system: [RULES, menu.text], content: JSON.stringify({ current, message: say }), form: FORM, model });
+    : await askClaude({ system: [RULES, menu.text], content: contentFor(current, say), form: FORM, model });
   const seconds = (Date.now() - started) / 1000;
   const dollars = answer.dollars ?? mostItCouldCost(characters, 0, model);
   total += dollars;
