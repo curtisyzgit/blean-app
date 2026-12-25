@@ -9,6 +9,12 @@ import { SignInButton } from './sign-in';
 
 const PAGES = [['/', 'Plan a day', 'orange-whole'], ['/calendar', 'Calendar', 'pear'], ['/numbers', 'Know your numbers', 'cherries'], ['/foods', 'Foods', 'avocado']];
 const startsBlue = (path) => path === '/' || path.startsWith('/numbers/');
+// Already on the home page, a link to it would do nothing, so ask the planner to go back to the first screen.
+const goHome = (path) => (e) => {
+  if (path !== '/') return;
+  e.preventDefault();
+  dispatchEvent(new Event('blean:home'));
+};
 
 /**
  * solid is true once the page has moved, so the bar needs its own background. Before that, tone is
@@ -77,7 +83,7 @@ function Menu({ who, signInWith, path, calendar, practice }) {
       <div className="menu-list" id="menu" ref={list} inert={!open}>
         <nav aria-label="Main">
           {PAGES.filter(([href]) => calendar || href !== '/calendar').map(([href, name, fruit], i) => (
-            <Link key={href} href={href} style={{ '--i': i }} aria-current={path === href ? 'page' : undefined} onClick={() => turn(false)}>
+            <Link key={href} href={href} style={{ '--i': i }} aria-current={path === href ? 'page' : undefined} onClick={(e) => { turn(false); if (href === '/') goHome(path)(e); }}>
               <img src={`/art/${fruit}-small.webp`} alt="" width="34" height="34" loading="lazy" />{name}
             </Link>
           ))}
@@ -99,7 +105,7 @@ export default function Top({ who, signInWith, calendar, practice }) {
   const { tone, solid, reading } = useScroll(path);
   return (
     <header className="top" data-reading={reading || undefined} data-solid={solid || undefined} data-tone={tone}>
-      <Link href="/" className="wordmark" aria-label="Bruin Lean, home"><Bear />Bruin Lean{practice && <span className="practice">Practice</span>}</Link>
+      <Link href="/" className="wordmark" aria-label="Bruin Lean, home" onClick={goHome(path)}><Bear />Bruin Lean{practice && <span className="practice">Practice</span>}</Link>
       <div className="top-group">
         {who?.signedIn && <Link href="/calendar" className="avatar" aria-label={`${who.name}, open your calendar`}>{who.name.trim()[0]?.toUpperCase() ?? 'B'}</Link>}
         {who && !who.signedIn && signInWith && <SignInButton way={signInWith} back={path} className="top-in">Sign in</SignInButton>}
