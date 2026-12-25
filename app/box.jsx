@@ -52,6 +52,9 @@ function Support() {
  * mode: what the main button does now: 'get' | 'busy' | 'update' | 'save' | 'saving' | 'saved', or 'none' to hide it.
  * typing: false until sign-in and Claude are set up. Then there's nothing to type in, only the settings.
  */
+// The Goal tab shows the goal itself, so it's visible without opening anything.
+const goalLine = (form) => `${Number(form.calories).toLocaleString('en-US')} cal · ${form.protein}g`;
+
 export default function Box({ handle, typing, docked, away, mode, message, setMessage, onSend, onSave, onAnswer, reply, clearReply, form, edit, dates, today, restaurants, asked, open = null }) {
   const [tab, setTab] = useState(open);
   const [focused, setFocused] = useState(false);
@@ -108,7 +111,7 @@ export default function Box({ handle, typing, docked, away, mode, message, setMe
   const Panel = tab && PANELS[tab][1];
   const tabs = (
     <div className="tabs">{Object.entries(PANELS).map(([name, [label]]) => (
-      <button type="button" className="tab" key={name} aria-expanded={tab === name} disabled={busy} onClick={() => pick(name)}><Icon name={name} />{name === 'day' ? dayName(form.date, today) : label}</button>
+      <button type="button" className="tab" key={name} aria-expanded={tab === name} disabled={busy} onClick={() => pick(name)}><Icon name={name} />{name === 'day' ? dayName(form.date, today) : name === 'goal' ? goalLine(form) : label}</button>
     ))}</div>
   );
   const more = reply || tab ? (
