@@ -34,7 +34,8 @@ const withEdits = (settings, { date, ...edits }) => ({ ...settings, ...edits, me
 /** The foods and servings on screen, without any numbers: the server adds those up itself. */
 const onScreen = (plan) => plan.meals.filter((m) => !m.gap).map((m) => ({ slot: m.slot, place: m.place, items: m.items.map(({ id, servings }) => ({ id, servings })) }));
 
-export default function Planner({ dishes, dates, today, restaurants, who, box, signInWith, problem, deleted, day, open }) {
+export default function Planner({ headline, dishes, dates, today, restaurants, who, box, signInWith, problem, deleted, day, open }) {
+  const [firstHeadline] = useState(headline); // Signing in reloads the page's data, which would pick another one.
   const [usual, setUsual] = useState(() => cleanRequest(who.profile ?? FIRST_TIME)); // everyday goals
   const [edits, setEdits] = useState({}); // what's been changed in the panels but not used yet
   const [date, setDate] = useState(day);
@@ -272,7 +273,7 @@ export default function Planner({ dishes, dates, today, restaurants, who, box, s
           onOthers={() => again({ skip: [...answer.plans.flatMap((p) => p.meals.flatMap((m) => m.items.map((i) => i.id))), ...request.skip].slice(0, 60) })} />
       )}
       <div className="middle">
-        <h1 inert={docked}><Words text={box !== 'off' ? 'What do you feel like eating?' : 'Hit your protein at the dining halls'} from={100} /></h1>
+        <h1 inert={docked}><Words text={firstHeadline} from={100} /></h1>
         <Box handle={boxHandle} typing={box !== 'off'} docked={docked} away={away} mode={mode} message={message} setMessage={setMessage} onSend={send} onSave={save} asked={asked}
           reply={reply} clearReply={clearReply} onAnswer={(question, n) => plansFor(answerQuestion(nextRequest(), question, n))}
           form={form} edit={edit} dates={dates} today={today} restaurants={restaurants} open={open} />

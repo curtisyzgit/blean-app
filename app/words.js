@@ -15,3 +15,21 @@ export function amount(i) {
 export const signInProblem = ({ error, error_description: about }) => (!error ? null
   : error === 'ucla_only' || /ucla/i.test(String(about ?? '')) ? 'That isn’t a UCLA account. Please choose the one ending in ucla.edu.'
     : 'Sign-in didn’t finish. Please try again and choose your UCLA account.');
+
+/** The big line on the home page. Each visit gets one of these at random. */
+export const HEADLINES = [
+  'Hit your protein at the dining halls',
+  'Plan your calories before you swipe',
+  'Know what to eat before you walk in',
+  'Your whole day of eating, sorted',
+  'Three ways to eat well today',
+  'Bulk or cut on a meal plan',
+  'Make every swipe count',
+  'Today’s menu, built around your goal',
+];
+/** Only makes sense when there's a box to type in. */
+const ASKING = 'What do you feel like eating?';
+export function pickHeadline(typing) {
+  const list = typing ? [...HEADLINES, ASKING] : HEADLINES;
+  return list[Math.floor(Math.random() * list.length)];
+}

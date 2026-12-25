@@ -47,13 +47,17 @@ They work in practice mode on this computer.
 The owner picked all of this and cares a lot about it. Look at real screens, on a phone and a computer, before calling
 any change done, and ask about new design choices.
 
-- **Look: "orange sunrise".** A blue sky that blends ultramarine `#2E4AD1`, aqua `#8CEAEF` and white in OKLCH, with eased
+- **Look: "orange sunrise".** A sky that blends UCLA blue `#2774AE`, pale blue and white in OKLCH, with eased
   steps and light grain. A curved white horizon, with a painted orange rising behind it like the sun. Real pictures, not icons.
+- **Logo:** a bear walking on a gold curve, like the horizon (`Logo` in `app/icons.jsx`). White on blue, UCLA blue on white, and the
+  curve is always gold `#FFD100`. `app/icon.svg`, `app/apple-icon.png` and `app/opengraph-image.jpg` have it too, so change them together.
 - **Type:** Pathway Extreme for headings, Work Sans for text, Azeret Mono for labels and main buttons. Headings stay small, except food names on the options page.
-- **No boxes or thin lines around things.** See-through borders, blue-tinted shadows, lots of space, one strong blue button
+- **No boxes or thin lines around things.** See-through borders, blue-tinted shadows, lots of space, one strong gold button
   at a time. Button words never wrap.
 - **Motion:** smooth, with a few big moments: the sunrise, the calorie and protein digits popping in, the gooey plus menu, and
   fruit gliding between pages. Never under 24 frames a second, and everything still works with "reduce motion" on.
+- **Headline:** one of the lines in `HEADLINES` (`app/words.js`), picked at random per visit, and it never changes while someone is
+  looking. The owner approved each one, so ask before adding more. In the Claude box, the suggestions are what blur and change.
 - **Home page:** goal, meals, diet and day live inside the text box. The only calorie and protein numbers before there are options
   are the goal sliders under the first screen (`app/sliders.jsx`), which always match Goal in the box.
   An empty box shows options right away with no sign-in. A typed message goes straight to UCLA sign-in, then carries on by itself.

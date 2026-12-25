@@ -29,25 +29,12 @@ export function IconSwap({ names, show, size }) {
   return <span className="icon-swap" aria-hidden="true">{names.map((n) => <span key={n} data-on={n === show || undefined}><Icon name={n} size={size} /></span>)}</span>;
 }
 
-/** The logo: a bear peeking over the horizon. */
-/** The logo: a determined bear in UCLA blue and gold, with a gym sweatband. Our own drawing. */
-export function Logo({ width = 30 }) {
-  const blue = '#2774AE', gold = '#FFD100', dark = '#003B5C';
+/** The logo: a bear walking along the horizon. The bear takes the color of the words beside it. Our own drawing. */
+export function Logo({ width = 34 }) {
   return (
-    <svg className="logo-bear" width={width} height={width} viewBox="0 0 40 40" aria-hidden="true">
-      <circle cx="9.5" cy="10" r="6" fill={blue} stroke={gold} strokeWidth="2" />
-      <circle cx="30.5" cy="10" r="6" fill={blue} stroke={gold} strokeWidth="2" />
-      <circle cx="9.5" cy="10" r="2.6" fill={gold} />
-      <circle cx="30.5" cy="10" r="2.6" fill={gold} />
-      <ellipse cx="20" cy="22" rx="15" ry="14" fill={blue} stroke={gold} strokeWidth="2.2" />
-      <path d="M6.6 16.2 Q20 11.4 33.4 16.2 L33 19.6 Q20 15 7 19.6 Z" fill={gold} />
-      <path d="M12.6 21.6 L17.2 23" stroke={dark} strokeWidth="1.8" strokeLinecap="round" />
-      <path d="M27.4 21.6 L22.8 23" stroke={dark} strokeWidth="1.8" strokeLinecap="round" />
-      <circle cx="15.3" cy="25" r="1.5" fill={dark} />
-      <circle cx="24.7" cy="25" r="1.5" fill={dark} />
-      <ellipse cx="20" cy="30" rx="6.6" ry="5" fill="#fff" />
-      <path d="M17.6 28.2 Q20 26.8 22.4 28.2 Q20 30.4 17.6 28.2 Z" fill={dark} />
-      <path d="M16.8 31.6 Q20 34.2 23.2 31.6" fill="none" stroke={dark} strokeWidth="1.4" strokeLinecap="round" />
+    <svg className="logo-bear" width={width} height={Math.round(width * 0.8)} viewBox="0 7 48 38.4" aria-hidden="true">
+      <path fill="currentColor" d="M3.6 24C3.4 18.4 7 14.6 12.6 14C17 13.6 20.4 12.2 24 10.6C27.4 9.2 30.8 9.6 33.2 11.2C33.6 9.6 35 9 36.2 9.6C37.2 10.1 37.5 11.3 37.3 12.4C39.8 13.7 41.2 15.6 42.6 17.2C44.6 17.8 45.4 19.4 44.6 20.8C43 22.3 40 22.2 37.8 22C36.6 23.4 35.8 24.8 35.6 26.4L37.4 32.6L39.6 34.2V35.6H33.4L30.8 28.8L28.6 31.4L29.4 34.2V35.6H23.8L24.4 28.2C21.6 29 18.8 29 16.2 28.4L14 31.6L16.4 34.2V35.6H10.6L9.4 31.4L10 28.6L8.2 30.8L7.4 34V35.6H2.6L3.6 30.4C3.6 28.2 3.7 26 3.6 24Z" />
+      <path d="M1.5 42.4Q24 36.6 46.5 42.4" fill="none" stroke="#FFD100" strokeWidth="2.8" strokeLinecap="round" />
     </svg>
   );
 }

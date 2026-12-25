@@ -14,7 +14,7 @@ export default function Footer() {
     <footer className="footer" data-sky="">
       <div className="footer-in">
         <div className="footer-say">
-          <p className="footer-word"><Logo width={34} />Bruin Lean</p>
+          <p className="footer-word"><Logo width={40} />Bruin Lean</p>
           <p>{typingOn() ? 'Three good days of eating at UCLA, from one sentence.' : 'Three good options for a day of eating at UCLA.'}</p>
         </div>
         <nav className="footer-links" aria-label="More pages">{LINKS.map(([name, links]) => (
