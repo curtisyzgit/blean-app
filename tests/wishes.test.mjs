@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { MEAT_BOOST, blendWithPhoto, factorFromPhotos, isPlainMeat, withEstimate } from '../lib/estimates.mjs';
+import { MEAT_BOOST, blendWithPhoto, factorFromPhotos, isPlainMeat, isScoopedMeat, withEstimate } from '../lib/estimates.mjs';
 import { loadAllFoods, loadDay } from '../lib/foods.mjs';
 import { findSwaps, makePlans } from '../lib/planner.mjs';
 import { cleanRequest } from '../lib/request.mjs';
@@ -137,18 +137,26 @@ test('junk in a request is dropped, not passed along', () => {
   for (const bad of [null, undefined, 'x', 5, []]) assert.doesNotThrow(() => cleanRequest(bad));
 });
 
-test('plain meats count 25% higher, and the published number is kept', async () => {
+test('only meat scooped after cooking counts 25% higher, and the published number is kept', async () => {
   const all = await loadAllFoods();
   const named = (name) => all.find((f) => f.name === name);
   for (const name of ['Grilled Rosemary Chicken Breast', 'Dill Salmon', 'Peppered Steak', 'Roast Beef']) assert.ok(isPlainMeat(named(name)), name);
   for (const name of ['Bruin Burger', 'Chicken Noodle Soup', 'Bacon', 'Beyond Burger', 'Kung Pao Chicken', 'Brown Rice', 'Tuna Salad', 'Diced Ham', 'Hot Dog Beef Olvera']) assert.ok(!isPlainMeat(named(name)), name);
-  const chicken = named('Grilled Rosemary Chicken Breast');
-  assert.deepEqual([chicken.calories, chicken.published.calories], [165, 165]);
-  const used = withEstimate(chicken);
-  assert.deepEqual([used.calories, used.protein_g, used.estimate.listed.calories, used.published.calories], [206.25, 32.6, 165, 165]);
+  // Served by the piece: the raw-weight label is right for that piece.
+  for (const name of ['Grilled Rosemary Chicken Breast', 'Dill Salmon', 'Lemon Garlic Chicken Thighs', 'Cajun Chicken Wings']) {
+    assert.ok(!isScoopedMeat(named(name)), name);
+    assert.equal(withEstimate(named(name)).estimate, null, name);
+  }
+  // Scooped after cooking.
+  for (const name of ['Diced Chicken Breast', 'Bay Shrimp', 'Chimichurri Shrimp']) assert.ok(isScoopedMeat(named(name)), name);
+  const diced = named('Diced Chicken Breast');
+  const used = withEstimate(diced);
+  assert.equal(used.estimate.factor, 1.25);
+  assert.equal(used.estimate.listed.calories, diced.published.calories);
+  assert.equal(used.calories, Math.round(diced.calories * 1.25 * 100) / 100);
   assert.equal(MEAT_BOOST, 1.25);
   // A number you fixed by hand is left alone.
-  assert.equal(withEstimate({ ...chicken, corrected: { calories: { value: 165 } } }).estimate, null);
+  assert.equal(withEstimate({ ...diced, corrected: { calories: { value: 38 } } }).estimate, null);
 });
 
 test('food photos only move a number when enough people clearly agree', () => {

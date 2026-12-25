@@ -154,7 +154,7 @@ function Details({ food, categories, editable }) {
       {food.kind === 'build-your-own' ? <p>The numbers depend on what you choose to put in it.</p> : (
         <dl>{FACTS.filter(([k]) => has(food[k])).map(([k, label]) => <div key={k}><dt>{label}</dt><dd>{Math.round(food[k] * 10) / 10}g</dd></div>)}</dl>
       )}
-      {e && <p>Published: {nice(e.listed.calories)} cal. We count {nice(counted)}, {e.why === 'meat' ? 'because we add 25% to plain meats' : `going by photos from ${e.people} students`}.</p>}
+      {e && <p>Published: {nice(e.listed.calories)} cal. We count {nice(counted)}, {e.why === 'meat' ? 'because we add 25% to meat scooped after cooking' : `going by photos from ${e.people} students`}.</p>}
       {touched(food) && food.published && <p>We changed something here. Published: {show(food.published.calories)} cal, {show(food.published.protein_g)}{has(food.published.protein_g) && 'g'} protein.</p>}
       {food.issues.map((i) => <p className="alert" key={i}>Something looks off: {i}.</p>)}
       <p>{food.serving_size && `One serving is ${food.serving_size}${/^\d+$/.test(food.serving_size) ? ' item' : ''}. `}{food.allergens?.length ? `Listed allergens: ${food.allergens.join(', ')}.` : 'No allergens are listed.'} Lists can be wrong, so ask the staff if you have an allergy.</p>

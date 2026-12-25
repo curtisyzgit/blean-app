@@ -252,7 +252,7 @@ export default function Planner({ dishes, dates, today, restaurants, who, box, s
           onOthers={() => again({ skip: [...answer.plans.flatMap((p) => p.meals.flatMap((m) => m.items.map((i) => i.id))), ...request.skip].slice(0, 60) })} />
       )}
       <div className="middle">
-        <h1 inert={docked}><Words text="What do you feel like eating?" from={100} /></h1>
+        <h1 inert={docked}><Words text={box !== 'off' ? 'What do you feel like eating?' : 'Hit your protein at the dining halls'} from={100} /></h1>
         <Box handle={boxHandle} typing={box !== 'off'} docked={docked} away={away} mode={mode} message={message} setMessage={setMessage} onSend={send} onSave={save} asked={asked}
           reply={reply} clearReply={clearReply} onAnswer={(question, n) => plansFor(answerQuestion(nextRequest(), question, n))}
           form={form} edit={edit} dates={dates} today={today} restaurants={restaurants} open={open} />
