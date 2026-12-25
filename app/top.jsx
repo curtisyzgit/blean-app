@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
 import { leave } from './actions';
-import { Bear, Icon } from './icons';
+import { Icon, Logo } from './icons';
 import { SignInButton } from './sign-in';
 
 const PAGES = [['/', 'Plan a day', 'orange-whole'], ['/calendar', 'Calendar', 'pear'], ['/numbers', 'Know your numbers', 'cherries'], ['/foods', 'Foods', 'avocado']];
@@ -105,7 +105,7 @@ export default function Top({ who, signInWith, calendar, practice }) {
   const { tone, solid, reading } = useScroll(path);
   return (
     <header className="top" data-reading={reading || undefined} data-solid={solid || undefined} data-tone={tone}>
-      <Link href="/" className="wordmark" aria-label="Bruin Lean, home" onClick={goHome(path)}><Bear />Bruin Lean{practice && <span className="practice">Practice</span>}</Link>
+      <Link href="/" className="wordmark" aria-label="Bruin Lean, home" onClick={goHome(path)}><Logo />Bruin Lean{practice && <span className="practice">Practice</span>}</Link>
       <div className="top-group">
         {who?.signedIn && <Link href="/calendar" className="avatar" aria-label={`${who.name}, open your calendar`}>{who.name.trim()[0]?.toUpperCase() ?? 'B'}</Link>}
         {who && !who.signedIn && signInWith && <SignInButton way={signInWith} back={path} className="top-in">Sign in</SignInButton>}

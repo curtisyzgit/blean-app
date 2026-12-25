@@ -30,10 +30,24 @@ export function IconSwap({ names, show, size }) {
 }
 
 /** The logo: a bear peeking over the horizon. */
-export function Bear({ width = 30 }) {
+/** The logo: a determined bear in UCLA blue and gold, with a gym sweatband. Our own drawing. */
+export function Logo({ width = 30 }) {
+  const blue = '#2774AE', gold = '#FFD100', dark = '#003B5C';
   return (
-    <svg className="bear" width={width} height={Math.round(width * 0.75)} viewBox="0 .5 32 24" fill="currentColor" fillRule="evenodd" aria-hidden="true">
-      <path d="M7 1.6a5 5 0 0 1 4.75 3.45A14.5 14.5 0 0 1 16 4.4c1.5 0 2.9.2 4.25.65a5 5 0 1 1 7.55 5.55A14.5 14.5 0 0 1 30.5 19c0 1-.1 2-.3 3C25.8 20.1 21 19.1 16 19.1S6.2 20.1 1.8 22c-.2-1-.3-2-.3-3a14.5 14.5 0 0 1 2.7-8.4A5 5 0 0 1 7 1.6ZM10.9 13.4a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Zm10.2 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3ZM16 17c1.9 0 3.3-1.2 3.3-2.5 0-1.2-1.5-2-3.3-2s-3.3.8-3.3 2C12.7 15.8 14.1 17 16 17Z" />
+    <svg className="logo-bear" width={width} height={width} viewBox="0 0 40 40" aria-hidden="true">
+      <circle cx="9.5" cy="10" r="6" fill={blue} stroke={gold} strokeWidth="2" />
+      <circle cx="30.5" cy="10" r="6" fill={blue} stroke={gold} strokeWidth="2" />
+      <circle cx="9.5" cy="10" r="2.6" fill={gold} />
+      <circle cx="30.5" cy="10" r="2.6" fill={gold} />
+      <ellipse cx="20" cy="22" rx="15" ry="14" fill={blue} stroke={gold} strokeWidth="2.2" />
+      <path d="M6.6 16.2 Q20 11.4 33.4 16.2 L33 19.6 Q20 15 7 19.6 Z" fill={gold} />
+      <path d="M12.6 21.6 L17.2 23" stroke={dark} strokeWidth="1.8" strokeLinecap="round" />
+      <path d="M27.4 21.6 L22.8 23" stroke={dark} strokeWidth="1.8" strokeLinecap="round" />
+      <circle cx="15.3" cy="25" r="1.5" fill={dark} />
+      <circle cx="24.7" cy="25" r="1.5" fill={dark} />
+      <ellipse cx="20" cy="30" rx="6.6" ry="5" fill="#fff" />
+      <path d="M17.6 28.2 Q20 26.8 22.4 28.2 Q20 30.4 17.6 28.2 Z" fill={dark} />
+      <path d="M16.8 31.6 Q20 34.2 23.2 31.6" fill="none" stroke={dark} strokeWidth="1.4" strokeLinecap="round" />
     </svg>
   );
 }
