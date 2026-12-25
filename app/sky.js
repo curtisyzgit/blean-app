@@ -91,10 +91,11 @@ export function createSky(canvas) {
   const at = Object.fromEntries(['size', 'dpr', 'time', 'horizon', 'radius', 'light', 'reach', 'spot'].map((n) => [n, gl.getUniformLocation(program, n)]));
   let [wide, tall, dpr] = [0, 0, 1];
   return {
-    resize() {
+    /** Fits the canvas on the page, or an exact number of pixels for a photo. */
+    resize(exact) {
       // A soft gradient looks the same a little under full sharpness, and it's much less work.
-      dpr = Math.min(1.75, window.devicePixelRatio || 1);
-      [wide, tall] = [Math.round(canvas.clientWidth * dpr), Math.round(canvas.clientHeight * dpr)];
+      dpr = exact ? 1 : Math.min(1.75, window.devicePixelRatio || 1);
+      [wide, tall] = exact ?? [Math.round(canvas.clientWidth * dpr), Math.round(canvas.clientHeight * dpr)];
       canvas.width = wide;
       canvas.height = tall;
       gl.viewport(0, 0, wide, tall);

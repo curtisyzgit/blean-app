@@ -34,7 +34,7 @@
   .stage h1 { font-size: 30px; } .middle { gap: 20px; padding: max(88px, calc(var(--H) * .42 - 158px)) 14px 118px; }
 }
 .stage[data-stage=options] .middle { position: absolute; z-index: 30; inset: 0 0 auto; height: 0; padding: 0; pointer-events: none; }
-.stage[data-stage=options] h1 { opacity: 0; visibility: hidden; }
+.stage[data-stage=options] .middle h1 { opacity: 0; visibility: hidden; }
 
 /* The box. */
 .box { position: relative; width: min(680px, 100%); padding: 10px; border-radius: 30px; background: #fff; box-shadow: var(--lift); animation: box-in 1s .55s both var(--out); }
@@ -130,7 +130,7 @@ mark { padding: 2px 7px; margin: 0 -7px; border-radius: 8px; color: inherit; bac
 @media (min-width: 900px) and (hover: hover) { .photo-add { transition: opacity .25s; } .meal:not([data-look]) .photo-add { opacity: 0; } }
 @media (max-width: 760px) {
   .sum { padding: 80px 12px 70px; } .totals .digits { font-size: 28px; } .totals { font-size: 17px; margin-top: 18px; gap: 0 20px; }
-  .segment.on-sky { max-width: 100%; } .segment.on-sky button { padding: 0 clamp(6px, 2.2vw, 13px); font-size: clamp(11px, 3.5vw, 15px); } /* Three 15-letter names fit across, even at 320px. */
+  .segment.on-sky { max-width: 100%; } .segment.on-sky button { padding: 0 clamp(4px, 1.5vw, 13px); font-size: clamp(10.5px, 3.3vw, 15px); } /* "Try something new" and two 15-letter names fit across, even at 320px. */
   .meals { gap: 34px; } .meal { grid-template-columns: minmax(0, 1fr); } .meal-head { display: grid; grid-template-columns: 1fr auto; align-items: baseline; padding: 0 0 5px; } .meal-head > :is(.meal-badges, .meal-warn, .meal-note) { grid-column: 1 / -1; }
   .meal h3 { font-size: 16px; } .meal h3 > span { display: inline; } .meal h3 .mono { margin-right: 6px; } .meal-cal { margin: 0; font-size: 14px; }
   .photo-add { font-size: 14px; font-weight: 400; color: var(--soft); }
@@ -150,3 +150,11 @@ mark { padding: 2px 7px; margin: 0 -7px; border-radius: 8px; color: inherit; bac
 .toasts { position: fixed; z-index: 45; left: 0; right: 0; bottom: 22px; display: grid; justify-items: center; pointer-events: none; transition: translate .4s var(--out); } .toasts[data-high] { translate: 0 -72px; }
 .toast { display: flex; align-items: center; gap: 16px; max-width: calc(100vw - 28px); padding: 13px 20px; border-radius: 24px; color: #fff; background: var(--deep); box-shadow: 0 14px 30px -8px oklch(.3 .102 245 / .5); pointer-events: auto; animation: toast-in .5s both var(--pop); } @keyframes toast-in { from { opacity: 0; translate: 0 16px; scale: .94; filter: blur(3px); } }
 .toast :is(a, button) { font-weight: 500; color: var(--aqua); }
+
+/* Sharing: a preview of the photo, then one or two ways to send it. */
+.share .sheet-in { display: flex; flex-direction: column; } .share-photo { display: grid; place-items: center; min-height: 0; height: min(52svh, 470px); margin: 16px 0 20px; }
+.share-photo img { max-width: 100%; max-height: min(52svh, 470px); border-radius: 20px; box-shadow: 0 1px 2px oklch(.3 .096 245 / .14), 0 24px 44px -16px oklch(.3 .102 245 / .5); animation: photo-in .6s both var(--out); } @keyframes photo-in { from { opacity: 0; translate: 0 22px; scale: .96; filter: blur(5px); } }
+.share-do { display: flex; gap: 8px; } .share-do > * { flex: 1; height: 52px; padding: 0 12px; }
+/* The page a friend opens. Their food is the star, and "Fit to my goal" waits quietly under it. */
+.sum > h1 { max-width: 560px; margin-top: 12px; font-size: 34px; } .fit-goal { display: grid; gap: 14px; width: min(560px, 100% - 2 * var(--side)); margin: 0 auto; padding: 22px 0 34px; } .fit-goal > p:first-child { text-align: center; color: var(--soft); } .fit-goal .cta { justify-self: center; margin-top: 8px; } .fit-goal .chips { justify-content: center; } .fit-goal .panel-note { text-align: center; }
+@media (max-width: 760px) { .sum > h1 { font-size: 28px; } }

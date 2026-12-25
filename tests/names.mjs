@@ -2,6 +2,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { loadDay } from '../lib/foods.mjs';
+import { NEW } from '../lib/names.mjs';
 import { makePlans } from '../lib/planner.mjs';
 import { cleanRequest } from '../lib/request.mjs';
 
@@ -20,6 +21,7 @@ export function isTrue(plans, n) {
   const { name, meals, total } = plans[n];
   const others = plans.filter((_, i) => i !== n);
   const size = /^(Big|Bigger|Light|Lighter) (breakfast|lunch|dinner|snack)$/.exec(name);
+  if (name === NEW) return n === 2 && meals.some((m) => !m.gap && m.slot !== 'snack' && !others.some((o) => o.meals.some((x) => x.items[0]?.id === m.items[0].id)));
   if (size) return others.every((o) => (size[1].startsWith('Big') ? calories(plans[n], size[2]) > calories(o, size[2]) : calories(plans[n], size[2]) < calories(o, size[2])));
   if (name === 'High protein') return others.every((o) => total.protein > o.total.protein);
   if (name === 'With dessert') return meals.some((m) => m.items.some((i) => i.category === 'dessert'));
@@ -41,7 +43,7 @@ export const checkNames = (dates) => test(`option names are short, true and all 
       const { plans } = makePlans(day, ask(o));
       assert.equal(new Set(plans.map((p) => p.name)).size, 3, `${date} ${kind}`);
       plans.forEach((p, n) => {
-        assert.ok(p.name.length <= 15, p.name);
+        assert.ok(p.name.length <= 15 || p.name === NEW, p.name);
         assert.ok(isTrue(plans, n), `${date} ${kind}: ${p.name}`);
         if (p.name.startsWith('Option')) plain++;
       });

@@ -8,7 +8,7 @@ import { Icon, Logo } from './icons';
 import { SignInButton } from './sign-in';
 
 const PAGES = [['/', 'Plan a day', 'orange-whole'], ['/calendar', 'Calendar', 'pear'], ['/numbers', 'Know your numbers', 'cherries'], ['/foods', 'Foods', 'avocado']];
-const startsBlue = (path) => path === '/' || path.startsWith('/numbers/');
+const startsBlue = (path) => path === '/' || path.startsWith('/numbers/') || path.startsWith('/d/');
 // Already on the home page, a link to it would do nothing, so ask the planner to go back to the first screen.
 const goHome = (path) => (e) => {
   if (path !== '/') return;

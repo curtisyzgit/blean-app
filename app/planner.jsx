@@ -3,29 +3,26 @@
 import Link from 'next/link';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { nameOptions } from '../lib/names.mjs';
-import { PLACE_CHOICES, cleanRequest } from '../lib/request.mjs';
+import { PLACE_CHOICES, cleanRequest, eatenByNow, hourAtUCLA } from '../lib/request.mjs';
+import { fitToMe, sharePath } from '../lib/share.mjs';
 import { SAY, answerQuestion, tagsFor, withoutTag } from '../lib/tags.mjs';
 import { askBox, planDay, rememberGoals, saveDay, swapsFor } from './actions';
 import Box from './box';
+import { FIRST_TIME, GOALS_KEY, NEXT_KEY, onDevice, recall, remember, thisVisit } from './memory';
 import Options from './option';
 import { Words } from './parts';
 import { withProof } from './proof';
+import { dayPicture } from './picture';
 import Scene from './scene';
+import ShareSheet from './share';
 import { signIn } from './sign-in';
 import Sliders from './sliders';
 import Story from './story';
 import SwapSheet from './swap';
 import { signInProblem } from './words';
 
-const FIRST_TIME = { calories: 2800, protein: 140, dislikes: '', goals: {}, diet: null, meals: { breakfast: 'hill', lunch: 'hill', dinner: 'hill', snack: 'hill' } };
-const GOALS_KEY = 'blean-goals';
-const NEXT_KEY = 'blean-next'; // what to carry on with after a trip to Google
 const WRONG = { error: 'Something went wrong. Please try again.' };
 
-const recall = (store, key) => { try { return JSON.parse(store().getItem(key)); } catch { return null; } };
-const remember = (store, key, value) => { try { if (value === null) store().removeItem(key); else store().setItem(key, JSON.stringify(value)); } catch { /* Private browsing: it just won't be remembered. */ } };
-const onDevice = () => window.localStorage;
-const thisVisit = () => window.sessionStorage;
 const pause = (ms) => new Promise((done) => { setTimeout(done, Math.max(0, ms)); });
 
 const everyday = ({ calories, protein, goals, dislikes, diet, meals }) => ({ calories, protein, goals, dislikes, diet, meals });
@@ -46,6 +43,7 @@ export default function Planner({ headline, dishes, dates, today, restaurants, w
   const [message, setMessage] = useState('');
   const [reply, setReply] = useState(null); // { say } | { question } | { support }
   const [swap, setSwap] = useState(null); // { slot, item, options | error }
+  const [sharing, setSharing] = useState(null); // the option in the share sheet
   const [saved, setSaved] = useState(null); // which option is on the calendar now
   const [saving, setSaving] = useState(false);
   const [toast, setToast] = useState(null); // { text, undo?, link? }
@@ -96,10 +94,11 @@ export default function Planner({ headline, dishes, dates, today, restaurants, w
   /** The request to send, including anything just changed in the panels. */
   function nextRequest() {
     const next = cleanRequest(withEdits(request, edits));
+    // Only at the start or on a new day, so it never undoes what they changed since.
+    if (!answer || (edits.date && edits.date !== date)) next.done = form.date === today ? eatenByNow(next.meals, hourAtUCLA()) : {};
     if (!changed) return next;
     // Keep cravings, but not a place that no longer matches where you're eating.
     next.places = Object.fromEntries(Object.entries(next.places).filter(([s, p]) => PLACE_CHOICES[p].area === next.meals[s]));
-    if (edits.date && edits.date !== date) next.done = {};
     return { ...next, picks: [], skip: [] };
   }
   /** Once new settings have worked, they become your everyday ones. */
@@ -177,7 +176,7 @@ export default function Planner({ headline, dishes, dates, today, restaurants, w
     if (window.location.search) window.history.replaceState(null, '', '/');
     const next = recall(thisVisit, NEXT_KEY);
     remember(thisVisit, NEXT_KEY, null);
-    if (problem || (next && !who.signedIn)) setReply({ say: signInProblem(problem ?? { error: 'stopped' }) });
+    if (problem || (next && next.do !== 'fit' && !who.signedIn)) setReply({ say: signInProblem(problem ?? { error: 'stopped' }) });
     // Back from Google: pick up right where they left off.
     if (next?.answer?.plans?.[next.shown]) {
       const mark = `back:${next.date}`;
@@ -186,6 +185,12 @@ export default function Planner({ headline, dishes, dates, today, restaurants, w
       setDate(next.date);
       setStage('options');
       if (next.do === 'save' && who.signedIn) keep(next.answer.plans[next.shown], { date: next.date, request: next.answer.request, signature: mark });
+    } else if (next?.do === 'fit') {
+      // From a friend's link: the same places and dishes, for this person's own goal.
+      const wanted = fitToMe({ ...goals, ...next.goals }, next.meals);
+      if (next.date === today) wanted.done = eatenByNow(wanted.meals, hourAtUCLA());
+      setDate(next.date);
+      run(() => planDay(next.date, wanted)).then((result) => { if (result.plans) keepEdits(next.goals, goals); });
     } else if (next?.do === 'ask') {
       if (who.signedIn) ask(next);
       else { setMessage(next.text); setEdits(next.edits ?? {}); }
@@ -262,6 +267,7 @@ export default function Planner({ headline, dishes, dates, today, restaurants, w
       {docked && (
         <Options answer={answer} shown={shown} setShown={setShown} request={request} tags={tagsFor(request, usual, answer.names)} date={date} today={today} busy={busy} photo={photo}
           onHorizon={setHorizon} onSun={setSun} onAway={setAway} onSwap={openSwap} onStartOver={startOver}
+          onShare={() => setSharing({ date, plan })}
           onRemoveTag={(key) => plansFor(withoutTag(nextRequest(), key, usual))}
           onOthers={() => again({ skip: [...answer.plans.flatMap((p) => p.meals.flatMap((m) => m.items.map((i) => i.id))), ...request.skip].slice(0, 60) })} />
       )}
@@ -280,6 +286,7 @@ export default function Planner({ headline, dishes, dates, today, restaurants, w
           </div>
         )}
       </div>
+      <ShareSheet what={sharing} title="Share this day" draw={({ date: d, plan: p }) => dayPicture(d, p)} link={({ date: d, plan: p }) => sharePath(d, p)} file={sharing && `bruin-lean-${sharing.date}`} onClose={() => setSharing(null)} />
       <SwapSheet swap={swap} request={request} onChoose={choose} onClose={closeSwap} />
     </section>
     <Story dishes={dishes} typing={box !== 'off'} calendar={Boolean(signInWith)} />

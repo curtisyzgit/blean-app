@@ -5,6 +5,8 @@ import { useState } from 'react';
 import { myMonth, removeDay } from '../actions';
 import { Icon } from '../icons';
 import { Change, Digits, calm } from '../parts';
+import { monthPicture } from '../picture';
+import ShareSheet from '../share';
 import { SLOT_NAMES, dateText, nice } from '../words';
 
 const pad = (n) => String(n).padStart(2, '0');
@@ -73,7 +75,9 @@ export default function Calendar({ today, start, canPlan }) {
   const [months, setMonths] = useState({ [thisMonth]: start }); // what we've loaded so far
   const best = (list, m) => (list.find((d) => d.day === today) ?? list.at(-1))?.day ?? (m === thisMonth ? today : `${m}-01`);
   const [picked, setPicked] = useState(() => best(start, thisMonth));
+  const [sharing, setSharing] = useState(null);
   const days = months[month] ?? [];
+  const eaten = days.filter((d) => d.day <= today); // Planned days aren't in the photo until they come.
   const find = (date) => days.find((d) => d.day === date);
 
   function pick(date) {
@@ -108,6 +112,9 @@ export default function Calendar({ today, start, canPlan }) {
         <p className="lead">{!months[month] ? <span className="shimmer">Finding your days</span> : days.length === 0 ? 'Nothing saved this month yet.' : `${days.length} ${days.length === 1 ? 'day' : 'days'} saved, averaging ${average('calories')} calories and ${average('protein')}g of protein.`}</p>
         <Month key={`${month}-${Boolean(months[month])}`} month={month} today={today} picked={picked} onPick={pick} fill={(d) => { const x = find(d); return x ? Math.min(1, x.calories / x.goal_calories) : 0; }}
           label={(d) => `${dateText(d, { weekday: 'long', month: 'long', day: 'numeric' })}, ${find(d) ? `${nice(find(d).calories)} calories` : 'nothing saved'}`} />
+        {/* One day alone isn't much of a month. */}
+        {eaten.length > 1 && <button type="button" className="button month-share" onClick={() => setSharing({ month, days: eaten, today })}><Icon name="share" />Share my month</button>}
+        <ShareSheet what={sharing} title="Share your month" draw={monthPicture} file={`bruin-lean-${sharing?.month}`} onClose={() => setSharing(null)} />
       </section>
       <Day key={`${picked}-${Boolean(find(picked))}`} date={picked} day={find(picked)} today={today} canPlan={canPlan} onRemove={remove} />
     </div>

@@ -17,8 +17,8 @@ and Claude makes really good options for their day from it. Design everything el
 **Live at blean.vercel.app, from `main`:** everything, including the Claude box, food photos, UCLA sign-in, limits and calendar.
 Pushing to `main` changes the live site. The keys are in Vercel for Production only, so preview copies have no accounts or typing.
 The database is `blean-db` (Neon, free plan). Google sign-in is the "Bruin Lean" Google Cloud project, published.
-On December 25, 2026 the owner's UCLA account signed in and a real message gave correct options. Food photos with real Claude
-and a real iPhone are untested. This computer has no keys, so it still runs in practice mode.
+On December 25, 2026 the owner's UCLA account signed in and a real message gave correct options. A photo from the owner's
+iPhone worked too, judged by Opus. Sonnet judges them now and hasn't been tried on a real one. This computer has no keys, so it still runs in practice mode.
 
 **Left, for the owner:**
 - Write the words for `app/story.jsx`.
@@ -60,6 +60,12 @@ any change done, and ask about new design choices.
   An empty box shows options right away with no sign-in. A typed message goes straight to UCLA sign-in, then carries on by itself.
 - **Options page:** food is the star. Big food names in the order you'd eat them, meals on the left (above, on a phone), and
   small totals on one line. Options have short, true names like "Big lunch", written by `lib/names.mjs`, never by Claude.
+  The third is called "Try something new": a normal option with a small nudge to smaller places and less common dishes (`findFresh` in `lib/planner.mjs`).
+- **Time of day:** for today, breakfast counts as eaten from 11 a.m. and lunch from 4 p.m., with the usual calories (`eatenByNow` in
+  `lib/request.mjs`). Removing the tag, or asking for that meal, brings it back. Keep this simple.
+- **Sharing:** "Share this day" on the options page offers two things, a link or a photo. "Share my month" on the calendar makes a photo
+  with a painted orange for every day saved, once there are two. The owner picked it over a weekly one. All of them show calories, protein, carbs and fat, never goals. A friend opens the link without signing in, and
+  "Fit to my goal" there stays quiet. The owner asked for that.
 - **Header:** one full-width bar. Clear at the very top, frosted white once you scroll.
 - **Pictures:** free-to-use files only, credited at `/credits` with their license. Ask before downloading any.
 - The words under the home page (`app/story.jsx`) are placeholders until the owner writes their own.
@@ -71,6 +77,7 @@ any change done, and ask about new design choices.
 - Only signed-in UCLA Google accounts can use them. Menus, settings, options and swaps are open to everyone.
 - Limits are in `lib/settings.mjs`: 10 a day per person (messages and photos together), $2 a day
   and $25 a month for the whole site. Don't raise them without asking.
+- When the Claude account is out of credit, the box says "piss off yo" (`SAY.credit` in `lib/tags.mjs`). The owner chose those words.
 - Photos are never saved, only the numbers. Messages are never saved either.
 - UCLA lists meat by raw weight. Meat served by the piece uses UCLA's number; only plain meat scooped after
   cooking (diced, shredded, sliced, shrimp) counts 25% higher (`lib/estimates.mjs`). Photos from 5 or more people can
@@ -116,6 +123,8 @@ any change done, and ask about new design choices.
 - Home page: `app/planner.jsx` runs it, `app/box.jsx` is the text box, `app/panels.jsx` its settings, `app/option.jsx` the
   results, `app/scene.jsx` and `app/sky.js` the sky, `app/story.jsx` what's below.
 - `app/numbers/topics.js` has every guide's words and links. Styles are in `app/globals.css` (shared), `app/home.css` and `app/pages.css`.
+- `lib/share.mjs` writes and reads share links (`/d/<date>/<code>`, shown by `app/d/`). The whole day is in the link and nothing is saved. Never change
+  a code in `PLACE_CODES`, or old links break. `app/share.jsx` is the sheet and `app/picture.js` paints the photos on the person's own device.
 - `lib/days.mjs` saves days to the calendar and adds them up again from the menu, never from what the browser sends.
 - `app/proof.js` is Vercel's bot check. It only covers requests that use Claude, and never blocks one if it can't load.
 - Every choice, from the box, a tag, settings or a photo, becomes one request (`lib/request.mjs`). `app/actions.js` handles them.

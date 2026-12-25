@@ -26,6 +26,8 @@ the real Claude answers. Then compare the three models and pick one.
       number, and all three numbers are kept. Photos themselves are never saved.
 - [x] **New look and feel.** The orange sunrise: blue sky, painted fruit, and the name Bruin Lean.
       It replaced the first lime version.
+- [x] **Try something new.** The third option leans towards smaller places and less common dishes (added December 25).
+- [x] **Share a day.** Send a friend a link, or save a photo of your day or your month (added December 25).
 - [x] **Calendar.** Tap "Save this day" and it lands on your calendar with its calories and protein.
 
 ## Still to find out
@@ -40,5 +42,4 @@ Curtis asked, and always shows the listed number too. It isn't proven yet.
 
 ## Later
 
-### Try something new
-An option to try food you haven't had before.
+Nothing is waiting right now.

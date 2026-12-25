@@ -3,7 +3,7 @@ import test from 'node:test';
 import { MEAT_BOOST, blendWithPhoto, factorFromPhotos, isPlainMeat, isScoopedMeat, withEstimate } from '../lib/estimates.mjs';
 import { loadAllFoods, loadDay } from '../lib/foods.mjs';
 import { findSwaps, makePlans } from '../lib/planner.mjs';
-import { cleanRequest } from '../lib/request.mjs';
+import { cleanRequest, eatenByNow, hourAtUCLA } from '../lib/request.mjs';
 import { fitsDiet, matchesTag } from '../lib/tastes.mjs';
 
 // Reads the real saved menus, but never writes to them.
@@ -179,4 +179,33 @@ test('Kung Pao Chicken is left out for anyone avoiding peanuts or nuts, even if 
   const shows = (o) => plansFor({ ...panda, ...o }).plans.some((p) => p.meals.some((m) => m.items.some((i) => i.id === id)));
   assert.ok(shows({}), 'it shows up normally');
   for (const word of ['peanuts', 'peanut', 'nuts']) assert.ok(!shows({ avoid: [word] }), word);
+});
+
+test('the third option is "Try something new", and still follows what was asked', () => {
+  for (const o of [{}, { likes: { lunch: { tags: ['spicy'] } } }, { diet: 'vegetarian' }]) {
+    const { plans } = plansFor(o);
+    assert.equal(plans[2].name, 'Try something new');
+    assert.ok(plans.slice(0, 2).every((p) => p.name !== 'Try something new'));
+    const mains = (p) => p.meals.filter((m) => m.slot !== 'snack').map((m) => m.items[0].id);
+    assert.ok(mains(plans[2]).some((id) => !plans.slice(0, 2).flatMap(mains).includes(id)));
+    if (o.likes) assert.ok(has(meal(plans[2], 'lunch'), 'spicy'));
+    if (o.diet) assert.ok(plans[2].meals.every((m) => m.items.every((i) => fitsDiet(foods.get(i.id), 'vegetarian'))));
+  }
+});
+
+test('meals that are over by now count as eaten, but there is always one left to plan', () => {
+  const none = { calories: null, protein: null };
+  assert.deepEqual([8, 10].map((h) => eatenByNow(HILL, h)), [{}, {}]);
+  assert.deepEqual(eatenByNow(HILL, 11), { breakfast: none });
+  assert.deepEqual(eatenByNow(HILL, 15), { breakfast: none });
+  assert.deepEqual(eatenByNow(HILL, 16), { breakfast: none, lunch: none });
+  assert.deepEqual(eatenByNow({ ...HILL, breakfast: null }, 23), { lunch: none });
+  assert.deepEqual(eatenByNow({ breakfast: 'hill', lunch: 'hill', dinner: null, snack: null }, 20), {});
+  // Half past midnight and 3:05 p.m. in Los Angeles, in winter and in summer.
+  assert.deepEqual(['2027-01-10T08:30:00Z', '2027-01-10T23:05:00Z', '2027-07-10T22:05:00Z'].map((t) => hourAtUCLA(new Date(t))), [0, 15, 15]);
+  const { plans } = plansFor({ done: eatenByNow(HILL, 16) });
+  for (const p of plans) {
+    assert.deepEqual(p.meals.filter((m) => m.done).map((m) => m.slot), ['breakfast', 'lunch']);
+    assert.ok(p.total.calories < 1600, 'only what is left of the day is planned');
+  }
 });

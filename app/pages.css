@@ -16,6 +16,7 @@
 .day[aria-pressed=true] { color: var(--ultra); font-weight: 600; } .day[aria-pressed=true] .orb { -webkit-mask-image: none; box-shadow: 0 0 0 3px #fff, 0 0 0 5.5px var(--ultra), 0 14px 26px -8px oklch(.4 .114 245 / .5); }
 .day[aria-current] > span:last-child { padding: 1px 8px; margin: -1px 0; border-radius: 99px; color: #fff; background: var(--ultra); }
 @media (hover: hover) { button.day:hover .orb { background: var(--wash-more); } }
+.month-share { display: flex; margin: 34px auto 0; }
 .day-panel { position: sticky; top: 92px; isolation: isolate; border-radius: 32px; overflow: hidden; background: #fff; box-shadow: 0 1px 2px oklch(.3 .096 245 / .08), 0 40px 70px -28px oklch(.33 .114 245 / .5); }
 .day-sky { position: relative; scroll-margin: 100px 0 24px; display: grid; justify-items: center; align-content: start; min-height: 268px; padding: 28px 20px 92px; color: #fff; text-align: center; background: url(/art/grain.png) 0 0 / 180px, radial-gradient(125% 118% at 50% 100% in oklch, oklch(.925 .056 234.8) 12%, var(--aqua) 22%, oklch(.68 .09 240.5) 46%, var(--ultra) 78%); background-blend-mode: soft-light, normal; }
 .day-sky::after { content: ""; position: absolute; left: 50%; top: calc(100% - 46px); width: 1240px; height: 1240px; translate: -50% 0; border-radius: 50%; background: #fff; }

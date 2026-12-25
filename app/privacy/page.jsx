@@ -22,6 +22,8 @@ export default function Privacy() {
         <p>Your phone shrinks the photo and removes hidden details like location. It&rsquo;s sent to Claude to estimate calories, and we never save it. We keep only the numbers. When photos from at least five people agree that a dish is listed wrong, everyone gets a better number. Nobody can see which photos were yours.</p>
         <h2>Daily limits</h2>
         <p>To count your {LIMITS.perPerson} a day, we use a scrambled code instead of your email. It stays for up to 62 days, even if you delete your account, so nobody can reset their limit that way.</p></>}
+      <h2>When you share</h2>
+      <p>A link holds only the date, places, foods and servings, never your name or your goals. Anyone who has the link can open it. Photos of your day{accounts && ' or month'} are made on your own device, and we never get a copy.</p>
       <h2>Who helps run this</h2>
       <p>{accounts ? `Google handles sign-in, Vercel runs the site${typing ? ', Neon stores the database and Anthropic runs Claude' : ' and Neon stores the database'}.` : 'Vercel runs the site.'} We don&rsquo;t sell your information or share it with anyone else.</p>
       {accounts && <><h2>Deleting it all</h2>
