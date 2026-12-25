@@ -1,8 +1,8 @@
 // Paints the sky: a curved horizon lit from behind, blended in OKLCH, with film grain.
 
 // Colors by height, as [height, lightness, chroma, hue]. 0 is the horizon and 1 is the top.
-const LIT = [[0, 0.925, 0.062, 200], [0.13, 0.881, 0.09, 200], [0.36, 0.72, 0.135, 232], [0.62, 0.55, 0.19, 260], [0.82, 0.48, 0.209, 268], [1, 0.42, 0.195, 268]];
-const DIM = [[0, 0.8, 0.105, 212], [0.12, 0.66, 0.15, 243], [0.34, 0.51, 0.2, 265], [0.7, 0.43, 0.195, 268], [1, 0.37, 0.175, 268]];
+const LIT = [[0, 0.925, 0.056, 234.8], [0.13, 0.881, 0.081, 234.8], [0.36, 0.72, 0.081, 239.6], [0.62, 0.55, 0.114, 243.8], [0.82, 0.48, 0.125, 245], [1, 0.42, 0.117, 245]];
+const DIM = [[0, 0.8, 0.095, 236.6], [0.12, 0.66, 0.09, 241.3], [0.34, 0.51, 0.12, 244.6], [0.7, 0.43, 0.117, 245], [1, 0.37, 0.105, 245]];
 
 /** One OKLCH color as red, green and blue. Colors a screen can't show lose some chroma, never their hue. */
 function toRgb(L, chroma, hue) {
