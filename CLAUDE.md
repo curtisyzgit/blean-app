@@ -71,7 +71,8 @@ any change done, and ask about new design choices.
 - Limits are in `lib/settings.mjs`: 10 a day per person (messages and photos together), $2 a day
   and $25 a month for the whole site. Don't raise them without asking.
 - Photos are never saved, only the numbers. Messages are never saved either.
-- Bruin Lean counts plain UCLA meats 25% higher (`lib/estimates.mjs`). Photos from 5 or more people can
+- UCLA lists meat by raw weight. Meat served by the piece uses UCLA's number; only plain meat scooped after
+  cooking (diced, shredded, sliced, shrimp) counts 25% higher (`lib/estimates.mjs`). Photos from 5 or more people can
   replace that. Always show the published number next to our estimate.
 - Keys live only in Vercel's settings or `.env.local`. Setup steps are in `SETUP.md`.
 - `lib/ready.mjs` decides what's switched on. Without the database, Google and secret keys, nothing about accounts shows. Without
