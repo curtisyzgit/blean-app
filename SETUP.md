@@ -33,8 +33,7 @@ It remembers accounts, daily limits, photo numbers and the days people save to t
    openssl rand -base64 32
    ```
 
-**Not proven yet:** whether UCLA lets student Google accounts sign in to outside apps.
-Try your own account first. If UCLA blocks it, we'll need another way to check for UCLA.
+A UCLA account signed in to the live site on December 25, 2026.
 
 ## 3. Claude
 
@@ -45,18 +44,18 @@ This is separate from a claude.ai subscription.
 3. Turn off auto-reload for credits, so it can't refill by itself.
 4. Create an API key and add it in Vercel as `ANTHROPIC_API_KEY`.
 
-## 4. Pick the Claude model
+## 4. Which Claude model
 
-`npm run compare-models` shows the price for free. With `-- --spend` it sends 30 student
-messages to all three models and stops around $4. It needs the key in a file called
-`.env.local` on this computer (copy `.env.example`; Git ignores it).
+Messages use Haiku and photos use Sonnet (`MODEL_FOR` in `lib/settings.mjs`). To use one model for both,
+add `CLAUDE_MODEL` in Vercel, for example `claude-sonnet-5-6`, and redeploy.
 
-Then add `CLAUDE_MODEL` in Vercel with the winner. Without it, Bruin Lean uses `claude-opus-5-6`.
+`npm run compare-models` shows what a comparison would cost for free. With `-- --spend` it sends 30 student
+messages to all three models and stops around $4. It needs the key in `.env.local` (Git ignores it).
 
 ## Before telling lots of people
 
-- **Menus:** the live site only has the menus that were saved when you last published it. New ones are saved
-  on your computer each day, so this needs fixing first. Ask Claude to do it.
+- **Menus:** from January 4, 2027, GitHub saves new menus every night and updates the live site by itself. If a
+  night fails, GitHub emails you. To run it by hand: GitHub → Actions → Daily menus → Run workflow.
 - **The name:** UCLA protects the word "Bruin" (its Policy 110). Ask for permission at marks.ucla.edu, and keep
   "Not run by UCLA" at the bottom of the site.
 - **Your words:** the text under the home page is a placeholder. It's in `app/story.jsx`.

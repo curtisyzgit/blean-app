@@ -1,0 +1,91 @@
+# Saves UCLA's new menus every morning and puts them on the live site. GitHub runs this on its
+# own computers, so nobody's Mac has to be on. To run it by hand: Actions, Daily menus, Run workflow.
+name: Daily menus
+on:
+  schedule:
+    - cron: '17 10 * * *' # 2:17 a.m. in Los Angeles (3:17 in summer). GitHub can start it a bit late.
+  workflow_dispatch:
+
+permissions:
+  contents: write # so it can save the new menus to this project
+concurrency:
+  group: menus # never two at once, which would double the requests to UCLA
+
+env:
+  FIRST_DAY: '2027-01-04' # winter break ends and the full menus return
+  TZ: America/Los_Angeles
+
+jobs:
+  menus:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300 # The first run reads every dish, one page every 5 seconds.
+    steps:
+      - name: Has it started yet?
+        id: start
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = schedule ] && [[ "$(date +%F)" < "$FIRST_DAY" ]]; then
+            echo "Daily menus start on $FIRST_DAY."
+          else
+            echo "go=yes" >> "$GITHUB_OUTPUT"
+          fi
+
+      - if: steps.start.outputs.go
+        uses: actions/checkout@v4
+      - if: steps.start.outputs.go
+        uses: actions/setup-node@v4
+        with: { node-version: 24, cache: npm }
+      - if: steps.start.outputs.go
+        run: npm ci
+
+      # Pages read in the last two weeks, so UCLA is only asked for what's new.
+      - if: steps.start.outputs.go
+        uses: actions/cache/restore@v4
+        with:
+          path: data/raw
+          key: pages-${{ github.run_id }}
+          restore-keys: pages-
+
+      - name: Collect the menus
+        id: collect
+        if: steps.start.outputs.go
+        run: |
+          set +e
+          node scripts/collect-menus.mjs --all-days
+          echo "code=$?" >> "$GITHUB_OUTPUT"
+
+      - name: Forget pages older than two weeks
+        if: always() && steps.start.outputs.go
+        run: |
+          mkdir -p data/raw
+          oldest=$(date -d '16 days ago' +%F)
+          for d in data/raw/*/; do [[ "$(basename "$d")" < "$oldest" ]] && rm -rf "$d"; done; true
+      - if: always() && steps.start.outputs.go
+        uses: actions/cache/save@v4
+        with:
+          path: data/raw
+          key: pages-${{ github.run_id }}
+
+      - name: Check the new menus, then put them on the live site
+        if: steps.start.outputs.go
+        run: |
+          git add data/menus data/originals data/ingredients
+          if git diff --cached --quiet; then echo "Nothing new today."; exit 0; fi
+          node scripts/check-update.mjs
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -q -m "Menus saved $(date +%F)"
+          for try in 1 2 3; do
+            git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME" && exit 0
+            sleep 10
+          done
+          exit 1
+
+      # A failed run makes GitHub send an email, so a real problem doesn't go unnoticed.
+      - name: Did UCLA's site work?
+        if: steps.start.outputs.go
+        run: |
+          case "${{ steps.collect.outputs.code }}" in
+            0) echo "Everything was read." ;;
+            1) echo "::warning::A few pages had trouble. They're listed under Collect the menus, and tomorrow's run tries again." ;;
+            *) echo "::error::The menus couldn't be collected. The reason is at the end of Collect the menus."; exit 1 ;;
+          esac

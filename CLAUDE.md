@@ -14,25 +14,21 @@ and Claude makes really good options for their day from it. Design everything el
 
 ## Where things stand (December 25, 2026)
 
-**Live at blean.vercel.app, from `main`:** the full redesign, with menus, settings, options, swaps, guides and the food list.
-Pushing to `main` changes the live site.
-
-**Built, but hidden on the live site until its keys exist:** the Claude box, food photos, UCLA sign-in, limits and calendar.
-They work in practice mode on this computer.
+**Live at blean.vercel.app, from `main`:** everything, including the Claude box, food photos, UCLA sign-in, limits and calendar.
+Pushing to `main` changes the live site. The keys are in Vercel for Production only, so preview copies have no accounts or typing.
+The database is `blean-db` (Neon, free plan). Google sign-in is the "Bruin Lean" Google Cloud project, published.
+On December 25, 2026 the owner's UCLA account signed in and a real message gave correct options. Food photos with real Claude
+and a real iPhone are untested. This computer has no keys, so it still runs in practice mode.
 
 **Left, for the owner:**
-- Create the database, Google sign-in and Claude accounts (`SETUP.md`). Real Claude, real sign-in and a real iPhone are untested,
-  and we don't know yet if UCLA lets student accounts sign in to outside apps.
 - Write the words for `app/story.jsx`.
 - Paste in Taco Bell's official nutrition page, so its foods can be added.
 - Before sharing widely, ask UCLA about the name "Bruin", and UCLA Dining and Panda about using their numbers.
 
 **Left, for Claude:**
-- Get new menus onto the live site daily, in time for January 4, 2027, when winter break ends and the full menus return. They're only
-  saved on the owner's Mac now. The owner knows the live menus run out during the break, so don't bring it up.
-- Once the Claude key exists, compare the three models and let the owner pick (costs up to about $4, so ask first).
-- Collect the full dining hall menus when they return around January 4 (a one-time task is scheduled for that morning).
-- Merge to `main` only when the owner says so. That changes the live site.
+- Check that the first automatic menu update worked on January 4, 2027, when winter break ends and the full menus return.
+  The owner knows the live menus run out during the break, so don't bring it up.
+- Merge to `main` only when the owner says so. That changes the live site. The one exception is the daily menu update.
 
 ## Rules
 
@@ -79,6 +75,8 @@ any change done, and ask about new design choices.
 - UCLA lists meat by raw weight. Meat served by the piece uses UCLA's number; only plain meat scooped after
   cooking (diced, shredded, sliced, shrimp) counts 25% higher (`lib/estimates.mjs`). Photos from 5 or more people can
   replace that. Always show the published number next to our estimate.
+- Haiku reads messages (it only fills in a form) and Sonnet judges photos. The owner agreed to skip the paid comparison.
+  The choice is `MODEL_FOR` in `lib/settings.mjs`.
 - Keys live only in Vercel's settings or `.env.local`. Setup steps are in `SETUP.md`.
 - `lib/ready.mjs` decides what's switched on. Without the database, Google and secret keys, nothing about accounts shows. Without
   those and the Claude key, there's no typing or photos, just the settings. Everything returns by itself once the keys are added
@@ -128,7 +126,9 @@ any change done, and ask about new design choices.
 - `data/README.md` explains the data files. Changes go in `corrections.json`, added
   foods in `custom-foods.json`. Never edit `originals`, `ingredients` or `menus`.
 - The food editor only works in `npm run dev`. Signing in on the live site doesn't unlock it.
-- `npm run collect-all` saves every date UCLA offers. It runs daily as a scheduled task.
+- `npm run collect-all` saves every date UCLA offers. From January 4, 2027, GitHub runs it every night
+  (`.github/workflows/menus.yml`), checks the result with `scripts/check-update.mjs` and saves it to `main`, which updates the
+  live site. It needs no Mac. If it fails, GitHub emails the owner. Pull before working, since `main` gets new menus daily.
 - Run `npm test` after changing any code.
 
 ## Later ideas

@@ -144,6 +144,8 @@ async function checkRobots() {
 }
 
 const problems = [];
+let pagesRead = 0; // menu pages
+let stopped = false;
 const queue = new Map();
 const done = new Set();
 
@@ -179,6 +181,7 @@ async function collectMenus(menuDate) {
     const url = `${SITE}/${slug}/?date=${menuDate}`;
     try {
       const { data: menu, collected_at } = await readPage(url, `menu-${menuDate}-${slug}`, (h) => parseMenuPage(h, menuDate));
+      pagesRead++;
       if (!menu.items.length) continue;
       listed.push(`${LOCATIONS[slug]} ${menu.items.length}`);
       const record = {
@@ -206,6 +209,7 @@ try {
   console.log(`Reading ${queue.size} item pages, at most one every ${SECONDS_BETWEEN_REQUESTS} seconds...`);
   await collectItems();
 } catch (err) {
+  stopped = true;
   problems.push(`STOPPED EARLY: ${err.message}`);
 } finally {
   await rm(lockFile, { force: true });
@@ -214,5 +218,6 @@ try {
 console.log(`\nDone. ${done.size} items read, ${requests} requests made.`);
 if (problems.length) {
   console.log(`${problems.length} problem(s):\n- ${problems.join('\n- ')}`);
-  process.exitCode = 1;
+  // 1: a few pages had trouble. 3: UCLA said stop, or no menu could be read at all.
+  process.exitCode = stopped || !pagesRead ? 3 : 1;
 }
