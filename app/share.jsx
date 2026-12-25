@@ -18,7 +18,7 @@ export default function ShareSheet({ what, title, draw, link, file, onClose }) {
   const [last, setLast] = useState(null);
   const [photo, setPhoto] = useState(null); // { url, blob } | { failed }
   const [done, setDone] = useState(null); // 'link' | 'photo'
-  const [phone, setPhone] = useState(false);
+  const [phone, setPhone] = useState(null); // unknown until the sheet first opens
   if (what && what !== last) { setLast(what); setPhoto(null); setDone(null); }
 
   useEffect(() => {
@@ -63,10 +63,11 @@ export default function ShareSheet({ what, title, draw, link, file, onClose }) {
           <div className="share-photo" aria-live="polite">
             {photo?.url ? <img src={photo.url} alt="The photo you can save" /> : <p>{photo?.failed ? 'The photo didn’t work this time.' : <span className="shimmer">Painting your photo</span>}</p>}
           </div>
-          <div className="share-do">
+          {/* The buttons measure their words, so they wait until the sheet is open. */}
+          <div className="share-do">{phone !== null && <>
             {link && <button type="button" className="button" onClick={sendLink}><IconSwap names={['link', 'check']} show={done === 'link' ? 'check' : 'link'} /><Change id={done === 'link' ? 'copied' : String(phone)} fit>{done === 'link' ? 'Link copied' : phone ? 'Send a link' : 'Copy link'}</Change></button>}
             <button type="button" className={link ? 'button' : 'cta'} disabled={!photo?.url} onClick={savePhoto}><IconSwap names={['photo', 'check']} show={done === 'photo' ? 'check' : 'photo'} /><Change id={String(done === 'photo')} fit>{done === 'photo' ? 'Photo saved' : 'Save photo'}</Change></button>
-          </div>
+          </>}</div>
         </div>
       )}
     </dialog>

@@ -132,7 +132,9 @@ export function Change({ id, children, className = '', fit }) {
   if (id !== state.id) setState({ id, now: children, old: { id: state.id, now: state.now } });
   else if (children !== state.now) setState({ ...state, now: children });
   useLayoutEffect(() => {
-    if (fit) box.current.style.width = `${Math.ceil(box.current.querySelector('.change-in').getBoundingClientRect().width)}px`;
+    if (!fit) return;
+    const wide = Math.ceil(box.current.querySelector('.change-in').getBoundingClientRect().width);
+    box.current.style.width = wide ? `${wide}px` : ''; // Inside a closed sheet there's nothing to measure, so let it size itself.
   }, [fit, id]);
   return (
     <span ref={box} className={`change ${className}`} data-fit={fit || undefined}>
