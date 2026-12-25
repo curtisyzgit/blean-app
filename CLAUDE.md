@@ -1,12 +1,13 @@
-# Bruin Lean
+# B Lean
 
-Bruin Lean is a mobile-first website that plans a full day of eating at UCLA to hit a
+B Lean is a mobile-first website that plans a full day of eating at UCLA to hit a
 calorie and protein target. It gives 3 different options for the day based on
 food preferences, which meals the user is having, and where each one is (the Hill or
 Ackerman), with swap buttons on each item. On screen, say "options", not "plans". Students can optionally upload photos of their food
 to help improve accuracy.
 
-The name on screen is always "Bruin Lean". The folder, the GitHub project, the web address and names inside
+The name on screen is always "B Lean". It was "Bruin Lean" until December 25, 2026, when the owner took "Bruin" out, so never bring that back.
+Real UCLA places such as Bruin Plate keep their names. The folder, the GitHub project, the web address and names inside
 the code still say `blean`, its short form. Leave those alone.
 
 **The main selling point is the Claude box:** one text box where a user can say anything,
@@ -16,14 +17,14 @@ and Claude makes really good options for their day from it. Design everything el
 
 **Live at blean.vercel.app, from `main`:** everything, including the Claude box, food photos, UCLA sign-in, limits and calendar.
 Pushing to `main` changes the live site. The keys are in Vercel for Production only, so preview copies have no accounts or typing.
-The database is `blean-db` (Neon, free plan). Google sign-in is the "Bruin Lean" Google Cloud project, published.
+The database is `blean-db` (Neon, free plan). Google sign-in is a published Google Cloud project, first named "Bruin Lean".
 On December 25, 2026 the owner's UCLA account signed in and a real message gave correct options. A photo from the owner's
 iPhone worked too, judged by Opus. Sonnet judges them now and hasn't been tried on a real one. This computer has no keys, so it still runs in practice mode.
 
 **Left, for the owner:**
 - Write the words for `app/story.jsx`.
 - Paste in Taco Bell's official nutrition page, so its foods can be added.
-- Before sharing widely, ask UCLA about the name "Bruin", and UCLA Dining and Panda about using their numbers.
+- Before sharing widely, ask UCLA Dining and Panda about using their numbers.
 
 **Left, for Claude:**
 - Check that the first automatic menu update worked on January 4, 2027, when winter break ends and the full menus return.
@@ -118,7 +119,7 @@ any change done, and ask about new design choices.
 
 ## Where things are
 
-- `npm run dev` opens Bruin Lean at http://127.0.0.1:3100: `/` box and options, `/calendar` saved days and account,
+- `npm run dev` opens B Lean at http://127.0.0.1:3100: `/` box and options, `/calendar` saved days and account,
   `/numbers` guides ("Know your numbers"), `/foods` list and editor, `/privacy`, `/credits`.
 - Home page: `app/planner.jsx` runs it, `app/box.jsx` is the text box, `app/panels.jsx` its settings, `app/option.jsx` the
   results, `app/scene.jsx` and `app/sky.js` the sky, `app/story.jsx` what's below.

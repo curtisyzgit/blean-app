@@ -219,7 +219,7 @@ export default function Planner({ headline, dishes, dates, today, restaurants, w
     closeSwap();
   }
   // Back to the first screen. The options get their own step in the browser's history, so the
-  // Back button, the Bruin Lean logo and "Start over" all lead here.
+  // Back button, the B Lean logo and "Start over" all lead here.
   function startOver() {
     if (window.history.state?.blean === 'options') window.history.back(); // The step below runs reset().
     else reset();
@@ -286,7 +286,7 @@ export default function Planner({ headline, dishes, dates, today, restaurants, w
           </div>
         )}
       </div>
-      <ShareSheet what={sharing} title="Share this day" draw={({ date: d, plan: p }) => dayPicture(d, p)} link={({ date: d, plan: p }) => sharePath(d, p)} file={sharing && `bruin-lean-${sharing.date}`} onClose={() => setSharing(null)} />
+      <ShareSheet what={sharing} title="Share this day" draw={({ date: d, plan: p }) => dayPicture(d, p)} link={({ date: d, plan: p }) => sharePath(d, p)} file={sharing && `b-lean-${sharing.date}`} onClose={() => setSharing(null)} />
       <SwapSheet swap={swap} request={request} onChoose={choose} onClose={closeSwap} />
     </section>
     <Story dishes={dishes} typing={box !== 'off'} calendar={Boolean(signInWith)} />

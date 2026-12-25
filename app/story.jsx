@@ -86,7 +86,7 @@ export default function Story({ dishes, typing, calendar }) {
   const seenHow = useSeen(how, '0px 0px -12% 0px');
   const seenRow = useSeen(row, '0px 0px -12% 0px');
   return (
-    <section className="story" aria-label="What Bruin Lean is for">
+    <section className="story" aria-label="What B Lean is for">
       <div className="how" ref={how} style={{ '--n': 1 + Boolean(typing) + Boolean(calendar) }} data-seen={seenHow || undefined}>
         {typing && <article style={{ '--i': 0 }}><SayIt /><h2>Say it your way</h2><p>Cravings, a late class, something you already ate. One sentence is plenty.</p></article>}
         <article style={{ '--i': 1 }}><Dial dishes={dishes.length < 5 ? Array(5).fill(dishes).flat().slice(0, 9) : dishes} /><h2>Built from today&rsquo;s menu</h2><p>Only food that&rsquo;s being served that day, with the numbers each place publishes.</p></article>

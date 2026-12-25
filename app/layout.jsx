@@ -16,10 +16,10 @@ const body = Work_Sans({ subsets: ['latin'], variable: '--font-body', display: '
 const mono = Azeret_Mono({ subsets: ['latin'], weight: '400', variable: '--font-mono', display: 'swap' });
 
 export const metadata = {
-  title: { default: 'Bruin Lean', template: '%s · Bruin Lean' },
+  title: { default: 'B Lean', template: '%s · B Lean' },
   description: typingOn() ? 'Say what you feel like eating at UCLA and get three options for your day that hit your calories and protein.' : 'Get three options for a day of eating at UCLA that hit your calories and protein.',
-  applicationName: 'Bruin Lean',
-  openGraph: { siteName: 'Bruin Lean', type: 'website', locale: 'en_US' },
+  applicationName: 'B Lean',
+  openGraph: { siteName: 'B Lean', type: 'website', locale: 'en_US' },
 };
 export const viewport = { width: 'device-width', initialScale: 1, viewportFit: 'cover', themeColor: '#ffffff' };
 

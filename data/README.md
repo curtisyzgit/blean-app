@@ -1,4 +1,4 @@
-# Bruin Lean's food data
+# B Lean's food data
 
 - `menus/<menu date>/<location>.json`: what a location listed that day.
 - `originals/<item>/<date collected>.json`: exactly what UCLA or a restaurant published for one

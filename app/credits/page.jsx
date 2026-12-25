@@ -1,4 +1,4 @@
-export const metadata = { title: 'Picture credits', description: 'Who painted and photographed the pictures on Bruin Lean.' };
+export const metadata = { title: 'Picture credits', description: 'Who painted and photographed the pictures on B Lean.' };
 
 const FILE = 'https://commons.wikimedia.org/wiki/File:';
 const PAINTED = [

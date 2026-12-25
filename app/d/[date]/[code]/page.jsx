@@ -27,7 +27,7 @@ export async function generateMetadata({ params }) {
   const title = mains.length > 2 ? `${mains.slice(0, 2).join(', ')} and more` : mains.join(' and ');
   const description = `${dateText(date, { weekday: 'long', month: 'long', day: 'numeric' })} at UCLA: ${nice(total.calories)} calories and ${nice(total.protein)}g of protein.`;
   // The words show up in the chat. Search engines are asked to leave these pages out.
-  return { title, description, robots: { index: false }, openGraph: { title, description, siteName: 'Bruin Lean', type: 'website', locale: 'en_US', images: ['/opengraph-image.jpg'] } };
+  return { title, description, robots: { index: false }, openGraph: { title, description, siteName: 'B Lean', type: 'website', locale: 'en_US', images: ['/opengraph-image.jpg'] } };
 }
 
 export default async function SharedPage({ params }) {

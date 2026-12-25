@@ -114,7 +114,7 @@ export default function Calendar({ today, start, canPlan }) {
           label={(d) => `${dateText(d, { weekday: 'long', month: 'long', day: 'numeric' })}, ${find(d) ? `${nice(find(d).calories)} calories` : 'nothing saved'}`} />
         {/* One day alone isn't much of a month. */}
         {eaten.length > 1 && <button type="button" className="button month-share" onClick={() => setSharing({ month, days: eaten, today })}><Icon name="share" />Share my month</button>}
-        <ShareSheet what={sharing} title="Share your month" draw={monthPicture} file={`bruin-lean-${sharing?.month}`} onClose={() => setSharing(null)} />
+        <ShareSheet what={sharing} title="Share your month" draw={monthPicture} file={`b-lean-${sharing?.month}`} onClose={() => setSharing(null)} />
       </section>
       <Day key={`${picked}-${Boolean(find(picked))}`} date={picked} day={find(picked)} today={today} canPlan={canPlan} onRemove={remove} />
     </div>

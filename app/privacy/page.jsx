@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { accountsOn, typingOn } from '../../lib/ready.mjs';
 import { LIMITS } from '../../lib/settings.mjs';
 
-export const metadata = { title: 'Privacy', description: 'What Bruin Lean keeps and what it doesn’t.' };
+export const metadata = { title: 'Privacy', description: 'What B Lean keeps and what it doesn’t.' };
 
 export default function Privacy() {
   const accounts = accountsOn(); // Only describe what's switched on.

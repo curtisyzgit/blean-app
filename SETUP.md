@@ -17,8 +17,8 @@ It remembers accounts, daily limits, photo numbers and the days people save to t
 
 ## 2. Sign-in (Google)
 
-1. Go to console.cloud.google.com and make a project called Bruin Lean.
-2. Open Google Auth Platform. App name: Bruin Lean. Audience: **External**.
+1. Go to console.cloud.google.com and make a project called B Lean.
+2. Open Google Auth Platform. App name: B Lean. Audience: **External**.
 3. Under Clients, create a client of type **Web application**. Add these redirect addresses:
    - `https://blean.vercel.app/api/auth/callback/google`
    - `http://127.0.0.1:3100/api/auth/callback/google`
@@ -56,7 +56,7 @@ messages to all three models and stops around $4. It needs the key in `.env.loca
 
 - **Menus:** from January 4, 2027, GitHub saves new menus every night and updates the live site by itself. If a
   night fails, GitHub emails you. To run it by hand: GitHub → Actions → Daily menus → Run workflow.
-- **The name:** UCLA protects the word "Bruin" (its Policy 110). Ask for permission at marks.ucla.edu, and keep
+- **The name:** UCLA protects the word "Bruin" (its Policy 110), so the site is called B Lean. Keep
   "Not run by UCLA" at the bottom of the site.
 - **Your words:** the text under the home page is a placeholder. It's in `app/story.jsx`.
 - Vercel's free plan is for personal, non-commercial sites only.

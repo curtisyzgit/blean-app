@@ -94,7 +94,7 @@ function signature(ctx, tall, fonts) {
   ctx.restore();
   ctx.fillStyle = BLUE;
   ctx.font = fonts.head(38);
-  ctx.fillText('Bruin Lean', SIDE + 84, tall - 66);
+  ctx.fillText('B Lean', SIDE + 84, tall - 66);
   ctx.fillStyle = SOFT;
   ctx.font = fonts.body(26);
   ctx.textAlign = 'right';
