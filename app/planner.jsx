@@ -219,7 +219,13 @@ export default function Planner({ dishes, dates, today, restaurants, who, box, s
     setToast({ text: `${option.item.name} is in`, undo: () => { setAnswer((a) => ({ ...a, plans: before })); setToast(null); } });
     closeSwap();
   }
+  // Back to the first screen. The options get their own step in the browser's history, so the
+  // Back button, the Bruin Lean logo and "Start over" all lead here.
   function startOver() {
+    if (window.history.state?.blean === 'options') window.history.back(); // The step below runs reset().
+    else reset();
+  }
+  function reset() {
     window.scrollTo({ top: 0, behavior: 'instant' });
     boxHandle.current.leave();
     setAnswer(null);
@@ -233,6 +239,20 @@ export default function Planner({ dishes, dates, today, restaurants, who, box, s
   const clearReply = useCallback(() => setReply(null), []);
 
   const docked = stage === 'options' && Boolean(answer);
+  useEffect(() => {
+    if (docked && window.history.state?.blean !== 'options') window.history.pushState({ ...window.history.state, blean: 'options' }, '', window.location.href);
+  }, [docked]);
+  const resetRef = useRef(reset);
+  resetRef.current = reset;
+  useEffect(() => {
+    const back = (e) => { if (e.state?.blean !== 'options') resetRef.current(); };
+    const home = () => startOverRef.current();
+    addEventListener('popstate', back);
+    addEventListener('blean:home', home);
+    return () => { removeEventListener('popstate', back); removeEventListener('blean:home', home); };
+  }, []);
+  const startOverRef = useRef(startOver);
+  startOverRef.current = startOver;
   const mode = busy ? 'busy' : !docked ? 'get' : message.trim() || changed ? 'update' : !signInWith ? 'none' : saving ? 'saving' : saved === signature ? 'saved' : 'save';
   const again = (change) => plansFor({ ...nextRequest(), picks: [], skip: [], ...change });
   const photo = box !== 'off' && date === today && {
