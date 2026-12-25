@@ -66,9 +66,10 @@
 @media (max-width: 640px) {
   /* On a phone the order is: words, tabs, whatever is open, then the button. */
   .box:not([data-docked]) { display: flex; flex-direction: column; } .box:not([data-docked]) .box-row { display: contents; } .box:not([data-docked]) .cta { order: 3; width: 100%; margin-top: 8px; } .box:not([data-docked]) .grow { order: 2; }
-  .tabs { justify-content: space-between; } .tab { padding: 0 11px 0 8px; } .panel .chips { gap: 5px; } .panel .chip { padding: 0 12px; }
+  .tabs { justify-content: space-between; } .tab { gap: 5px; padding: 0 8px 0 6px; font-size: 14px; } .panel .chips { gap: 5px; } .panel .chip { padding: 0 12px; }
   .steppers { grid-template-columns: 1fr; } .stepper { padding: 10px 11px; } .meal-rows li { grid-template-columns: 82px minmax(0, 1fr); padding-left: 5px; } .meal-rows .segment button { padding: 0 6px; font-size: 14px; }
 }
+@media (max-width: 380px) { .tab .icon { display: none; } } /* Small phones: words only, so all four tabs fit. */
 
 /* Once there are options, the box settles at the bottom of the screen. */
 .box[data-docked] { position: fixed; left: 0; right: 0; bottom: max(14px, env(safe-area-inset-bottom)); width: min(640px, calc(100vw - 24px)); margin-inline: auto; padding: 7px; border-radius: 31px; pointer-events: auto; animation: none; box-shadow: 0 0 0 1px oklch(.48 .09 245 / .05), 0 10px 22px -8px oklch(.3 .102 245 / .3), 0 34px 60px -16px oklch(.27 .096 245 / .48); transition: translate .5s var(--out), opacity .3s, visibility .5s; }
