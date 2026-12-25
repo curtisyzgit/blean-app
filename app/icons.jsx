@@ -30,10 +30,16 @@ export function IconSwap({ names, show, size }) {
 }
 
 /** The logo: a bear peeking over the horizon. */
-export function Bear({ width = 30 }) {
+/** The logo: an orange slice, like the sun rising on the home page. It keeps its own colors on any background. */
+export function Orange({ width = 28 }) {
+  const spokes = Array.from({ length: 8 }, (_, i) => i * 45);
   return (
-    <svg className="bear" width={width} height={Math.round(width * 0.75)} viewBox="0 .5 32 24" fill="currentColor" fillRule="evenodd" aria-hidden="true">
-      <path d="M7 1.6a5 5 0 0 1 4.75 3.45A14.5 14.5 0 0 1 16 4.4c1.5 0 2.9.2 4.25.65a5 5 0 1 1 7.55 5.55A14.5 14.5 0 0 1 30.5 19c0 1-.1 2-.3 3C25.8 20.1 21 19.1 16 19.1S6.2 20.1 1.8 22c-.2-1-.3-2-.3-3a14.5 14.5 0 0 1 2.7-8.4A5 5 0 0 1 7 1.6ZM10.9 13.4a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Zm10.2 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3ZM16 17c1.9 0 3.3-1.2 3.3-2.5 0-1.2-1.5-2-3.3-2s-3.3.8-3.3 2C12.7 15.8 14.1 17 16 17Z" />
+    <svg className="logo-orange" width={width} height={width} viewBox="0 0 32 32" aria-hidden="true">
+      <circle cx="16" cy="16" r="15" fill="#F08A1C" />
+      <circle cx="16" cy="16" r="12.6" fill="#FFF1DC" />
+      <circle cx="16" cy="16" r="11.4" fill="#FFA530" />
+      {spokes.map((deg) => <line key={deg} x1="16" y1="16" x2="16" y2="4.6" stroke="#FFF1DC" strokeWidth="1.5" strokeLinecap="round" transform={`rotate(${deg + 22.5} 16 16)`} />)}
+      <circle cx="16" cy="16" r="1.8" fill="#FFF1DC" />
     </svg>
   );
 }
