@@ -31,7 +31,7 @@ export default async function Page({ searchParams }) {
   let dishes = [];
   for (const d of dates) { dishes = await dishesOn(d); if (dishes.length >= 5) break; }
   return (
-    <Planner dishes={dishes} dates={dates} today={today} who={{ signedIn, profile }} box={box} signInWith={signInWith()} deleted={accountsOn() && Boolean(search.deleted)} day={dates.includes(search.day) ? search.day : dates[0]} open={search.open === 'goal' ? 'goal' : null}
+    <Planner dishes={dishes} dates={dates} today={today} who={{ signedIn, profile }} box={box} signInWith={signInWith()} deleted={accountsOn() && Boolean(search.deleted)} day={dates.includes(search.day) ? search.day : dates[0]} open="goal"
       problem={accountsOn() && search.error ? { error: String(search.error), error_description: String(search.error_description ?? '') } : null}
       restaurants={restaurants.map((r) => ({ name: r.name, area: r.area, noMealSwipes: r.acceptsMealSwipes === false, hasFoods: r.items.length > 0 }))} />
   );
